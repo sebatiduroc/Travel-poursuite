@@ -1,0 +1,42 @@
+# Questions du jeu. Une question par ligne, champs séparés par le caractère |
+# THÈME | NIVEAU | Question | Bonne réponse | Mauvaise 1 | Mauvaise 2 | Mauvaise 3 | Explication (facultative)
+#
+# THÈME : Sport, Cinéma, Sciences, Nature, Histoire, Géographie ou Culture geek
+# NIVEAU : N = question normale (les 2 premières du tour), C = question camembert (la 3e)
+# Ne pas utiliser le caractère | dans le texte. Les lignes qui commencent par # sont ignorées.
+# Le jeu mélange l'ordre des réponses : la bonne réponse se met toujours en premier ici.
+
+# ---------- SPORT ----------
+Sport|N|Combien de joueurs composent une équipe de rugby à XV sur le terrain ?|15|13|11|12|Le rugby à XIII, lui, en compte 13.
+Sport|N|Dans quelle ville se sont déroulés les Jeux olympiques d'été de 2024 ?|Paris|Londres|Tokyo|Los Angeles|Paris les avait déjà accueillis en 1900 et 1924.
+Sport|C|Quelle est la distance officielle d'un marathon ?|42,195 km|40 km|41,195 km|44,195 km|La distance a été fixée à 42,195 km en 1921.
+
+# ---------- CINÉMA ----------
+Cinéma|N|Qui a réalisé le film « Pulp Fiction » ?|Quentin Tarantino|Martin Scorsese|Steven Spielberg|David Fincher|Le film a reçu la Palme d'or à Cannes en 1994.
+Cinéma|N|Quel acteur incarne Obélix dans « Astérix et Obélix contre César » (1999) ?|Gérard Depardieu|Christian Clavier|Jean Reno|Jean-Paul Belmondo|Christian Clavier, lui, joue Astérix.
+Cinéma|C|Quel film muet en noir et blanc, réalisé par Michel Hazanavicius, a reçu l'Oscar du meilleur film en 2012 ?|The Artist|Hugo Cabret|Le Discours d'un roi|Intouchables|Jean Dujardin a aussi reçu l'Oscar du meilleur acteur.
+
+# ---------- SCIENCES ----------
+Sciences|N|Quel est le symbole chimique de l'or ?|Au|Or|Ag|Fe|Au vient du latin « aurum ». Ag est le symbole de l'argent.
+Sciences|N|Combien de planètes compte le système solaire ?|8|9|7|10|Pluton a été reclassée planète naine en 2006.
+Sciences|C|Quelle est la vitesse approximative de la lumière dans le vide ?|300 000 km/s|30 000 km/s|3 000 000 km/s|150 000 km/s|Environ 299 792 km/s, soit sept fois et demie le tour de la Terre en une seconde.
+
+# ---------- NATURE ----------
+Nature|N|Quel est le plus grand animal terrestre ?|L'éléphant d'Afrique|La girafe|Le rhinocéros blanc|L'hippopotame|La girafe est la plus grande en taille, mais l'éléphant est le plus lourd et le plus grand par la masse.
+Nature|N|Combien de pattes possède une araignée ?|8|6|10|12|Les insectes en ont 6, les araignées 8 : ce ne sont pas des insectes.
+Nature|C|Quel est le seul mammifère capable de véritablement voler ?|La chauve-souris|L'écureuil volant|Le phalanger volant|Le pangolin|Les écureuils et phalangers « volants » ne font que planer.
+
+# ---------- HISTOIRE ----------
+Histoire|N|En quelle année a eu lieu la prise de la Bastille ?|1789|1792|1776|1804|Le 14 juillet 1789.
+Histoire|N|Quel roi de France était surnommé « le Roi-Soleil » ?|Louis XIV|Louis XVI|Louis XIII|Henri IV|Il a régné 72 ans, de 1643 à 1715.
+Histoire|C|En quelle année l'homme a-t-il marché pour la première fois sur la Lune ?|1969|1965|1972|1961|Neil Armstrong a posé le pied sur la Lune le 21 juillet 1969 (heure de Paris).
+
+# ---------- GÉOGRAPHIE ----------
+Géographie|N|Quelle est la capitale de l'Australie ?|Canberra|Sydney|Melbourne|Perth|Sydney est la plus grande ville, mais la capitale est Canberra.
+Géographie|N|Quel est le plus long fleuve de France ?|La Loire|La Seine|Le Rhône|La Garonne|La Loire mesure environ 1 000 km.
+Géographie|C|Quel est le plus haut sommet des Alpes ?|Le Mont Blanc|Le Cervin|Le Mont Rose|Le Grand Paradis|Il culmine à environ 4 800 mètres.
+
+# ---------- CULTURE GEEK ----------
+Culture geek|N|Dans Minecraft, quelle créature verte explose quand elle s'approche du joueur ?|Le creeper|Le zombie|Le squelette|L'enderman|Le creeper est né d'un bug de programmation lors de la création du jeu.
+Culture geek|N|Quel langage de programmation porte le nom d'un serpent ?|Python|Java|Ruby|Swift|Le nom vient des Monty Python, pas du reptile.
+Culture geek|C|Que signifie le sigle « USB » ?|Universal Serial Bus|United System Bus|Universal Security Bridge|Unified Serial Board|En français : bus série universel.

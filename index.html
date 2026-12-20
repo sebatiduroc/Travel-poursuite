@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1420">
+<title>Quiz Camembert</title>
+<style>
+  :root{
+    --bg:#0f1420; --card:#1a2133; --card2:#232c44; --text:#f1f5f9; --muted:#94a3b8;
+    --ok:#22c55e; --ko:#ef4444; --accent:#fbbf24; --empty:#303a55;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;background:var(--bg);color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:18px;line-height:1.35}
+  #app{max-width:720px;margin:0 auto;padding:12px 14px calc(24px + env(safe-area-inset-bottom));min-height:100vh;display:flex;flex-direction:column;gap:14px}
+  h1{margin:8px 0 0;font-size:2rem;text-align:center}
+  h2{margin:0 0 6px;font-size:1.25rem}
+  .sub{color:var(--muted);text-align:center;margin:0}
+  .card{background:var(--card);border-radius:18px;padding:16px}
+
+  /* Tableau des équipes */
+  #board{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .team{background:var(--card);border:3px solid transparent;border-radius:18px;padding:10px;text-align:center;transition:.2s}
+  .team.active{border-color:var(--accent);box-shadow:0 0 0 4px rgba(251,191,36,.18)}
+  .team .name{font-weight:700;font-size:1.05rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .team svg{width:92px;height:92px;display:block;margin:6px auto 2px}
+  .team .count{font-size:.95rem;color:var(--muted)}
+  .team .icons{min-height:1.6em;font-size:1.15rem;letter-spacing:2px}
+
+  /* Boutons */
+  button{font:inherit;color:inherit;border:0;cursor:pointer}
+  .btn{width:100%;padding:16px;border-radius:16px;background:var(--accent);color:#1b1500;font-weight:700;font-size:1.15rem}
+  .btn.secondary{background:var(--card2);color:var(--text);font-weight:600}
+  .btn.small{width:auto;padding:8px 14px;font-size:.9rem;border-radius:12px}
+  input[type=text]{width:100%;padding:14px;border-radius:12px;border:2px solid var(--card2);background:var(--bg);color:var(--text);font:inherit;margin-top:6px}
+  label{display:block;margin-bottom:12px;color:var(--muted);font-size:.95rem}
+
+  /* Question */
+  .chips{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+  .chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;font-weight:700;color:#10131c}
+  .step{color:var(--muted);font-size:.95rem}
+  .dots{display:flex;gap:6px}
+  .dot{width:12px;height:12px;border-radius:50%;background:var(--empty)}
+  .dot.on{background:var(--accent)}
+  .question{font-size:1.4rem;font-weight:700;margin:14px 0 4px}
+  .opts{display:grid;gap:10px;margin-top:12px}
+  .opt{display:flex;align-items:center;gap:12px;text-align:left;width:100%;min-height:64px;padding:12px 14px;border-radius:16px;background:var(--card2);font-size:1.15rem;border:3px solid transparent}
+  .opt .l{flex:none;width:34px;height:34px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-weight:800;color:var(--accent)}
+  .opt.good{border-color:var(--ok);background:rgba(34,197,94,.18)}
+  .opt.bad{border-color:var(--ko);background:rgba(239,68,68,.18)}
+  .opt:disabled{cursor:default;opacity:1}
+  .opt.dim{opacity:.45}
+  .feedback{margin-top:14px;padding:14px;border-radius:14px;font-size:1.05rem}
+  .feedback.ok{background:rgba(34,197,94,.15)}
+  .feedback.ko{background:rgba(239,68,68,.15)}
+  .feedback b{display:block;font-size:1.25rem;margin-bottom:4px}
+  .exp{color:var(--muted);margin-top:6px;font-size:.95rem}
+
+  /* Tirage du thème */
+  .spin{text-align:center;padding:34px 10px}
+  .spin .big{font-size:2.2rem;font-weight:800;border-radius:20px;padding:26px 10px;color:#10131c;transition:background .08s}
+  .spin .lbl{color:var(--muted);margin-bottom:14px}
+
+  .win{text-align:center;padding:26px 10px}
+  .win .trophy{font-size:4rem}
+  .err{color:#fca5a5}
+  .foot{display:flex;justify-content:center;margin-top:auto;padding-top:6px}
+  .hint{color:var(--muted);font-size:.9rem}
+  code{background:var(--bg);padding:2px 6px;border-radius:6px}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="board" hidden></div>
+  <main id="screen"></main>
+  <div class="foot"><button id="reset" class="btn secondary small" hidden>Nouvelle partie</button></div>
+</div>
+
+<script>
+(function(){
+'use strict';
+
+/* ===== Réglages ===== */
+var QUESTIONS_FILE = 'questions.txt';
+var REJOUE_APRES_CAMEMBERT = false;   // true : l'équipe qui gagne un camembert rejoue tout de suite
+var SAVE_KEY = 'quiz-camembert-v1';
+
+var CATS = [
+  {id:'sport',    label:'Sport',        icon:'⚽', color:'#f97316'},
+  {id:'cinema',   label:'Cinéma',       icon:'🎬', color:'#ec4899'},
+  {id:'sciences', label:'Sciences',     icon:'🔬', color:'#3b82f6'},
+  {id:'nature',   label:'Nature',       icon:'🌿', color:'#22c55e'},
+  {id:'histoire', label:'Histoire',     icon:'🏛️', color:'#eab308'},
+  {id:'geo',      label:'Géographie',   icon:'🌍', color:'#14b8a6'},
+  {id:'geek',     label:'Culture geek', icon:'🎮', color:'#a855f7'}
+];
+
+/* ===== Outils ===== */
+var $ = function(id){return document.getElementById(id);};
+var screen = $('screen'), board = $('board'), resetBtn = $('reset');
+var QUESTIONS = [], BAD_LINES = 0, G = null;
+
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();}
+function rnd(n){return Math.floor(Math.random()*n);}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=rnd(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function cat(id){return CATS.filter(function(c){return c.id===id;})[0];}
+function save(){try{localStorage.setItem(SAVE_KEY,JSON.stringify(G));}catch(e){}}
+function load(){try{var s=localStorage.getItem(SAVE_KEY);return s?JSON.parse(s):null;}catch(e){return null;}}
+function clearSave(){try{localStorage.removeItem(SAVE_KEY);}catch(e){}}
+
+/* ===== Lecture du fichier de questions ===== */
+function parse(text){
+  QUESTIONS = []; BAD_LINES = 0;
+  text.split(/\r?\n/).forEach(function(line){
+    var l=line.trim();
+    if(!l || l.charAt(0)==='#') return;
+    var p=l.split('|').map(function(s){return s.trim();});
+    var c = CATS.filter(function(x){return norm(x.label)===norm(p[0]);})[0];
+    var lvl=(p[1]||'').toUpperCase();
+    if(p.length<7 || !c || (lvl!=='N' && lvl!=='C')){BAD_LINES++;console.warn('Ligne ignorée :',l);return;}
+    QUESTIONS.push({cat:c.id,lvl:lvl,q:p[2],good:p[3],bad:[p[4],p[5],p[6]],exp:p[7]||''});
+  });
+}
+function playableCats(){
+  return CATS.filter(function(c){return QUESTIONS.some(function(q){return q.cat===c.id;});});
+}
+
+/* ===== Affichage : tableau des équipes ===== */
+function pie(owned){
+  var cx=50,cy=50,r=46,n=CATS.length,out='';
+  CATS.forEach(function(c,i){
+    var a1=(-90+i*360/n)*Math.PI/180, a2=(-90+(i+1)*360/n)*Math.PI/180;
+    var d='M'+cx+' '+cy+' L'+(cx+r*Math.cos(a1)).toFixed(2)+' '+(cy+r*Math.sin(a1)).toFixed(2)+
+          ' A'+r+' '+r+' 0 0 1 '+(cx+r*Math.cos(a2)).toFixed(2)+' '+(cy+r*Math.sin(a2)).toFixed(2)+' Z';
+    out+='<path d="'+d+'" fill="'+(owned.indexOf(c.id)>=0?c.color:'#303a55')+'" stroke="#1a2133" stroke-width="2.5"/>';
+  });
+  return '<svg viewBox="0 0 100 100" aria-hidden="true">'+out+'<circle cx="50" cy="50" r="9" fill="#1a2133"/></svg>';
+}
+function renderBoard(){
+  if(!G){board.hidden=true;resetBtn.hidden=true;return;}
+  var total=playableCats().length;
+  board.hidden=false; resetBtn.hidden=false;
+  board.innerHTML=G.teams.map(function(t,i){
+    var icons=t.w.map(function(id){return cat(id).icon;}).join(' ');
+    return '<div class="team'+(i===G.current && !G.over?' active':'')+'">'+
+      '<div class="name">'+esc(t.name)+'</div>'+pie(t.w)+
+      '<div class="count">🧀 '+t.w.length+' / '+total+'</div>'+
+      '<div class="icons">'+icons+'</div></div>';
+  }).join('');
+}
+
+/* ===== Écrans ===== */
+function showLoadError(){
+  board.hidden=true; resetBtn.hidden=true;
+  screen.innerHTML='<h1>🧀 Quiz Camembert</h1>'+
+   '<div class="card"><h2 class="err">Impossible de charger '+QUESTIONS_FILE+'</h2>'+
+   '<p>Le fichier de questions ne peut pas être lu quand la page est ouverte directement depuis le téléphone ou le disque. '+
+   'Une fois publiée sur GitHub Pages, tout fonctionne. Pour tester en local, lance <code>python3 -m http.server</code> dans le dossier.</p>'+
+   '<p class="hint">Autre solution : choisir le fichier à la main.</p>'+
+   '<input type="file" id="pick" accept=".txt,text/plain"></div>';
+  $('pick').addEventListener('change',function(e){
+    var f=e.target.files[0]; if(!f) return;
+    var r=new FileReader(); r.onload=function(){parse(r.result);showHome();}; r.readAsText(f);
+  });
+}
+
+function showHome(){
+  var saved=load(), btns='';
+  if(saved && saved.teams && !saved.over){
+    btns+='<button class="btn" id="resume">▶ Reprendre la partie ('+esc(saved.teams[0].name)+' contre '+esc(saved.teams[1].name)+')</button>';
+  }
+  var pc=playableCats();
+  var warn = (BAD_LINES? '<p class="err">'+BAD_LINES+' ligne(s) de '+QUESTIONS_FILE+' ignorée(s) (format incorrect).</p>':'')+
+             (pc.length<CATS.length?'<p class="err">Thèmes sans question : '+CATS.filter(function(c){return pc.indexOf(c)<0;}).map(function(c){return c.label;}).join(', ')+'.</p>':'');
+  screen.innerHTML='<h1>🧀 Quiz Camembert</h1><p class="sub">Le jeu de culture générale pour la route</p>'+
+    '<div class="card">'+btns+
+    '<h2 style="margin-top:'+(btns?'18px':'0')+'">Nouvelle partie</h2>'+
+    '<label>Équipe 1<input type="text" id="t0" maxlength="20" placeholder="Les Conducteurs" autocomplete="off"></label>'+
+    '<label>Équipe 2<input type="text" id="t1" maxlength="20" placeholder="Les Passagers" autocomplete="off"></label>'+
+    '<button class="btn" id="go">Jouer !</button>'+warn+'</div>'+
+    '<div class="card"><h2>Règles</h2><p class="hint" style="margin:0;font-size:1rem">'+
+    'Un thème est tiré au hasard. Bonne réponse : deuxième question du même thème. Encore bonne : question camembert, et si elle est réussie, '+
+    'l\'équipe gagne le camembert du thème. Une mauvaise réponse passe la main. Premier à réunir tous les camemberts : victoire !</p></div>';
+  var r=$('resume'); if(r) r.addEventListener('click',function(){resume(saved);});
+  $('go').addEventListener('click',function(){
+    var a=$('t0').value.trim()||'Les Conducteurs', b=$('t1').value.trim()||'Les Passagers';
+    if(norm(a)===norm(b)) b+=' 2';
+    newGame(a,b);
+  });
+  renderBoard();
+}
+
+function newGame(a,b){
+  G={teams:[{name:a,w:[]},{name:b,w:[]}],current:Math.random()<.5?0:1,used:[],turn:null,over:false};
+  save(); startTurn();
+}
+function resume(s){
+  G=s;
+  var t=G.turn;
+  if(t && t.q!=null && QUESTIONS[t.q] && QUESTIONS[t.q].cat===t.cat && t.order && t.order.length===4){ renderQuestion(); }
+  else startTurn();
+}
+
+/* Tirage du thème */
+function startTurn(){
+  var team=G.teams[G.current];
+  var avail=playableCats().filter(function(c){return team.w.indexOf(c.id)<0;});
+  if(!avail.length){return win(G.current);}
+  var chosen=avail[rnd(avail.length)];
+  G.turn={cat:chosen.id,step:0,q:null,order:null,picked:null,seen:[]};
+  save(); renderBoard();
+  var seq=[], i;
+  for(i=0;i<11;i++) seq.push(avail[rnd(avail.length)]);
+  seq.push(chosen);
+  screen.innerHTML='<div class="card spin"><div class="lbl">Au tour de <b>'+esc(team.name)+'</b></div><div class="big" id="spin">…</div></div>';
+  var el=$('spin'), k=0;
+  (function tick(){
+    var c=seq[k]; el.textContent=c.icon+' '+c.label; el.style.background=c.color;
+    if(k===seq.length-1){ setTimeout(function(){nextQuestion(1);},1100); return; }
+    k++; setTimeout(tick,70+k*22);
+  })();
+}
+
+/* Choix d'une question */
+function pickQuestion(catId,lvl){
+  function idx(l){var r=[];QUESTIONS.forEach(function(q,i){if(q.cat===catId&&(l===null||q.lvl===l))r.push(i);});return r;}
+  var pool=idx(lvl); if(!pool.length) pool=idx(null);
+  var seen=G.turn.seen;
+  var free=pool.filter(function(i){return G.used.indexOf(i)<0 && seen.indexOf(i)<0;});
+  if(!free.length){
+    G.used=G.used.filter(function(i){return pool.indexOf(i)<0;});   // toutes vues : on recycle
+    free=pool.filter(function(i){return seen.indexOf(i)<0;});
+    if(!free.length) free=pool;
+  }
+  return free[rnd(free.length)];
+}
+function nextQuestion(step){
+  var t=G.turn;
+  t.step=step; t.q=pickQuestion(t.cat,step===3?'C':'N');
+  t.seen.push(t.q); t.order=shuffle([0,1,2,3]); t.picked=null;
+  save(); renderQuestion();
+}
+
+/* Affichage de la question */
+function renderQuestion(){
+  renderBoard();
+  var t=G.turn, q=QUESTIONS[t.q], c=cat(t.cat), team=G.teams[G.current];
+  var answers=[q.good].concat(q.bad);
+  var done=t.picked!==null;
+  var okIdx=t.order.indexOf(0);
+  var ok=done && t.order[t.picked]===0;
+  var dots=[1,2,3].map(function(n){return '<span class="dot'+(n<=t.step?' on':'')+'"></span>';}).join('');
+  var stepTxt=t.step===3?'🧀 Question camembert':'Question '+t.step+' sur 3';
+  var html='<div class="card"><div class="chips">'+
+    '<span class="chip" style="background:'+c.color+'">'+c.icon+' '+esc(c.label)+'</span>'+
+    '<span class="step">'+stepTxt+'</span><span class="dots">'+dots+'</span></div>'+
+    '<div class="question">'+esc(q.q)+'</div><div class="opts">';
+  t.order.forEach(function(k,i){
+    var cls='opt';
+    if(done){ if(i===okIdx) cls+=' good'; else if(i===t.picked) cls+=' bad'; else cls+=' dim'; }
+    html+='<button class="'+cls+'" data-i="'+i+'"'+(done?' disabled':'')+'><span class="l">'+'ABCD'.charAt(i)+'</span><span>'+esc(answers[k])+'</span></button>';
+  });
+  html+='</div>';
+  if(done){
+    var other=G.teams[1-G.current].name, msg;
+    if(ok && t.step<3) msg='<b>✅ Bonne réponse !</b>'+esc(team.name)+' passe à la question '+(t.step===2?'camembert 🧀':'suivante')+'.';
+    else if(ok) msg='<b>🧀 Camembert '+esc(c.label)+' gagné !</b>'+esc(team.name)+' remporte ce thème.';
+    else msg='<b>❌ Raté…</b>'+(t.step===3?'Pas de camembert cette fois. ':'')+'Au tour de '+esc(other)+'.';
+    html+='<div class="feedback '+(ok?'ok':'ko')+'">'+msg+(q.exp?'<div class="exp">'+esc(q.exp)+'</div>':'')+'</div>'+
+          '<div style="margin-top:14px"><button class="btn" id="next">Continuer</button></div>';
+  }
+  html+='</div>';
+  screen.innerHTML=html;
+  if(done){ $('next').addEventListener('click',afterAnswer); }
+  else Array.prototype.forEach.call(screen.querySelectorAll('.opt'),function(b){
+    b.addEventListener('click',function(){answer(+b.getAttribute('data-i'));});
+  });
+}
+
+function answer(i){
+  var t=G.turn; if(t.picked!==null) return;
+  t.picked=i; G.used.push(t.q);
+  var ok=t.order[i]===0;
+  if(ok && t.step===3){ var w=G.teams[G.current].w; if(w.indexOf(t.cat)<0) w.push(t.cat); }
+  save(); renderQuestion();
+}
+
+function afterAnswer(){
+  var t=G.turn, ok=t.order[t.picked]===0, team=G.teams[G.current];
+  if(ok && t.step<3) return nextQuestion(t.step+1);
+  if(ok && t.step===3){
+    if(team.w.length>=playableCats().length) return win(G.current);
+    if(REJOUE_APRES_CAMEMBERT) return startTurn();
+  }
+  G.current=1-G.current;
+  startTurn();
+}
+
+function win(i){
+  G.over=true; G.turn=null; G.current=i; renderBoard(); clearSave();
+  screen.innerHTML='<div class="card win"><div class="trophy">🏆</div><h1>'+esc(G.teams[i].name)+'</h1>'+
+    '<p style="font-size:1.3rem;margin:6px 0 18px">remporte la partie avec tous les camemberts !</p>'+
+    '<button class="btn" id="again">Rejouer</button></div>';
+  $('again').addEventListener('click',function(){G=null;renderBoard();showHome();});
+}
+
+resetBtn.addEventListener('click',function(){
+  if(G && !G.over && !confirm('Abandonner la partie en cours ?')) return;
+  clearSave(); G=null; renderBoard(); showHome();
+});
+
+/* ===== Démarrage ===== */
+fetch(QUESTIONS_FILE+'?v='+Date.now()).then(function(r){
+  if(!r.ok) throw new Error(r.status);
+  return r.text();
+}).then(function(txt){parse(txt);showHome();}).catch(showLoadError);
+})();
+</script>
+</body>
+</html>
