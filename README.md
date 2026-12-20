@@ -1,6 +1,9 @@
 # Quiz Camembert
 
-Jeu de culture générale pour 2 équipes, pensé pour la voiture.
+Jeu de culture générale pour 2 à 6 équipes, pensé pour la voiture.
+
+- Le nombre d'équipes (2 à 6) et leurs noms se choisissent au début de la partie.
+- Des sons sont joués pour une bonne réponse, une mauvaise réponse, un camembert gagné et la victoire. Ils sont synthétisés par le navigateur (aucun fichier audio) et se coupent avec le bouton « Son » en bas de page.
 
 ## Publier sur GitHub Pages
 
