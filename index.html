@@ -65,6 +65,12 @@
   .opt.bad{border-color:var(--ko);background:rgba(239,68,68,.18)}
   .opt:disabled{cursor:default;opacity:1}
   .opt.dim{opacity:.45}
+  .opt.sel{border-color:var(--accent);background:rgba(251,191,36,.2);animation:blink .22s ease-in-out 3}
+  .opt.armed{box-shadow:0 0 0 3px rgba(251,191,36,.35)}
+  .opt.armed::after{content:'Valider ✔';margin-left:auto;padding-left:10px;font-size:.9rem;font-weight:800;color:var(--accent);white-space:nowrap}
+  @keyframes blink{0%,100%{background:rgba(251,191,36,.2)}50%{background:rgba(251,191,36,.75)}}
+  .help{margin-top:12px;text-align:center;color:var(--muted);font-size:.95rem;min-height:1.4em}
+  .help.armed{color:var(--accent);font-weight:700}
   .feedback{margin-top:14px;padding:14px;border-radius:14px;font-size:1.05rem}
   .feedback.ok{background:rgba(34,197,94,.15)}
   .feedback.ko{background:rgba(239,68,68,.15)}
@@ -82,6 +88,55 @@
   .foot{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
   .hint{color:var(--muted);font-size:.9rem}
   code{background:var(--bg);padding:2px 6px;border-radius:6px}
+
+  .nextwrap{margin-top:14px}
+
+  /* ===== Phase de jeu : tout tient dans l'écran, sans ascenseur ===== */
+  body.playing{overflow:hidden}
+  body.playing #app{height:100vh;height:100dvh;min-height:0;gap:8px;
+    padding:max(8px,env(safe-area-inset-top)) 10px max(8px,env(safe-area-inset-bottom))}
+  body.playing #board{gap:6px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.playing #board.n3,body.playing #board.n5,body.playing #board.n6{grid-template-columns:repeat(3,minmax(0,1fr))}
+  body.playing #board.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
+  body.playing .team{min-width:0}
+  body.playing .team{padding:5px 3px;border-width:2px;border-radius:12px}
+  body.playing .team.active{box-shadow:0 0 0 2px rgba(251,191,36,.25)}
+  body.playing .team .name{display:flex;align-items:center;justify-content:center;text-align:center;
+    white-space:normal;overflow:hidden;text-overflow:clip;word-break:normal;overflow-wrap:normal;
+    line-height:1.1;height:2.2em;font-size:12px}
+  body.playing .team svg{width:56px;height:56px;margin:3px auto 1px}
+  body.playing #board.n3 .team svg{width:48px;height:48px}
+  body.playing #board.n4 .team svg{width:40px;height:40px}
+  body.playing #board.n5 .team svg,body.playing #board.n6 .team svg{width:38px;height:38px}
+  body.playing .team .count,body.playing #board.n4 .team .count,body.playing #board.n5 .team .count,body.playing #board.n6 .team .count{font-size:11px}
+  body.playing .team .icons{display:none}
+
+  body.playing #screen{flex:1 1 auto;min-height:0;overflow-y:auto;font-size:16px;line-height:1.25}
+  body.playing #screen .card{padding:.7em;border-radius:14px}
+  body.playing #screen .chips{flex-wrap:nowrap;gap:.4em}
+  body.playing #screen .chip{padding:.3em .7em;font-size:.85em;gap:.4em}
+  body.playing #screen .step{font-size:.8em}
+  body.playing #screen .dots{gap:.3em}
+  body.playing #screen .dot{width:.6em;height:.6em}
+  body.playing #screen .question{font-size:1.2em;margin:.6em 0 .2em}
+  body.playing #screen .opts{gap:.45em;margin-top:.6em}
+  body.playing #screen .opt{min-height:0;padding:.5em .65em;font-size:1em;border-radius:12px;gap:.6em;border-width:2px}
+  body.playing #screen .opt .l{width:1.8em;height:1.8em;font-size:.85em}
+  body.playing #screen .opt.armed::after{font-size:.75em;padding-left:.5em}
+  body.playing #screen .help{margin-top:.5em;font-size:.8em;min-height:0}
+  body.playing #screen .feedback{margin-top:.6em;padding:.6em;font-size:.9em;border-radius:12px}
+  body.playing #screen .feedback b{font-size:1.05em;margin-bottom:2px}
+  body.playing #screen .exp{font-size:.85em;margin-top:3px}
+  body.playing #screen .nextwrap{margin-top:.6em}
+  body.playing #screen .btn{padding:.7em;font-size:1em;border-radius:12px}
+  body.playing #screen .spin{padding:1.2em .5em}
+  body.playing #screen .spin .big{font-size:1.8em;padding:.7em .3em}
+  body.playing #screen .spin .lbl{margin-bottom:.6em;font-size:.9em}
+  body.playing #screen .win{padding:1em .5em}
+  body.playing #screen .win .trophy{font-size:3em}
+  body.playing #screen .win h1{font-size:1.6em}
+  body.playing .foot{padding-top:0;gap:8px;flex:none}
+  body.playing .foot .btn.small{padding:6px 12px;font-size:.8rem}
 </style>
 </head>
 <body>
@@ -101,6 +156,7 @@ var REJOUE_APRES_CAMEMBERT = false;   // true : l'équipe qui gagne un camembert
 var SAVE_KEY = 'quiz-camembert-v1';
 var SND_KEY = 'quiz-camembert-son';
 var MIN_TEAMS = 2, MAX_TEAMS = 6;
+var CONFIRM_DELAY = 700;   // ms avant que le 2e clic puisse valider la réponse sélectionnée
 var DEFAULT_NAMES = ['Les Conducteurs','Les Passagers','Les Voyageurs','Les Routards','Les Étoiles','Les Champions'];
 
 var CATS = [
@@ -155,6 +211,8 @@ function note(f1, f2, start, dur, type, vol){
   o.start(t0); o.stop(t0 + dur + 0.05);
 }
 var SOUNDS = {
+  // Sélection d'une réponse : petit « tic »
+  tick: function(){ note(740,740,0,.07,'sine',.12); },
   // Bonne réponse : deux notes montantes
   good: function(){ note(659,659,0,.15,'triangle',.3); note(880,880,.13,.35,'triangle',.3); },
   // Mauvaise réponse : buzzer descendant
@@ -205,7 +263,8 @@ function pie(owned){
   return '<svg viewBox="0 0 100 100" aria-hidden="true">'+out+'<circle cx="50" cy="50" r="9" fill="#1a2133"/></svg>';
 }
 function renderBoard(){
-  if(!G){board.hidden=true;resetBtn.hidden=true;return;}
+  document.body.classList.toggle('playing',!!G);
+  if(!G){screen.style.fontSize='';board.hidden=true;resetBtn.hidden=true;return;}
   var total=playableCats().length;
   board.hidden=false; resetBtn.hidden=false;
   board.className='n'+G.teams.length;
@@ -217,6 +276,37 @@ function renderBoard(){
       '<div class="icons">'+icons+'</div></div>';
   }).join('');
 }
+
+/* ===== Plein écran et ajustement à l'écran ===== */
+function goFullscreen(){
+  var el=document.documentElement;
+  var rq=el.requestFullscreen||el.webkitRequestFullscreen||el.msRequestFullscreen;
+  if(!rq||document.fullscreenElement||document.webkitFullscreenElement) return;
+  try{ var p=rq.call(el); if(p&&p.catch) p.catch(function(){}); }catch(e){}
+}
+// Police des noms d'équipes : la plus grande qui permette à tous les noms de tenir (2 lignes max), même taille pour tous
+function fitNames(){
+  var names=board.querySelectorAll('.name'), s=14, i, ok;
+  if(!names.length) return;
+  function setAll(px){ for(i=0;i<names.length;i++) names[i].style.fontSize=px+'px'; }
+  function fits(){ for(i=0;i<names.length;i++){ if(names[i].scrollWidth>names[i].clientWidth||names[i].scrollHeight>names[i].clientHeight+1) return false; } return true; }
+  setAll(s);
+  while(s>8 && !fits()){ s-=0.5; setAll(s); }
+}
+// Zone question/réponses : on réduit la police jusqu'à ce que tout tienne sans défilement
+function fitScreen(){
+  var s=16;
+  screen.style.fontSize=s+'px';
+  while(s>9 && screen.scrollHeight>screen.clientHeight+1){ s-=0.5; screen.style.fontSize=s+'px'; }
+}
+function fit(){
+  if(!G || board.hidden) return;
+  fitNames(); fitScreen();
+}
+window.addEventListener('resize',fit);
+window.addEventListener('orientationchange',function(){ setTimeout(fit,200); });
+document.addEventListener('fullscreenchange',function(){ setTimeout(fit,100); });
+document.addEventListener('webkitfullscreenchange',function(){ setTimeout(fit,100); });
 
 /* ===== Écrans ===== */
 function showLoadError(){
@@ -271,8 +361,9 @@ function showHome(){
   drawTeams();
   $('minus').addEventListener('click',function(){ if(setup.n>MIN_TEAMS){setup.n--;drawTeams();} });
   $('plus').addEventListener('click',function(){ if(setup.n<MAX_TEAMS){setup.n++;drawTeams();} });
-  var r=$('resume'); if(r) r.addEventListener('click',function(){resume(saved);});
+  var r=$('resume'); if(r) r.addEventListener('click',function(){goFullscreen();resume(saved);});
   $('go').addEventListener('click',function(){
+    goFullscreen();
     var names=[], i, v, base, k;
     for(i=0;i<setup.n;i++){
       v=(setup.names[i]||'').trim()||DEFAULT_NAMES[i];
@@ -308,6 +399,7 @@ function startTurn(){
   for(i=0;i<11;i++) seq.push(avail[rnd(avail.length)]);
   seq.push(chosen);
   screen.innerHTML='<div class="card spin"><div class="lbl">Au tour de <b>'+esc(team.name)+'</b></div><div class="big" id="spin">…</div></div>';
+  fit();
   var el=$('spin'), k=0;
   (function tick(){
     var c=seq[k]; el.textContent=c.icon+' '+c.label; el.style.background=c.color;
@@ -338,6 +430,7 @@ function nextQuestion(step){
 
 /* Affichage de la question */
 function renderQuestion(){
+  resetSel();
   renderBoard();
   var t=G.turn, q=QUESTIONS[t.q], c=cat(t.cat), team=G.teams[G.current];
   var answers=[q.good].concat(q.bad);
@@ -356,20 +449,47 @@ function renderQuestion(){
     html+='<button class="'+cls+'" data-i="'+i+'"'+(done?' disabled':'')+'><span class="l">'+'ABCD'.charAt(i)+'</span><span>'+esc(answers[k])+'</span></button>';
   });
   html+='</div>';
+  if(!done) html+='<div class="help" id="help">Touchez une réponse pour la sélectionner</div>';
   if(done){
     var other=G.teams[nextIdx()].name, msg;
     if(ok && t.step<3) msg='<b>✅ Bonne réponse !</b>'+esc(team.name)+' passe à la question '+(t.step===2?'camembert 🧀':'suivante')+'.';
     else if(ok) msg='<b>🧀 Camembert '+esc(c.label)+' gagné !</b>'+esc(team.name)+' remporte ce thème.';
     else msg='<b>❌ Raté…</b>'+(t.step===3?'Pas de camembert cette fois. ':'')+'Au tour de '+esc(other)+'.';
     html+='<div class="feedback '+(ok?'ok':'ko')+'">'+msg+(q.exp?'<div class="exp">'+esc(q.exp)+'</div>':'')+'</div>'+
-          '<div style="margin-top:14px"><button class="btn" id="next">Continuer</button></div>';
+          '<div class="nextwrap"><button class="btn" id="next">Continuer</button></div>';
   }
   html+='</div>';
   screen.innerHTML=html;
+  fit();
   if(done){ $('next').addEventListener('click',afterAnswer); }
   else Array.prototype.forEach.call(screen.querySelectorAll('.opt'),function(b){
-    b.addEventListener('click',function(){answer(+b.getAttribute('data-i'));});
+    b.addEventListener('click',function(){onOptClick(+b.getAttribute('data-i'));});
   });
+}
+
+var selIdx = null, selTime = 0, selTimer = null;
+function resetSel(){ selIdx=null; selTime=0; if(selTimer){clearTimeout(selTimer);selTimer=null;} }
+
+// 1er clic : sélectionne (clignote). 2e clic sur la même réponse, passé le délai : valide.
+// Un clic sur une autre réponse change la sélection, même avant la fin du délai.
+function onOptClick(i){
+  var btns=screen.querySelectorAll('.opt'), help=$('help');
+  if(selIdx===i){
+    if(Date.now()-selTime>=CONFIRM_DELAY){ resetSel(); answer(i); }
+    return;
+  }
+  resetSel(); selIdx=i; selTime=Date.now();
+  Array.prototype.forEach.call(btns,function(b,k){
+    b.classList.remove('sel','armed');
+    if(k===i){ void b.offsetWidth; b.classList.add('sel'); }
+  });
+  if(help){ help.textContent='Réponse sélectionnée…'; help.className='help'; }
+  selTimer=setTimeout(function(){
+    selTimer=null; if(selIdx!==i) return;
+    btns[i].classList.add('armed');
+    if(help){ help.textContent='Touchez-la de nouveau pour valider'; help.className='help armed'; }
+  },CONFIRM_DELAY);
+  play('tick');
 }
 
 function answer(i){
@@ -397,6 +517,7 @@ function win(i){
   screen.innerHTML='<div class="card win"><div class="trophy">🏆</div><h1>'+esc(G.teams[i].name)+'</h1>'+
     '<p style="font-size:1.3rem;margin:6px 0 18px">remporte la partie avec tous les camemberts !</p>'+
     '<button class="btn" id="again">Rejouer</button></div>';
+  fit();
   $('again').addEventListener('click',function(){G=null;renderBoard();showHome();});
 }
 
