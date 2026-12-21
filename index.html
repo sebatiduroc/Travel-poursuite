@@ -495,7 +495,9 @@ function renderQuestion(){
 
 // Lien WhatsApp prérempli ; le joueur complète l'explication avant d'envoyer
 function showReport(q,c){
-  var msg='QuiQueQuoi : je signale la question '+(q.num?'n°'+q.num:'(sans numéro)')+' ('+c.label+').\n« '+q.q+' »\n\nLe problème : ';
+  var answers=[q.good].concat(q.bad);
+  var liste=G.turn.order.map(function(k,i){return '> '+'ABCD'.charAt(i)+'. '+answers[k]+(k===0?' ✅ (réponse attendue)':'');}).join('\n');
+  var msg='QuiQueQuoi : je signale la question '+(q.num?'n°'+q.num:'(sans numéro)')+' ('+c.label+').\n> « '+q.q+' »\n> \n'+liste+'\n\nBonjour, le problème : ';
   var a=$('report');
   a.href='https://wa.me/'+WHATSAPP_NUMERO+'?text='+encodeURIComponent(msg);
   a.hidden=false;
