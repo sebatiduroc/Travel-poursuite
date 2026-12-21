@@ -96,6 +96,9 @@
   .spin .lbl{color:var(--muted);margin-bottom:14px}
 
   .spinlogo{display:block;margin:12px auto 0}
+  /* Pendant le tirage, les couleurs passent d'un triangle du « ? » à l'autre */
+  .spinlogo .tri{animation:rotcoul 1.05s step-end infinite}
+  @keyframes rotcoul{0.000%{fill:#f97316}14.286%{fill:#ec4899}28.571%{fill:#3b82f6}42.857%{fill:#22c55e}57.143%{fill:#eab308}71.429%{fill:#14b8a6}85.714%{fill:#a855f7}100%{fill:#f97316}}
   .win{text-align:center;padding:26px 10px}
   .win .trophy{font-size:4rem}
   .rang{list-style:none;margin:14px 0;padding:0;display:grid;gap:8px;text-align:left}
@@ -400,9 +403,38 @@ function fitScreen(){
   screen.style.fontSize=s+'px';
   while(s>9 && screen.scrollHeight>screen.clientHeight+1){ s-=0.5; screen.style.fontSize=s+'px'; }
 }
+// Logo affiché sous le contenu pendant le tirage et la réflexion, dimensionné selon la place libre
+var logoVoulu=false;   // false, true (logo fixe) ou 'tirage' (couleurs qui tournent)
+// Même dessin que l'icône, intégré à la page pour pouvoir animer ses triangles
+function logoAnime(taille){
+  var tris=['236,44 108,184 176,176','236,44 176,176 240,124','236,44 410,146 240,124','240,124 410,146 328,192',
+            '410,146 306,270 328,192','328,192 306,270 222,262','222,262 306,270 256,356'];
+  var out=tris.map(function(pts,i){
+    return '<polygon class="tri" points="'+pts+'" fill="'+CATS[i].color+'" style="animation-delay:'+(-i*0.15).toFixed(2)+'s"/>';
+  }).join('');
+  function bord(a){return (256+52*Math.sin(a)).toFixed(1)+' '+(438-52*Math.cos(a)).toFixed(1);}
+  CATS.forEach(function(c,i){
+    out+='<path d="M256 438 L'+bord(i*2*Math.PI/7)+' A52 52 0 0 1 '+bord((i+1)*2*Math.PI/7)+' Z" fill="'+c.color+'"/>';
+  });
+  var div=document.createElement('div');
+  div.innerHTML='<svg class="spinlogo" viewBox="0 0 512 512" width="'+taille+'" height="'+taille+'" aria-hidden="true" stroke="#0f1420" stroke-width="5" stroke-linejoin="round">'+out+'</svg>';
+  return div.firstChild;
+}
+function poseLogo(){
+  var ancien=screen.querySelector('.spinlogo'); if(ancien) ancien.remove();
+  if(!logoVoulu || !screen.firstElementChild) return;
+  var taille=Math.floor(Math.min(screen.clientHeight-screen.firstElementChild.offsetHeight-16, screen.clientWidth*0.7, 280));
+  if(taille<60) return;   // pas assez de place : pas de logo
+  if(logoVoulu==='tirage'){ screen.appendChild(logoAnime(taille)); return; }
+  var logo=new Image(); logo.src='icon.svg'; logo.alt=''; logo.className='spinlogo';
+  logo.width=logo.height=taille;
+  logo.onerror=function(){logo.remove();};
+  screen.appendChild(logo);
+}
 function fit(){
   if(!G || board.hidden) return;
-  fitNames(); fitScreen();
+  var ancien=screen.querySelector('.spinlogo'); if(ancien) ancien.remove();
+  fitNames(); fitScreen(); poseLogo();
 }
 window.addEventListener('resize',fit);
 window.addEventListener('orientationchange',function(){ setTimeout(fit,200); });
@@ -503,19 +535,11 @@ function startTurn(){
   for(i=0;i<11;i++) seq.push(avail[rnd(avail.length)]);
   seq.push(chosen);
   screen.innerHTML='<div class="card spin">'+(G.teams.some(complet)?'<div class="lbl">🏁 Dernière manche</div>':'')+'<div class="lbl">Au tour <b>'+esc(deNom(team.name))+'</b></div><div class="big" id="spin">…</div></div>';
-  fit();
-  // Logo sous le tirage, dimensionné selon la place libre (absent s'il n'y en a pas assez)
-  var taille=Math.floor(Math.min(screen.clientHeight-screen.firstChild.offsetHeight-16, screen.clientWidth*0.7, 280)), logo=null;
-  if(taille>=60){
-    logo=new Image(); logo.src='icon.svg'; logo.alt=''; logo.className='spinlogo';
-    logo.width=logo.height=taille;
-    logo.onerror=function(){logo.remove();};
-    screen.appendChild(logo);
-  }
+  logoVoulu='tirage'; fit();
   var el=$('spin'), k=0;
   (function tick(){
     var c=seq[k]; el.textContent=c.icon+' '+c.label; el.style.background=c.color;
-    if(k===seq.length-1){ if(logo) logo.remove(); setTimeout(function(){nextQuestion(1);},1100); return; }
+    if(k===seq.length-1){ logoVoulu=false; poseLogo(); setTimeout(function(){nextQuestion(1);},1100); return; }
     k++; setTimeout(tick,70+k*22);
   })();
 }
@@ -582,6 +606,7 @@ function renderQuestion(){
   html+='</div>';
   screen.innerHTML=html;
   if(done) showReport(q,c);
+  logoVoulu=!done;   // présent tant que le camembert tourne
   fit();
   if(done){ $('next').addEventListener('click',afterAnswer); }
   else Array.prototype.forEach.call(screen.querySelectorAll('.opt'),function(b){
@@ -659,7 +684,7 @@ function win(){
     '<p style="margin:6px 0 0">Victoire !</p><ol class="rang">'+lignes+'</ol>'+
     '<p class="hint">Camemberts complets classés au nombre de bonnes réponses, puis au moins de tours de camembert.</p>'+
     '<button class="btn" id="again">Rejouer</button></div>';
-  fit();
+  logoVoulu=false; fit();
   $('again').addEventListener('click',function(){G=null;renderBoard();showHome();});
 }
 
