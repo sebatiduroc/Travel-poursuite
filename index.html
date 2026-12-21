@@ -97,6 +97,9 @@
   code{background:var(--bg);padding:2px 6px;border-radius:6px}
 
   .nextwrap{margin-top:14px}
+  .report{display:block;text-align:center;color:var(--muted);font-size:.75rem;text-decoration:underline;opacity:.7;padding:2px}
+  .report[hidden]{display:none}
+  body.playing .report{flex:none}
 
   /* ===== Phase de jeu : tout tient dans l'écran, sans ascenseur ===== */
   body.playing{overflow:hidden}
@@ -151,6 +154,7 @@
   <div id="board" hidden></div>
   <main id="screen"></main>
   <div class="foot"><button id="snd" class="btn secondary small" type="button"></button><button id="reset" class="btn secondary small" hidden>Nouvelle partie</button></div>
+  <a id="report" class="report" target="_blank" rel="noopener" hidden>Signaler cette question</a>
 </div>
 
 <script>
@@ -159,6 +163,8 @@
 
 /* ===== Réglages ===== */
 var QUESTIONS_FILE = 'questions.txt';
+var WHATSAPP_CODE = 'NzIxMzg0NjI2MzM=';   // contact WhatsApp masqué (inversé puis base64) ; vide : WhatsApp demande à qui envoyer
+var WHATSAPP_NUMERO = atob(WHATSAPP_CODE).split('').reverse().join('');
 var REJOUE_APRES_CAMEMBERT = false;   // true : l'équipe qui gagne un camembert rejoue tout de suite
 var SAVE_KEY = 'quiz-camembert-v1';
 var SND_KEY = 'quiz-camembert-son';
@@ -190,6 +196,16 @@ function save(){try{localStorage.setItem(SAVE_KEY,JSON.stringify(G));}catch(e){}
 function load(){try{var s=localStorage.getItem(SAVE_KEY);return s?JSON.parse(s):null;}catch(e){return null;}}
 function clearSave(){try{localStorage.removeItem(SAVE_KEY);}catch(e){}}
 function nextIdx(){return (G.current+1)%G.teams.length;}
+// Nom d'équipe au milieu d'une phrase : « Les Passagers » → « les Passagers »
+function dansPhrase(n){return n.replace(/^(les|la|le)(?=\s)|^l(?=['’])/i,function(a){return a.toLowerCase();});}
+// « de » + nom d'équipe, avec contraction et élision : des Passagers, du Lion, d'Alice
+function deNom(n){
+  var m;
+  if((m=n.match(/^les\s+(.*)$/i))) return 'des '+m[1];
+  if((m=n.match(/^le\s+(.*)$/i))) return 'du '+m[1];
+  if(/^(la\s|l['’])/i.test(n)) return 'de '+dansPhrase(n);
+  return (/^[aàâeéèêëiîïoôuùûœæh]/i.test(n)?'d’':'de ')+n;
+}
 
 /* ===== Sons (synthétisés par le navigateur, aucun fichier à charger) ===== */
 var audioCtx = null, soundOn = true;
@@ -248,10 +264,11 @@ function parse(text){
     var l=line.trim();
     if(!l || l.charAt(0)==='#') return;
     var p=l.split('|').map(function(s){return s.trim();});
+    var num=/^\d+$/.test(p[0]) ? +p.shift() : null;
     var c = CATS.filter(function(x){return norm(x.label)===norm(p[0]);})[0];
     var lvl=(p[1]||'').toUpperCase();
     if(p.length<7 || !c || (lvl!=='N' && lvl!=='C')){BAD_LINES++;console.warn('Ligne ignorée :',l);return;}
-    QUESTIONS.push({cat:c.id,lvl:lvl,q:p[2],good:p[3],bad:[p[4],p[5],p[6]],exp:p[7]||''});
+    QUESTIONS.push({num:num,cat:c.id,lvl:lvl,q:p[2],good:p[3],bad:[p[4],p[5],p[6]],exp:p[7]||''});
   });
 }
 function playableCats(){
@@ -270,6 +287,7 @@ function pie(owned){
   return '<svg viewBox="0 0 100 100" aria-hidden="true">'+out+'<circle cx="50" cy="50" r="9" fill="#1a2133"/></svg>';
 }
 function renderBoard(){
+  $('report').hidden=true;
   document.body.classList.toggle('playing',!!G);
   if(!G){screen.style.fontSize='';board.hidden=true;resetBtn.hidden=true;return;}
   var total=playableCats().length;
@@ -352,8 +370,8 @@ function showHome(){
     btns+='<button class="btn" id="resume">▶ Reprendre la partie ('+saved.teams.map(function(t){return esc(t.name);}).join(', ')+')</button>';
   }
   var pc=playableCats();
-  var warn = (BAD_LINES? '<p class="err">'+BAD_LINES+' ligne(s) de '+QUESTIONS_FILE+' ignorée(s) (format incorrect).</p>':'')+
-             (pc.length<CATS.length?'<p class="err">Thèmes sans question : '+CATS.filter(function(c){return pc.indexOf(c)<0;}).map(function(c){return c.label;}).join(', ')+'.</p>':'');
+  var warn = (BAD_LINES? '<p class="err">'+BAD_LINES+(BAD_LINES>1?' lignes':' ligne')+' de '+QUESTIONS_FILE+(BAD_LINES>1?' ignorées':' ignorée')+' (format incorrect).</p>':'')+
+             (pc.length<CATS.length?'<p class="err">'+(CATS.length-pc.length>1?'Thèmes':'Thème')+' sans question : '+CATS.filter(function(c){return pc.indexOf(c)<0;}).map(function(c){return c.label;}).join(', ')+'.</p>':'');
   screen.innerHTML='<h1>🧀 QuiQueQuoi</h1><p class="sub">Le jeu de culture générale pour la route</p>'+
     '<div class="card">'+btns+
     '<h2 style="margin-top:'+(btns?'18px':'0')+'">Équipes</h2>'+
@@ -364,7 +382,7 @@ function showHome(){
     '<button class="btn" id="go">Jouer !</button>'+warn+'</div>'+
     '<div class="card"><h2>Règles</h2><p class="hint" style="margin:0;font-size:1rem">'+
     'Un thème est tiré au hasard. Bonne réponse : deuxième question du même thème. Encore bonne : question camembert, et si elle est réussie, '+
-    'l\'équipe gagne le camembert du thème. Une mauvaise réponse passe la main à l\'équipe suivante. Premier à réunir tous les camemberts : victoire !</p></div>';
+    'l\'équipe gagne le camembert du thème. Une mauvaise réponse passe la main à l\'équipe suivante. La première équipe qui réunit tous les camemberts gagne la partie !</p></div>';
   drawTeams();
   $('minus').addEventListener('click',function(){ if(setup.n>MIN_TEAMS){setup.n--;drawTeams();} });
   $('plus').addEventListener('click',function(){ if(setup.n<MAX_TEAMS){setup.n++;drawTeams();} });
@@ -405,7 +423,7 @@ function startTurn(){
   var seq=[], i;
   for(i=0;i<11;i++) seq.push(avail[rnd(avail.length)]);
   seq.push(chosen);
-  screen.innerHTML='<div class="card spin"><div class="lbl">Au tour de <b>'+esc(team.name)+'</b></div><div class="big" id="spin">…</div></div>';
+  screen.innerHTML='<div class="card spin"><div class="lbl">Au tour <b>'+esc(deNom(team.name))+'</b></div><div class="big" id="spin">…</div></div>';
   fit();
   var el=$('spin'), k=0;
   (function tick(){
@@ -448,7 +466,7 @@ function renderQuestion(){
   var stepTxt=t.step===3?'🧀 Question camembert':'Question '+t.step+' sur 3';
   var html='<div class="card"><div class="chips">'+
     '<span class="chip" style="background:'+c.color+'">'+c.icon+' '+esc(c.label)+'</span>'+
-    '<span class="step">'+stepTxt+'</span><span class="dots">'+dots+'</span></div>'+
+    '<span class="step">'+stepTxt+(q.num?' · n°'+q.num:'')+'</span><span class="dots">'+dots+'</span></div>'+
     '<div class="question">'+esc(q.q)+'</div><div class="opts">';
   t.order.forEach(function(k,i){
     var cls='opt';
@@ -459,19 +477,28 @@ function renderQuestion(){
   if(!done) html+='<div class="help" id="help">Touchez une réponse pour la sélectionner</div>';
   if(done){
     var other=G.teams[nextIdx()].name, msg;
-    if(ok && t.step<3) msg='<b>✅ Bonne réponse !</b>'+esc(team.name)+' passe à la question '+(t.step===2?'camembert 🧀':'suivante')+'.';
-    else if(ok) msg='<b>🧀 Camembert '+esc(c.label)+' gagné !</b>'+esc(team.name)+' remporte ce thème.';
-    else msg='<b>❌ Raté…</b>'+(t.step===3?'Pas de camembert cette fois. ':'')+'Au tour de '+esc(other)+'.';
+    if(ok && t.step<3) msg='<b>✅ Bonne réponse !</b>'+(t.step===2?'Question camembert 🧀':'Question suivante')+' pour '+esc(dansPhrase(team.name))+'.';
+    else if(ok) msg='<b>🧀 Camembert '+esc(c.label)+' gagné !</b>Ce thème est acquis pour '+esc(dansPhrase(team.name))+'.';
+    else msg='<b>❌ Raté…</b>'+(t.step===3?'Pas de camembert cette fois. ':'')+'Au tour '+esc(deNom(other))+'.';
     html+='<div class="feedback '+(ok?'ok':'ko')+'">'+msg+(q.exp?'<div class="exp">'+esc(q.exp)+'</div>':'')+'</div>'+
           '<div class="nextwrap"><button class="btn" id="next">Continuer</button></div>';
   }
   html+='</div>';
   screen.innerHTML=html;
+  if(done) showReport(q,c);
   fit();
   if(done){ $('next').addEventListener('click',afterAnswer); }
   else Array.prototype.forEach.call(screen.querySelectorAll('.opt'),function(b){
     b.addEventListener('click',function(){onOptClick(+b.getAttribute('data-i'));});
   });
+}
+
+// Lien WhatsApp prérempli ; le joueur complète l'explication avant d'envoyer
+function showReport(q,c){
+  var msg='QuiQueQuoi : je signale la question '+(q.num?'n°'+q.num:'(sans numéro)')+' ('+c.label+').\n« '+q.q+' »\n\nLe problème : ';
+  var a=$('report');
+  a.href='https://wa.me/'+WHATSAPP_NUMERO+'?text='+encodeURIComponent(msg);
+  a.hidden=false;
 }
 
 var selIdx = null, selTime = 0, selTimer = null;
@@ -522,7 +549,7 @@ function afterAnswer(){
 function win(i){
   G.over=true; G.turn=null; G.current=i; renderBoard(); clearSave(); play('win');
   screen.innerHTML='<div class="card win"><div class="trophy">🏆</div><h1>'+esc(G.teams[i].name)+'</h1>'+
-    '<p style="font-size:1.3rem;margin:6px 0 18px">remporte la partie avec tous les camemberts !</p>'+
+    '<p style="font-size:1.3rem;margin:6px 0 18px">Victoire, avec tous les camemberts !</p>'+
     '<button class="btn" id="again">Rejouer</button></div>';
   fit();
   $('again').addEventListener('click',function(){G=null;renderBoard();showHome();});
