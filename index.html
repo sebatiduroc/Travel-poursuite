@@ -178,6 +178,7 @@ var WHATSAPP_NUMERO = atob(WHATSAPP_CODE).split('').reverse().join('');
 var REJOUE_APRES_CAMEMBERT = false;   // true : l'équipe qui gagne un camembert rejoue tout de suite
 var SAVE_KEY = 'quiz-camembert-v1';
 var SND_KEY = 'quiz-camembert-son';
+var ASKED_KEY = 'quiz-camembert-posees-v1';   // numéros des questions déjà posées, par catégorie
 var MIN_TEAMS = 2, MAX_TEAMS = 6;
 var CONFIRM_DELAY = 700;   // ms avant que le 2e clic puisse valider la réponse sélectionnée
 var DEFAULT_NAMES = ['Les Conducteurs','Les Passagers','Les Voyageurs','Les Routards','Les Étoiles','Les Champions'];
@@ -215,6 +216,16 @@ function deNom(n){
   if((m=n.match(/^le\s+(.*)$/i))) return 'du '+m[1];
   if(/^(la\s|l['’])/i.test(n)) return 'de '+dansPhrase(n);
   return (/^[aàâeéèêëiîïoôuùûœæh]/i.test(n)?'d’':'de ')+n;
+}
+
+/* ===== Mémoire des questions posées (conservée d'une partie à l'autre) : {sport:[1,5,…], cinema:[…]} ===== */
+var posees = {};
+try{ posees = JSON.parse(localStorage.getItem(ASKED_KEY)) || {}; }catch(e){}
+function cle(q){return q.num!==null ? q.num : q.q;}   // numéro dans le fichier (à défaut, le texte)
+function ecritPosees(){try{localStorage.setItem(ASKED_KEY,JSON.stringify(posees));}catch(e){}}
+function marquePosee(q){
+  var l=posees[q.cat]||(posees[q.cat]=[]);
+  if(l.indexOf(cle(q))<0){ l.push(cle(q)); ecritPosees(); }
 }
 
 /* ===== Chrono : temps de réflexion, de l'affichage de la question à la validation (1 tour = 6 s) ===== */
@@ -467,7 +478,7 @@ function showHome(){
 
 function newGame(names){
   var debut=rnd(names.length);
-  G={teams:names.map(function(n){return {name:n,w:[],good:0,ms:0};}),current:debut,first:debut,used:[],turn:null,over:false};
+  G={teams:names.map(function(n){return {name:n,w:[],good:0,ms:0};}),current:debut,first:debut,turn:null,over:false};
   save(); startTurn();
 }
 function resume(s){
@@ -503,11 +514,14 @@ function startTurn(){
 function pickQuestion(catId,lvl){
   function idx(l){var r=[];QUESTIONS.forEach(function(q,i){if(q.cat===catId&&(l===null||q.lvl===l))r.push(i);});return r;}
   var pool=idx(lvl); if(!pool.length) pool=idx(null);
-  var seen=G.turn.seen;
-  var free=pool.filter(function(i){return G.used.indexOf(i)<0 && seen.indexOf(i)<0;});
+  var deja=posees[catId]||[];
+  var free=pool.filter(function(i){return deja.indexOf(cle(QUESTIONS[i]))<0;});
   if(!free.length){
-    G.used=G.used.filter(function(i){return pool.indexOf(i)<0;});   // toutes vues : on recycle
-    free=pool.filter(function(i){return seen.indexOf(i)<0;});
+    // Toutes posées : on oublie celles-ci, pour cette catégorie et ce niveau seulement
+    var cles=pool.map(function(i){return cle(QUESTIONS[i]);});
+    posees[catId]=deja.filter(function(k){return cles.indexOf(k)<0;});
+    ecritPosees();
+    free=pool.filter(function(i){return G.turn.seen.indexOf(i)<0;});
     if(!free.length) free=pool;
   }
   return free[rnd(free.length)];
@@ -515,7 +529,7 @@ function pickQuestion(catId,lvl){
 function nextQuestion(step){
   var t=G.turn;
   t.step=step; t.q=pickQuestion(t.cat,step===3?'C':'N');
-  t.seen.push(t.q); t.order=shuffle([0,1,2,3]); t.picked=null;
+  t.seen.push(t.q); marquePosee(QUESTIONS[t.q]); t.order=shuffle([0,1,2,3]); t.picked=null;
   save(); renderQuestion();
 }
 
@@ -598,7 +612,7 @@ function onOptClick(i){
 
 function answer(i){
   var t=G.turn; if(t.picked!==null) return;
-  t.picked=i; G.used.push(t.q);
+  t.picked=i;
   var ok=t.order[i]===0;
   if(ok) G.teams[G.current].good=(G.teams[G.current].good||0)+1;
   if(ok && t.step===3){ var w=G.teams[G.current].w; if(w.indexOf(t.cat)<0) w.push(t.cat); }
