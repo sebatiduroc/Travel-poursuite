@@ -35,6 +35,9 @@
   .team .name{font-weight:700;font-size:1.05rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .team svg{width:92px;height:92px;display:block;margin:6px auto 2px}
   .team .count{font-size:.95rem;color:var(--muted)}
+  /* Progression sur la part en cours : clignote jusqu'à la réponse suivante */
+  .team .enjeu{animation:clignote .9s ease-in-out infinite}
+  @keyframes clignote{0%,100%{opacity:1}50%{opacity:.15}}
   .team .icons{min-height:1.6em;font-size:1.15rem;letter-spacing:2px}
   #board.n3 .team svg{width:72px;height:72px}
   #board.n4 .team svg,#board.n5 .team svg,#board.n6 .team svg{width:56px;height:56px}
@@ -276,13 +279,20 @@ function playableCats(){
 }
 
 /* ===== Affichage : tableau des équipes ===== */
-function pie(owned){
-  var cx=50,cy=50,r=46,n=CATS.length,out='';
+// enjeu (facultatif) : {cat, tiers} = part en cours et nombre de tiers réussis (1 ou 2), comptés depuis le centre
+function pie(owned,enjeu){
+  var cx=50,cy=50,r=46,r0=9,n=CATS.length,out='';
+  function pt(a,ray){return (cx+ray*Math.cos(a)).toFixed(2)+' '+(cy+ray*Math.sin(a)).toFixed(2);}
   CATS.forEach(function(c,i){
     var a1=(-90+i*360/n)*Math.PI/180, a2=(-90+(i+1)*360/n)*Math.PI/180;
     var d='M'+cx+' '+cy+' L'+(cx+r*Math.cos(a1)).toFixed(2)+' '+(cy+r*Math.sin(a1)).toFixed(2)+
           ' A'+r+' '+r+' 0 0 1 '+(cx+r*Math.cos(a2)).toFixed(2)+' '+(cy+r*Math.sin(a2)).toFixed(2)+' Z';
     out+='<path d="'+d+'" fill="'+(owned.indexOf(c.id)>=0?c.color:'#303a55')+'" stroke="#1a2133" stroke-width="2.5"/>';
+    if(enjeu && enjeu.cat===c.id && owned.indexOf(c.id)<0){
+      var rm=r0+(r-r0)*enjeu.tiers/3;
+      out+='<path class="enjeu" d="M'+pt(a1,r0)+' L'+pt(a1,rm)+' A'+rm+' '+rm+' 0 0 1 '+pt(a2,rm)+
+           ' L'+pt(a2,r0)+' A'+r0+' '+r0+' 0 0 0 '+pt(a1,r0)+' Z" fill="'+c.color+'" stroke="#1a2133" stroke-width="1.5"/>';
+    }
   });
   return '<svg viewBox="0 0 100 100" aria-hidden="true">'+out+'<circle cx="50" cy="50" r="9" fill="#1a2133"/></svg>';
 }
@@ -291,12 +301,18 @@ function renderBoard(){
   document.body.classList.toggle('playing',!!G);
   if(!G){screen.style.fontSize='';board.hidden=true;resetBtn.hidden=true;return;}
   var total=playableCats().length;
+  // Bonnes réponses d'affilée dans le tour en cours (0 après une erreur)
+  var enjeu=null, tr=G.turn;
+  if(tr && !G.over && tr.q!=null){
+    var reussies = tr.picked===null ? tr.step-1 : (tr.order[tr.picked]===0 ? tr.step : 0);
+    if(reussies===1 || reussies===2) enjeu={cat:tr.cat, tiers:reussies};
+  }
   board.hidden=false; resetBtn.hidden=false;
   board.className='n'+G.teams.length;
   board.innerHTML=G.teams.map(function(t,i){
     var icons=t.w.map(function(id){return cat(id).icon;}).join(' ');
     return '<div class="team'+(i===G.current && !G.over?' active':'')+'">'+
-      '<div class="name">'+esc(t.name)+'</div>'+pie(t.w)+
+      '<div class="name">'+esc(t.name)+'</div>'+pie(t.w, i===G.current ? enjeu : null)+
       '<div class="count">🧀 '+t.w.length+' / '+total+'</div>'+
       '<div class="icons">'+icons+'</div></div>';
   }).join('');
