@@ -35,8 +35,8 @@
   .team .name{font-weight:700;font-size:1.05rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .team svg{width:92px;height:92px;display:block;margin:6px auto 2px}
   .team .count{font-size:.95rem;color:var(--muted)}
-  /* Le camembert de l'équipe qui joue tourne sur lui-même : un tour en 6 s */
-  .team.active svg{animation:tourne 6s linear infinite}
+  /* Le camembert tourne tant que son équipe réfléchit à une question : un tour en 6 s */
+  .team svg.tourne{animation:tourne 6s linear infinite}
   @keyframes tourne{to{transform:rotate(360deg)}}
   /* Progression sur la part en cours : clignote jusqu'à la réponse suivante */
   .team .enjeu{animation:clignote .9s ease-in-out infinite}
@@ -217,7 +217,7 @@ function deNom(n){
   return (/^[aàâeéèêëiîïoôuùûœæh]/i.test(n)?'d’':'de ')+n;
 }
 
-/* ===== Chrono : temps pendant lequel chaque camembert tourne (1 tour = 6 s) ===== */
+/* ===== Chrono : temps de réflexion, de l'affichage de la question à la validation (1 tour = 6 s) ===== */
 var TOUR_MS = 6000;
 var chrono = {i:null, t0:0};
 function compte(){
@@ -227,12 +227,23 @@ function compte(){
 }
 function lanceChrono(){
   compte();
-  chrono.i = (G && !G.over && !document.hidden) ? G.current : null;
+  var t=G && !G.over && G.turn;
+  chrono.i = (t && t.q!=null && t.picked===null && !document.hidden) ? G.current : null;
+}
+// L'angle de chaque camembert correspond à son temps décompté : il tourne pendant la réflexion, sinon il reste figé
+function tourneCamemberts(){
+  if(!G) return;
+  Array.prototype.forEach.call(board.querySelectorAll('.team svg'),function(svg,i){
+    var reste=(G.teams[i].ms||0)%TOUR_MS, actif=i===chrono.i;
+    svg.classList.toggle('tourne',actif);
+    svg.style.animationDelay=actif ? -reste+'ms' : '';
+    svg.style.transform=actif ? '' : 'rotate('+(reste*360/TOUR_MS)+'deg)';
+  });
 }
 // Écran éteint ou page quittée : le chrono s'arrête
 document.addEventListener('visibilitychange',function(){
   if(document.hidden){ if(G && !G.over) save(); chrono.i=null; }
-  else lanceChrono();
+  else{ lanceChrono(); tourneCamemberts(); }
 });
 window.addEventListener('pagehide',function(){ if(G && !G.over) save(); });
 
@@ -352,9 +363,7 @@ function renderBoard(){
       '<div class="count">🧀 '+t.w.length+' / '+total+'</div>'+
       '<div class="icons">'+icons+'</div></div>';
   }).join('');
-  // Le tableau est redessiné à chaque étape : on reprend la rotation à l'angle courant, sans à-coup
-  var actif=board.querySelector('.team.active svg');
-  if(actif) actif.style.animationDelay=-(Date.now()%6000)+'ms';
+  tourneCamemberts();
 }
 
 /* ===== Plein écran et ajustement à l'écran ===== */
@@ -437,7 +446,7 @@ function showHome(){
     '<button class="btn" id="go">Jouer !</button>'+warn+'</div>'+
     '<div class="card"><h2>Règles</h2><p class="hint" style="margin:0;font-size:1rem">'+
     'Un thème est tiré au hasard. Bonne réponse : deuxième question du même thème. Encore bonne : question camembert, et si elle est réussie, '+
-    'l\'équipe gagne le camembert du thème. Une mauvaise réponse passe la main à l\'équipe suivante. Dès qu\'une équipe réunit tous les camemberts, on termine la manche pour que chacune ait joué autant de tours. Parmi les camemberts complets, la victoire va au plus grand nombre de bonnes réponses, puis, en cas d\'égalité, au camembert qui a le moins tourné (un tour = 6 secondes de jeu).</p></div>';
+    'l\'équipe gagne le camembert du thème. Une mauvaise réponse passe la main à l\'équipe suivante. Dès qu\'une équipe réunit tous les camemberts, on termine la manche pour que chacune ait joué autant de tours. Parmi les camemberts complets, la victoire va au plus grand nombre de bonnes réponses, puis, en cas d\'égalité, au camembert qui a le moins tourné (il tourne pendant que l\'équipe réfléchit, un tour = 6 secondes).</p></div>';
   drawTeams();
   $('minus').addEventListener('click',function(){ if(setup.n>MIN_TEAMS){setup.n--;drawTeams();} });
   $('plus').addEventListener('click',function(){ if(setup.n<MAX_TEAMS){setup.n++;drawTeams();} });
