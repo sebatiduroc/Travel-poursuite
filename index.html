@@ -96,9 +96,12 @@
   .spin .lbl{color:var(--muted);margin-bottom:14px}
 
   .spinlogo{display:block;margin:12px auto 0}
-  /* Pendant le tirage, les couleurs passent d'un triangle du « ? » à l'autre */
+  /* Pendant le tirage, les couleurs passent d'un triangle du « ? » à l'autre, et d'une part du camembert à l'autre */
   .spinlogo .tri{animation:rotcoul 1.05s step-end infinite}
   @keyframes rotcoul{0.000%{fill:#f97316}14.286%{fill:#ec4899}28.571%{fill:#3b82f6}42.857%{fill:#22c55e}57.143%{fill:#eab308}71.429%{fill:#14b8a6}85.714%{fill:#a855f7}100%{fill:#f97316}}
+  /* Logo en transit entre l'écran de tirage et l'écran de question */
+  .vollogo{position:fixed;transform-origin:0 0;pointer-events:none;z-index:5}
+  .vollogo>*{position:absolute;left:0;top:0;width:100%;height:100%;margin:0}
   .win{text-align:center;padding:26px 10px}
   .win .trophy{font-size:4rem}
   .rang{list-style:none;margin:14px 0;padding:0;display:grid;gap:8px;text-align:left}
@@ -414,24 +417,57 @@ function logoAnime(taille){
   }).join('');
   function bord(a){return (256+52*Math.sin(a)).toFixed(1)+' '+(438-52*Math.cos(a)).toFixed(1);}
   CATS.forEach(function(c,i){
-    out+='<path d="M256 438 L'+bord(i*2*Math.PI/7)+' A52 52 0 0 1 '+bord((i+1)*2*Math.PI/7)+' Z" fill="'+c.color+'"/>';
+    out+='<path d="M256 438 L'+bord(i*2*Math.PI/7)+' A52 52 0 0 1 '+bord((i+1)*2*Math.PI/7)+' Z" class="tri" fill="'+c.color+'" style="animation-delay:'+(-i*0.15).toFixed(2)+'s"/>';
   });
   var div=document.createElement('div');
   div.innerHTML='<svg class="spinlogo" viewBox="0 0 512 512" width="'+taille+'" height="'+taille+'" aria-hidden="true" stroke="#0f1420" stroke-width="5" stroke-linejoin="round">'+out+'</svg>';
   return div.firstChild;
 }
+// Image unique, chargée dès le départ : aucun clignotement quand elle prend le relais
+var icone=new Image(), iconeKo=false;
+icone.alt=''; icone.className='spinlogo';
+icone.onerror=function(){ iconeKo=true; icone.remove(); };
+icone.src='icon.svg';
 function poseLogo(){
   var ancien=screen.querySelector('.spinlogo'); if(ancien) ancien.remove();
   if(!logoVoulu || !screen.firstElementChild) return;
   var taille=Math.floor(Math.min(screen.clientHeight-screen.firstElementChild.offsetHeight-16, screen.clientWidth*0.7, 280));
   if(taille<60) return;   // pas assez de place : pas de logo
   if(logoVoulu==='tirage'){ screen.appendChild(logoAnime(taille)); return; }
-  var logo=new Image(); logo.src='icon.svg'; logo.alt=''; logo.className='spinlogo';
-  logo.width=logo.height=taille;
-  logo.onerror=function(){logo.remove();};
-  screen.appendChild(logo);
+  if(iconeKo) return;
+  icone.width=icone.height=taille;
+  screen.appendChild(icone);
+}
+// Pendant que le thème reste affiché, le logo glisse et change de taille jusqu'à sa place sous la question
+var DUREE_VOL=1000, vol=null;
+function finVol(){ if(vol){ vol.remove(); vol=null; } }
+function envoleLogo(htmlQuestion){
+  var logo=screen.querySelector('.spinlogo'), carte=screen.firstElementChild;
+  if(!logo || !logo.animate || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var de=logo.getBoundingClientRect(), police=screen.style.fontSize;
+  // Mise en page de la question, mesurée puis retirée avant tout affichage
+  screen.innerHTML=htmlQuestion; logoVoulu=true; fitScreen(); poseLogo();
+  var cible=screen.querySelector('.spinlogo'), vers=cible && cible.getBoundingClientRect();
+  logoVoulu=false; screen.innerHTML=''; screen.appendChild(carte); screen.style.fontSize=police;
+
+  vol=document.createElement('div'); vol.className='vollogo';
+  vol.style.cssText='left:'+de.left+'px;top:'+de.top+'px;width:'+de.width+'px;height:'+de.height+'px';
+  vol.appendChild(logo); document.body.appendChild(vol);
+  var opt={duration:DUREE_VOL,easing:'cubic-bezier(.45,0,.2,1)',fill:'forwards'};
+  // Pas de place sous la question : le logo se réduit jusqu'à un point en bas de l'écran
+  var bas=screen.getBoundingClientRect().bottom;
+  var x=vers?vers.left-de.left:de.width/2, y=vers?vers.top-de.top:bas-de.top, k=vers?vers.width/de.width:0;
+  vol.animate([{transform:'none'},{transform:'translate('+x+'px,'+y+'px) scale('+k+')'}],opt);
+  // Fondu du logo multicolore vers l'icône
+  if(vers && !iconeKo){
+    var img=icone.cloneNode(); img.removeAttribute('width'); img.removeAttribute('height');
+    vol.appendChild(img);
+    img.animate([{opacity:0},{opacity:1}],opt);
+    logo.animate([{opacity:1},{opacity:1,offset:.5},{opacity:0}],opt);
+  }
 }
 function fit(){
+  finVol();
   if(!G || board.hidden) return;
   var ancien=screen.querySelector('.spinlogo'); if(ancien) ancien.remove();
   fitNames(); fitScreen(); poseLogo();
@@ -473,6 +509,7 @@ function drawTeams(){
 }
 
 function showHome(){
+  finVol();
   var saved=load(), btns='';
   if(saved && saved.teams && !saved.over){
     btns+='<button class="btn" id="resume">▶ Reprendre la partie ('+saved.teams.map(function(t){return esc(t.name);}).join(', ')+')</button>';
@@ -539,7 +576,10 @@ function startTurn(){
   var el=$('spin'), k=0;
   (function tick(){
     var c=seq[k]; el.textContent=c.icon+' '+c.label; el.style.background=c.color;
-    if(k===seq.length-1){ logoVoulu=false; poseLogo(); setTimeout(function(){nextQuestion(1);},1100); return; }
+    if(k===seq.length-1){
+      var tour=G.turn; prepareQuestion(1); envoleLogo(htmlQuestion()); logoVoulu=false;
+      setTimeout(function(){ if(G && G.turn===tour) renderQuestion(); },1100); return;
+    }
     k++; setTimeout(tick,70+k*22);
   })();
 }
@@ -564,17 +604,16 @@ function pickQuestion(catId,lvl){
   }
   return free[rnd(free.length)];
 }
-function nextQuestion(step){
+function nextQuestion(step){ prepareQuestion(step); renderQuestion(); }
+function prepareQuestion(step){
   var t=G.turn;
   t.step=step; t.q=pickQuestion(t.cat,step===3?'C':'N');
   t.seen.push(t.q); marquePosee(QUESTIONS[t.q]); (G.jouees||(G.jouees=[])).push(cle(QUESTIONS[t.q])); t.order=shuffle([0,1,2,3]); t.picked=null;
-  save(); renderQuestion();
+  save();
 }
 
 /* Affichage de la question */
-function renderQuestion(){
-  resetSel();
-  renderBoard();
+function htmlQuestion(){
   var t=G.turn, q=QUESTIONS[t.q], c=cat(t.cat), team=G.teams[G.current];
   var answers=[q.good].concat(q.bad);
   var done=t.picked!==null;
@@ -604,6 +643,13 @@ function renderQuestion(){
           '<div class="nextwrap"><button class="btn" id="next">Continuer</button></div>';
   }
   html+='</div>';
+  return html;
+}
+function renderQuestion(){
+  finVol();
+  resetSel();
+  renderBoard();
+  var t=G.turn, q=QUESTIONS[t.q], c=cat(t.cat), done=t.picked!==null, html=htmlQuestion();
   screen.innerHTML=html;
   if(done) showReport(q,c);
   logoVoulu=!done;   // présent tant que le camembert tourne
