@@ -5,9 +5,11 @@
 # NIVEAU : N = question normale (les 2 premières du tour), C = question camembert (la 3e)
 # Ne pas utiliser le caractère | dans le texte. Les lignes qui commencent par # sont ignorées.
 # Le jeu mélange l'ordre des réponses : la bonne réponse se met toujours en premier ici.
-# Contenu : 90 questions par thème (60 N + 30 C), soit 630 questions.
+# Contenu : 140 questions par thème (93 N + 47 C), soit 980 questions.
+# Organisation : un bloc par thème, puis les lots 1 à 3 d'origine et le lot 4 (nouvelles questions).
 
 # ==================== SPORT ====================
+# ---------- SPORT (lot 1) ----------
 Sport|N|Combien de joueurs composent une équipe de rugby à XV sur le terrain ?|15|13|11|12|Le rugby à XIII, lui, en compte 13.
 Sport|N|Dans quelle ville se sont déroulés les Jeux olympiques d'été de 2024 ?|Paris|Londres|Tokyo|Los Angeles|Paris les avait déjà accueillis en 1900 et 1924.
 Sport|N|Combien de joueurs, gardien compris, une équipe de football aligne-t-elle sur le terrain ?|11|10|9|12|
@@ -38,200 +40,6 @@ Sport|C|Quel nageur américain a remporté 23 médailles d'or olympiques ?|Micha
 Sport|C|Combien de fois Bernard Hinault a-t-il gagné le Tour de France ?|5|3|4|7|Il l'a remporté en 1978, 1979, 1981, 1982 et 1985.
 Sport|C|À quelle hauteur se trouve un panier de basket-ball ?|3,05 m|2,85 m|3,25 m|2,75 m|10 pieds, soit 3,05 mètres, quel que soit le niveau de jeu.
 Sport|C|Dans quelle ville française ont eu lieu les premiers Jeux olympiques d'hiver, en 1924 ?|Chamonix|Grenoble|Albertville|Megève|
-
-# ==================== CINÉMA ====================
-Cinéma|N|Qui a réalisé le film « Pulp Fiction » ?|Quentin Tarantino|Martin Scorsese|Steven Spielberg|David Fincher|Le film a reçu la Palme d'or à Cannes en 1994.
-Cinéma|N|Quel acteur incarne Obélix dans « Astérix et Obélix contre César » (1999) ?|Gérard Depardieu|Christian Clavier|Jean Reno|Jean-Paul Belmondo|Christian Clavier, lui, joue Astérix.
-Cinéma|N|Qui a réalisé le film « Titanic » (1997) ?|James Cameron|Steven Spielberg|Ridley Scott|Christopher Nolan|
-Cinéma|N|Quel acteur incarne le capitaine Jack Sparrow dans « Pirates des Caraïbes » ?|Johnny Depp|Orlando Bloom|Brad Pitt|Tom Cruise|
-Cinéma|N|Avec quel acteur Louis de Funès joue-t-il dans « La Grande Vadrouille » ?|Bourvil|Jean Gabin|Jean Marais|Fernandel|Le film est sorti en 1966.
-Cinéma|N|Quel film de 2011 met en scène le duo Omar Sy et François Cluzet ?|Intouchables|Les Visiteurs|Bienvenue chez les Ch'tis|Taxi|
-Cinéma|N|Quel festival remet la Palme d'or ?|Le festival de Cannes|La Mostra de Venise|La Berlinale|Le festival de Deauville|
-Cinéma|N|Dans quelle ville a lieu la cérémonie des Oscars ?|Los Angeles|New York|Las Vegas|San Francisco|
-Cinéma|N|Quel réalisateur a signé « Inception » et « Interstellar » ?|Christopher Nolan|Denis Villeneuve|Ridley Scott|James Cameron|
-Cinéma|N|Quelle actrice incarne Hermione Granger dans la saga Harry Potter ?|Emma Watson|Emma Stone|Keira Knightley|Natalie Portman|
-Cinéma|N|Quel studio a produit « Toy Story », premier long métrage entièrement en images de synthèse ?|Pixar|DreamWorks|Illumination|Ghibli|Le film est sorti en 1995.
-Cinéma|N|Quel écrivain est à l'origine de « Le Seigneur des anneaux » ?|J. R. R. Tolkien|C. S. Lewis|J. K. Rowling|George R. R. Martin|
-Cinéma|N|Quel acteur incarne Iron Man dans les films Marvel ?|Robert Downey Jr.|Chris Evans|Chris Hemsworth|Mark Ruffalo|
-Cinéma|N|Quel film de Hayao Miyazaki a reçu l'Oscar du meilleur film d'animation en 2003 ?|Le Voyage de Chihiro|Princesse Mononoké|Mon voisin Totoro|Le Château ambulant|
-Cinéma|N|Quel acteur français est le héros de « OSS 117 : Le Caire, nid d'espions » ?|Jean Dujardin|Gad Elmaleh|Omar Sy|Dany Boon|
-Cinéma|N|Quel réalisateur français a signé « Léon » et « Le Grand Bleu » ?|Luc Besson|Jean-Pierre Jeunet|Claude Lelouch|Jacques Audiard|
-Cinéma|N|Quelle actrice française a reçu l'Oscar de la meilleure actrice en 2008 pour « La Môme » ?|Marion Cotillard|Audrey Tautou|Isabelle Adjani|Catherine Deneuve|Elle y incarnait la chanteuse Édith Piaf.
-Cinéma|N|Quel acteur incarne le Joker dans « The Dark Knight » (2008) ?|Heath Ledger|Joaquin Phoenix|Jack Nicholson|Jared Leto|Il a reçu un Oscar à titre posthume pour ce rôle.
-Cinéma|N|Quel film de Steven Spielberg sorti en 1993 met en scène des dinosaures ramenés à la vie ?|Jurassic Park|Godzilla|Jumanji|King Kong|
-Cinéma|N|Quel acteur joue le rôle-titre de « Forrest Gump » ?|Tom Hanks|Tom Cruise|Kevin Costner|Bruce Willis|
-Cinéma|C|Quel film muet en noir et blanc, réalisé par Michel Hazanavicius, a reçu l'Oscar du meilleur film en 2012 ?|The Artist|Hugo Cabret|Le Discours d'un roi|Intouchables|Jean Dujardin a aussi reçu l'Oscar du meilleur acteur.
-Cinéma|C|Quel film a remporté la Palme d'or à Cannes en 2019 ?|Parasite|Joker|Once Upon a Time... in Hollywood|Portrait de la jeune fille en feu|Il a aussi remporté l'Oscar du meilleur film l'année suivante.
-Cinéma|C|Quel film de Dany Boon, sorti en 2008, a dépassé les 20 millions d'entrées en France ?|Bienvenue chez les Ch'tis|Astérix aux Jeux olympiques|Le Petit Nicolas|Taxi 4|
-Cinéma|C|Combien d'Oscars « Titanic » a-t-il remportés ?|11|9|14|7|Un record égalé par « Ben-Hur » et « Le Retour du roi ».
-Cinéma|C|Quel réalisateur a tourné « Apocalypse Now » ?|Francis Ford Coppola|Oliver Stone|Stanley Kubrick|Martin Scorsese|Le film est sorti en 1979.
-Cinéma|C|Quel film de Stanley Kubrick, sorti en 1968, met en scène l'ordinateur HAL 9000 ?|2001 : l'Odyssée de l'espace|Orange mécanique|Shining|Full Metal Jacket|
-Cinéma|C|Quel acteur est le seul à avoir reçu trois Oscars du meilleur acteur ?|Daniel Day-Lewis|Jack Nicholson|Marlon Brando|Tom Hanks|Pour « My Left Foot », « There Will Be Blood » et « Lincoln ».
-Cinéma|C|Quel est le premier long métrage d'animation de Disney, sorti en 1937 ?|Blanche-Neige et les Sept Nains|Pinocchio|Bambi|Dumbo|
-Cinéma|C|Qui a réalisé « Le Fabuleux Destin d'Amélie Poulain » ?|Jean-Pierre Jeunet|Michel Gondry|Luc Besson|François Ozon|
-Cinéma|C|Dans quelle ville se tient la Mostra, le plus ancien festival de cinéma du monde ?|Venise|Cannes|Berlin|Locarno|Elle existe depuis 1932.
-
-# ==================== SCIENCES ====================
-Sciences|N|Quel est le symbole chimique de l'or ?|Au|Or|Ag|Fe|Au vient du latin « aurum ». Ag est le symbole de l'argent.
-Sciences|N|Combien de planètes compte le système solaire ?|8|9|7|10|Pluton a été reclassée planète naine en 2006.
-Sciences|N|Quelle planète est la plus proche du Soleil ?|Mercure|Vénus|Mars|La Terre|
-Sciences|N|Quel gaz les plantes absorbent-elles pour la photosynthèse ?|Le dioxyde de carbone|L'oxygène|L'azote|L'hydrogène|Elles rejettent de l'oxygène en retour.
-Sciences|N|Quelle est la formule chimique de l'eau ?|H2O|CO2|O2|NaCl|Deux atomes d'hydrogène pour un atome d'oxygène.
-Sciences|N|Quelle planète est surnommée la planète rouge ?|Mars|Jupiter|Saturne|Mercure|Sa couleur vient de l'oxyde de fer à sa surface.
-Sciences|N|Quel organe pompe le sang dans notre corps ?|Le cœur|Le foie|Les poumons|Le rein|
-Sciences|N|À quelle température l'eau bout-elle au niveau de la mer ?|100 °C|90 °C|110 °C|120 °C|
-Sciences|N|Quel physicien a formulé la théorie de la relativité ?|Albert Einstein|Isaac Newton|Galilée|Niels Bohr|
-Sciences|N|Quel élément chimique a pour symbole O ?|L'oxygène|L'or|L'osmium|L'ozone|
-Sciences|N|Quelle est l'unité de mesure de la force ?|Le newton|Le joule|Le watt|Le pascal|
-Sciences|N|Quelle scientifique a reçu deux prix Nobel, l'un de physique et l'autre de chimie ?|Marie Curie|Rosalind Franklin|Irène Joliot-Curie|Lise Meitner|Elle a reçu le Nobel de physique en 1903 et celui de chimie en 1911.
-Sciences|N|Quelle est la plus grande planète du système solaire ?|Jupiter|Saturne|Neptune|Uranus|
-Sciences|N|Quel gaz forme la majeure partie de l'air que nous respirons ?|L'azote|L'oxygène|Le dioxyde de carbone|L'argon|L'air contient environ 78 % d'azote.
-Sciences|N|Comment s'appelle notre galaxie ?|La Voie lactée|Andromède|Le Triangle|Le Grand Nuage de Magellan|
-Sciences|N|Combien de dents compte un adulte, dents de sagesse comprises ?|32|28|30|36|
-Sciences|N|Quel est le seul métal liquide à température ambiante ?|Le mercure|Le plomb|L'étain|Le zinc|
-Sciences|N|Quel instrument sert à observer les étoiles et les planètes ?|Un télescope|Un microscope|Un sismographe|Un baromètre|
-Sciences|N|Quel savant est célèbre pour sa théorie de la gravitation universelle ?|Isaac Newton|Galilée|Copernic|Kepler|
-Sciences|N|Quel est l'organe principal de la respiration ?|Les poumons|Le cœur|L'estomac|Le foie|
-Sciences|C|Quelle est la vitesse approximative de la lumière dans le vide ?|300 000 km/s|30 000 km/s|3 000 000 km/s|150 000 km/s|Environ 299 792 km/s, soit sept fois et demie le tour de la Terre en une seconde.
-Sciences|C|Quel est l'élément chimique le plus abondant de l'Univers ?|L'hydrogène|L'hélium|L'oxygène|Le carbone|
-Sciences|C|Quel est l'os le plus long du corps humain ?|Le fémur|Le tibia|L'humérus|Le péroné|Il se trouve dans la cuisse.
-Sciences|C|Quel savant a découvert la pénicilline en 1928 ?|Alexander Fleming|Louis Pasteur|Robert Koch|Marie Curie|
-Sciences|C|Quelle particule de l'atome porte une charge électrique négative ?|L'électron|Le proton|Le neutron|Le photon|
-Sciences|C|Combien d'os compte le squelette d'un adulte ?|206|186|226|256|Un bébé en a plus de 300, qui se soudent en grandissant.
-Sciences|C|Quel est le pH d'une solution neutre, comme l'eau pure à 25 °C ?|7|0|10|14|
-Sciences|C|Qui fut le premier être humain à voyager dans l'espace, en 1961 ?|Youri Gagarine|Neil Armstrong|Alan Shepard|Valentina Terechkova|
-Sciences|C|Que représente le « c » dans la formule E = mc² ?|La vitesse de la lumière|La charge électrique|La chaleur|La capacité thermique|
-Sciences|C|Quelle est l'unité de mesure de la fréquence ?|Le hertz|Le watt|Le volt|Le lumen|
-
-# ==================== NATURE ====================
-Nature|N|Quel est le plus grand animal terrestre ?|L'éléphant d'Afrique|La girafe|Le rhinocéros blanc|L'hippopotame|La girafe est plus haute, mais l'éléphant est le plus lourd et le plus grand par la masse.
-Nature|N|Combien de pattes possède une araignée ?|8|6|10|12|Les insectes en ont 6, les araignées 8 : ce ne sont pas des insectes.
-Nature|N|Quel est le plus grand félin du monde ?|Le tigre|Le lion|Le jaguar|Le léopard|
-Nature|N|Quel arbre produit des glands ?|Le chêne|Le hêtre|Le châtaignier|Le noyer|
-Nature|N|Combien de pattes a un insecte ?|6|8|4|10|
-Nature|N|Quel est le plus grand océan du monde ?|L'océan Pacifique|L'océan Atlantique|L'océan Indien|L'océan Arctique|
-Nature|N|Comment appelle-t-on le petit de la vache ?|Le veau|Le poulain|Le chevreau|L'agneau|
-Nature|N|Quel oiseau qui ne vole pas vit en Antarctique ?|Le manchot|L'albatros|Le pélican|Le cormoran|Les pingouins, eux, vivent dans l'hémisphère nord.
-Nature|N|Quel insecte fabrique le miel ?|L'abeille|La guêpe|Le bourdon|La fourmi|
-Nature|N|Quelle est la plus grande forêt tropicale du monde ?|L'Amazonie|Le bassin du Congo|Bornéo|Sumatra|
-Nature|N|Quel est l'animal terrestre le plus rapide ?|Le guépard|Le lion|L'antilope|Le cheval|Il peut dépasser 100 km/h sur de courtes distances.
-Nature|N|Quel est le plus grand animal marin ?|La baleine bleue|Le cachalot|L'orque|Le requin-baleine|C'est le plus grand animal ayant jamais existé.
-Nature|N|Comment s'appelle le petit de la grenouille ?|Le têtard|L'alevin|Le chiot|Le faon|
-Nature|N|Quelle fleur tourne sa corolle vers le soleil ?|Le tournesol|La rose|Le coquelicot|La marguerite|
-Nature|N|Quel est l'animal le plus haut du monde ?|La girafe|L'éléphant|L'autruche|Le chameau|
-Nature|N|De quel arbre provient le liège ?|Le chêne-liège|Le pin|Le bouleau|Le hêtre|On récolte son écorce environ tous les neuf ans.
-Nature|N|Quel animal produit la soie ?|Le ver à soie|Le ver de terre|Le criquet|Le scarabée|
-Nature|N|Quelle partie de la plante absorbe l'eau dans le sol ?|Les racines|Les feuilles|Les fleurs|La tige|
-Nature|N|Comment s'appelle la transformation de la chenille en papillon ?|La métamorphose|La photosynthèse|La germination|La pollinisation|
-Nature|N|Quel reptile est célèbre pour changer de couleur ?|Le caméléon|Le crocodile|La tortue|Le serpent à sonnette|
-Nature|C|Quel est le seul mammifère capable de véritablement voler ?|La chauve-souris|L'écureuil volant|Le phalanger volant|Le pangolin|Les écureuils et phalangers « volants » ne font que planer.
-Nature|C|Quel est le plus grand désert chaud du monde ?|Le Sahara|Le Gobi|Le Kalahari|L'Atacama|
-Nature|C|Quel animal a la gestation la plus longue des mammifères terrestres, environ 22 mois ?|L'éléphant|La girafe|Le rhinocéros|L'hippopotame|
-Nature|C|Quel oiseau est capable de voler en marche arrière ?|Le colibri|Le martin-pêcheur|L'hirondelle|Le moineau|Il bat des ailes jusqu'à 80 fois par seconde.
-Nature|C|Combien de cœurs possède une pieuvre ?|3|2|1|4|Deux pour les branchies, un pour le reste du corps.
-Nature|C|Quel arbre détient le record de hauteur, avec plus de 110 mètres ?|Le séquoia côtier|Le baobab|Le chêne|Le sapin|
-Nature|C|Quel est le plus gros oiseau du monde ?|L'autruche|Le condor|L'émeu|Le casoar|Elle peut dépasser 2,5 mètres et 100 kg.
-Nature|C|Quel est le plus grand poisson du monde ?|Le requin-baleine|Le grand requin blanc|Le requin-marteau|Le requin-tigre|Il se nourrit surtout de plancton.
-Nature|C|Quel mammifère australien à bec de canard pond des œufs ?|L'ornithorynque|Le koala|Le kangourou|Le wombat|Il fait partie des monotrèmes, avec l'échidné.
-Nature|C|Quel animal australien possède des empreintes digitales presque identiques à celles des humains ?|Le koala|Le kangourou|Le wombat|Le diable de Tasmanie|Elles sont si proches qu'elles pourraient troubler une enquête.
-
-# ==================== HISTOIRE ====================
-Histoire|N|En quelle année a eu lieu la prise de la Bastille ?|1789|1792|1776|1804|Le 14 juillet 1789.
-Histoire|N|Quel roi de France était surnommé « le Roi-Soleil » ?|Louis XIV|Louis XVI|Louis XIII|Henri IV|Il a régné 72 ans, de 1643 à 1715.
-Histoire|N|Qui fut le premier président de la Ve République, élu en 1958 ?|Charles de Gaulle|Georges Pompidou|René Coty|François Mitterrand|
-Histoire|N|En quelle année a commencé la Première Guerre mondiale ?|1914|1912|1916|1918|
-Histoire|N|En quelle année s'est terminée la Seconde Guerre mondiale ?|1945|1944|1943|1946|
-Histoire|N|Quel empereur français a été définitivement vaincu à Waterloo ?|Napoléon Ier|Napoléon III|Louis XVIII|Charlemagne|C'était en 1815.
-Histoire|N|Quelle reine du Royaume-Uni a régné plus de 70 ans ?|Elizabeth II|Victoria|Elizabeth Ire|Anne|De 1952 à 2022.
-Histoire|N|Quel peuple a construit les pyramides de Gizeh ?|Les Égyptiens|Les Mayas|Les Romains|Les Grecs|
-Histoire|N|À quelle date célèbre-t-on la fête nationale française ?|Le 14 juillet|Le 11 novembre|Le 8 mai|Le 1er mai|
-Histoire|N|Quel navigateur a atteint l'Amérique en 1492 ?|Christophe Colomb|Vasco de Gama|Magellan|Jacques Cartier|
-Histoire|N|Quelle cité antique a été ensevelie par l'éruption du Vésuve en 79 ?|Pompéi|Carthage|Troie|Sparte|
-Histoire|N|Quelle jeune femme a mené des armées françaises contre les Anglais au XVe siècle ?|Jeanne d'Arc|Aliénor d'Aquitaine|Catherine de Médicis|Anne de Bretagne|
-Histoire|N|En quelle année le mur de Berlin est-il tombé ?|1989|1991|1985|1987|
-Histoire|N|Qui a lancé l'appel du 18 juin 1940 depuis Londres ?|Charles de Gaulle|Philippe Pétain|Jean Moulin|Winston Churchill|
-Histoire|N|Quel roi de France a été guillotiné en 1793 ?|Louis XVI|Louis XV|Charles X|Louis XVIII|
-Histoire|N|Quel peuple de l'Antiquité a inventé les Jeux olympiques ?|Les Grecs|Les Romains|Les Égyptiens|Les Perses|
-Histoire|N|Quel pays a offert la statue de la Liberté aux États-Unis ?|La France|L'Angleterre|L'Italie|L'Espagne|Elle a été inaugurée à New York en 1886.
-Histoire|N|Quel événement a eu lieu le 6 juin 1944 ?|Le débarquement de Normandie|La libération de Paris|La bataille de Verdun|La signature de l'armistice|
-Histoire|N|Quel peuple, mené par Vercingétorix, a résisté à Jules César ?|Les Gaulois|Les Francs|Les Huns|Les Vikings|La bataille d'Alésia a eu lieu en 52 avant J.-C.
-Histoire|N|Qui a mis au point l'imprimerie à caractères mobiles en Europe vers 1450 ?|Gutenberg|Léonard de Vinci|Galilée|Marco Polo|
-Histoire|C|En quelle année l'homme a-t-il marché pour la première fois sur la Lune ?|1969|1965|1972|1961|Neil Armstrong a posé le pied sur la Lune le 21 juillet 1969 (heure de Paris).
-Histoire|C|En quelle année Charlemagne a-t-il été couronné empereur ?|800|962|476|1066|C'était à Rome, le jour de Noël.
-Histoire|C|En quelle année a eu lieu la bataille de Hastings, où Guillaume le Conquérant a vaincu les Anglo-Saxons ?|1066|1215|1415|987|
-Histoire|C|Quel traité a fixé la paix avec l'Allemagne après la Première Guerre mondiale, en 1919 ?|Le traité de Versailles|Le traité de Rome|Le traité de Vienne|Le traité de Paris|
-Histoire|C|Qui a été Premier ministre britannique de mai 1940 à juillet 1945 ?|Winston Churchill|Neville Chamberlain|Clement Attlee|Margaret Thatcher|
-Histoire|C|En quelle année les billets et pièces en euros sont-ils entrés en circulation ?|2002|1999|2000|2004|L'euro existait déjà comme monnaie scripturale depuis 1999.
-Histoire|C|Quel pharaon est célèbre pour son tombeau découvert quasi intact en 1922 ?|Toutânkhamon|Ramsès II|Khéops|Akhenaton|Howard Carter a mené la fouille.
-Histoire|C|En quelle année Henri IV a-t-il signé l'édit de Nantes, favorable aux protestants ?|1598|1515|1685|1648|Louis XIV le révoquera en 1685.
-Histoire|C|En quelle année la peine de mort a-t-elle été abolie en France ?|1981|1977|1989|1974|Grâce à la loi portée par Robert Badinter.
-Histoire|C|Quelle bataille de 1805 a vu Napoléon vaincre les armées russe et autrichienne ?|Austerlitz|Waterloo|Trafalgar|Wagram|On l'appelle aussi la bataille des Trois Empereurs.
-
-# ==================== GÉOGRAPHIE ====================
-Géographie|N|Quelle est la capitale de l'Australie ?|Canberra|Sydney|Melbourne|Perth|Sydney est la plus grande ville, mais la capitale est Canberra.
-Géographie|N|Quel est le plus long fleuve de France ?|La Loire|La Seine|Le Rhône|La Garonne|La Loire mesure environ 1 000 km.
-Géographie|N|Quelle est la capitale de l'Italie ?|Rome|Milan|Naples|Venise|
-Géographie|N|Quel est le plus grand pays du monde par sa superficie ?|La Russie|Le Canada|La Chine|Les États-Unis|
-Géographie|N|Quel fleuve traverse Paris ?|La Seine|La Loire|La Marne|Le Rhône|
-Géographie|N|Quelle est la capitale du Canada ?|Ottawa|Toronto|Montréal|Vancouver|
-Géographie|N|Sur quel continent se trouve l'Égypte ?|En Afrique|En Asie|En Europe|En Amérique du Sud|
-Géographie|N|Quelle est la capitale de l'Espagne ?|Madrid|Barcelone|Séville|Valence|
-Géographie|N|Quel est le plus haut sommet du monde ?|L'Everest|Le K2|Le Mont Blanc|Le Kilimandjaro|Il culmine à environ 8 849 mètres.
-Géographie|N|Quelle mer borde le sud de la France ?|La Méditerranée|La Manche|La mer du Nord|La mer Baltique|
-Géographie|N|Quelle est la capitale du Japon ?|Tokyo|Kyoto|Osaka|Séoul|
-Géographie|N|Quelle ville américaine est surnommée « la Grosse Pomme » ?|New York|Los Angeles|Chicago|Washington|
-Géographie|N|Dans quel pays se trouve la tour de Pise ?|L'Italie|La France|L'Espagne|La Grèce|
-Géographie|N|Quelle est la capitale du Brésil ?|Brasilia|Rio de Janeiro|São Paulo|Salvador|
-Géographie|N|Quel est le plus petit pays du monde ?|Le Vatican|Monaco|Saint-Marin|Le Liechtenstein|Il couvre environ 0,44 km².
-Géographie|N|Quelle est la capitale de l'Allemagne ?|Berlin|Munich|Francfort|Hambourg|
-Géographie|N|Quelle chaîne de montagnes sépare la France de l'Espagne ?|Les Pyrénées|Les Alpes|Le Jura|Les Vosges|
-Géographie|N|Dans quelle région française se trouve la ville de Toulouse ?|L'Occitanie|La Nouvelle-Aquitaine|Provence-Alpes-Côte d'Azur|Auvergne-Rhône-Alpes|
-Géographie|N|Quel océan borde la côte ouest de la France ?|L'océan Atlantique|L'océan Indien|L'océan Pacifique|L'océan Arctique|
-Géographie|N|Dans quel pays se trouve la ville de Marrakech ?|Le Maroc|La Tunisie|L'Égypte|L'Algérie|
-Géographie|C|Quel est le plus haut sommet des Alpes ?|Le Mont Blanc|Le Cervin|Le Mont Rose|Le Grand Paradis|Il culmine à environ 4 800 mètres.
-Géographie|C|Quel est le pays le plus peuplé du monde depuis 2023 ?|L'Inde|La Chine|Les États-Unis|L'Indonésie|Elle a dépassé la Chine en 2023.
-Géographie|C|Quelle est la capitale de la Turquie ?|Ankara|Istanbul|Izmir|Antalya|Istanbul est la plus grande ville, mais pas la capitale.
-Géographie|C|Quel est le lac le plus profond du monde ?|Le lac Baïkal|Le lac Tanganyika|Le lac Supérieur|Le lac Victoria|Il dépasse 1 600 mètres de profondeur, en Sibérie.
-Géographie|C|Quelle est la capitale de la Nouvelle-Zélande ?|Wellington|Auckland|Christchurch|Queenstown|
-Géographie|C|Quel détroit sépare l'Espagne du Maroc ?|Le détroit de Gibraltar|Le Bosphore|Le détroit de Magellan|Le Pas de Calais|Il relie la Méditerranée à l'Atlantique.
-Géographie|C|Quel est le pays le plus étendu d'Afrique ?|L'Algérie|Le Soudan|La République démocratique du Congo|La Libye|
-Géographie|C|Quelle est la capitale de la Suisse ?|Berne|Zurich|Genève|Lausanne|
-Géographie|C|Quelle est la plus grande île de la Méditerranée ?|La Sicile|La Sardaigne|La Corse|Chypre|
-Géographie|C|Quel est le plus long fleuve d'Europe ?|La Volga|Le Danube|Le Rhin|La Loire|Elle traverse la Russie sur environ 3 500 km.
-
-# ==================== CULTURE GEEK ====================
-Culture geek|N|Dans Minecraft, quelle créature verte explose quand elle s'approche du joueur ?|Le creeper|Le zombie|Le squelette|L'enderman|Le creeper est né d'un bug de programmation lors de la création du jeu.
-Culture geek|N|Quel langage de programmation porte le nom d'un serpent ?|Python|Java|Ruby|Swift|Le nom vient des Monty Python, pas du reptile.
-Culture geek|N|Quel est le héros de la série de jeux vidéo « The Legend of Zelda » ?|Link|Zelda|Ganon|Mario|Zelda est la princesse, pas le héros.
-Culture geek|N|De quelle couleur est le hérisson star de Sega ?|Bleu|Rouge|Jaune|Vert|C'est Sonic.
-Culture geek|N|Quelle console portable de Nintendo est sortie en 1989 ?|La Game Boy|La Game Gear|La PSP|La Switch|
-Culture geek|N|Quelle entreprise fabrique l'iPhone ?|Apple|Samsung|Google|Microsoft|
-Culture geek|N|Comment s'appelle le petit maître Jedi vert de Star Wars ?|Yoda|Obi-Wan Kenobi|Mace Windu|Chewbacca|
-Culture geek|N|Comment s'appelle l'assistant vocal d'Apple ?|Siri|Alexa|Cortana|Bixby|
-Culture geek|N|Quelle série met en scène des guerres pour le Trône de fer ?|Game of Thrones|Vikings|The Witcher|Lost|
-Culture geek|N|Quel personnage jaune mange des pastilles dans un labyrinthe ?|Pac-Man|Kirby|Sonic|Donkey Kong|
-Culture geek|N|Comment s'appelle l'école de sorcellerie de Harry Potter ?|Poudlard|Beauxbâtons|Durmstrang|Serdaigle|Serdaigle est l'une des quatre maisons de Poudlard.
-Culture geek|N|Combien de bits compte un octet ?|8|4|16|10|
-Culture geek|N|Quel jeu consiste à assembler des pièces appelées tétrominos ?|Tetris|Puyo Puyo|Bejeweled|Candy Crush|Il a été créé en 1984 par Alekseï Pajitnov.
-Culture geek|N|Dans quelle série Walter White, professeur de chimie, devient fabricant de drogue ?|Breaking Bad|Narcos|Dexter|Mr. Robot|
-Culture geek|N|Quelle plateforme de streaming a produit la série « Stranger Things » ?|Netflix|Disney+|Prime Video|Canal+|
-Culture geek|N|Quel raccourci clavier permet de copier sous Windows ?|Ctrl + C|Ctrl + V|Ctrl + X|Ctrl + Z|
-Culture geek|N|Quel animal est la mascotte du système Linux ?|Un manchot|Un chat|Un loup|Un panda|Il s'appelle Tux.
-Culture geek|N|Quel Pokémon électrique de couleur jaune est la mascotte de la franchise ?|Pikachu|Salamèche|Carapuce|Bulbizarre|
-Culture geek|N|Comment s'appelle l'arme laser des chevaliers Jedi ?|Un sabre laser|Un blaster|Un désintégrateur|Un rayon tracteur|
-Culture geek|N|Quelle société a créé la console PlayStation ?|Sony|Sega|Nintendo|Microsoft|
-Culture geek|C|Que signifie le sigle « USB » ?|Universal Serial Bus|United System Bus|Universal Security Bridge|Unified Serial Board|En français : bus série universel.
-Culture geek|C|En quelle année le premier iPhone a-t-il été présenté ?|2007|2005|2009|2010|Steve Jobs l'a dévoilé en janvier 2007.
-Culture geek|C|Qui a fondé Microsoft avec Paul Allen ?|Bill Gates|Steve Jobs|Mark Zuckerberg|Elon Musk|C'était en 1975.
-Culture geek|C|Qui a inventé le World Wide Web ?|Tim Berners-Lee|Linus Torvalds|Vint Cerf|Alan Turing|Il l'a imaginé en 1989 au CERN.
-Culture geek|C|Combien de cases compte un échiquier ?|64|36|81|100|Huit rangées de huit cases.
-Culture geek|C|Dans Minecraft, quel matériau faut-il pour construire un portail vers le Nether ?|L'obsidienne|Le diamant|La bedrock|La netherite|
-Culture geek|C|Quelle entreprise française a créé la série de jeux « Assassin's Creed » ?|Ubisoft|Quantic Dream|Focus Entertainment|Ankama|
-Culture geek|C|Qui a créé le noyau du système Linux en 1991 ?|Linus Torvalds|Richard Stallman|Dennis Ritchie|Ken Thompson|
-Culture geek|C|Que signifie le sigle « HTML » ?|HyperText Markup Language|HighText Machine Language|Hyper Transfer Markup Logic|Home Tool Markup Language|C'est le langage de base des pages web.
-Culture geek|C|Quel mathématicien britannique, père de l'informatique, a contribué à casser le code Enigma ?|Alan Turing|Charles Babbage|John von Neumann|Tim Berners-Lee|
-
-# ==================== LOT 2 ====================
 
 # ---------- SPORT (lot 2) ----------
 Sport|N|Quel joueur espagnol a remporté 14 fois le tournoi de Roland-Garros ?|Rafael Nadal|Roger Federer|Novak Djokovic|Carlos Alcaraz|Un record absolu dans un tournoi du Grand Chelem.
@@ -265,200 +73,6 @@ Sport|C|Quel est le surnom de l'équipe de rugby de Nouvelle-Zélande ?|Les All 
 Sport|C|En quelle année l'équipe de France de football a-t-elle remporté son premier Euro ?|1984|2000|1996|1988|Avec Michel Platini comme capitaine.
 Sport|C|Quelle athlète française a remporté le 400 mètres aux Jeux olympiques de 1992 et de 1996 ?|Marie-José Pérec|Muriel Hurtis|Christine Arron|Laura Flessel|
 
-# ---------- CINÉMA (lot 2) ----------
-Cinéma|N|Quel acteur joue Pierre Brochant dans « Le Dîner de cons » ?|Thierry Lhermitte|Jacques Villeret|Christian Clavier|Gérard Jugnot|Jacques Villeret joue François Pignon.
-Cinéma|N|Quel réalisateur a signé « Les Dents de la mer » et « E.T. l'extra-terrestre » ?|Steven Spielberg|George Lucas|Robert Zemeckis|Tim Burton|
-Cinéma|N|De quelle saga fait partie « La Menace fantôme » ?|Star Wars|Star Trek|Matrix|Alien|
-Cinéma|N|Quel acteur joue le policier John McClane dans « Piège de cristal » ?|Bruce Willis|Sylvester Stallone|Arnold Schwarzenegger|Mel Gibson|
-Cinéma|N|Quelle actrice joue dans « Pretty Woman » aux côtés de Richard Gere ?|Julia Roberts|Sandra Bullock|Meg Ryan|Demi Moore|
-Cinéma|N|Dans quel film d'animation de 2001 un ogre vert part sauver une princesse ?|Shrek|Madagascar|Kung Fu Panda|Cars|
-Cinéma|N|Quel acteur incarne le boxeur de « Rocky » ?|Sylvester Stallone|Arnold Schwarzenegger|Jean-Claude Van Damme|Chuck Norris|
-Cinéma|N|Quel acteur et réalisateur italien a signé « La vie est belle » en 1997 ?|Roberto Benigni|Nanni Moretti|Giuseppe Tornatore|Paolo Sorrentino|
-Cinéma|N|Quel acteur joue le chevalier Godefroy de Montmirail dans « Les Visiteurs » ?|Jean Reno|Christian Clavier|Gérard Depardieu|Alain Delon|Christian Clavier joue l'écuyer Jacquouille.
-Cinéma|N|Quelle actrice française est la star des « Parapluies de Cherbourg » ?|Catherine Deneuve|Brigitte Bardot|Sophie Marceau|Isabelle Huppert|Le film a reçu la Palme d'or en 1964.
-Cinéma|N|Quel film de James Cameron, sorti en 2009, se déroule sur la planète Pandora ?|Avatar|Interstellar|Dune|Elysium|
-Cinéma|N|Quel acteur incarne Neo dans « Matrix » ?|Keanu Reeves|Tom Cruise|Brad Pitt|Johnny Depp|
-Cinéma|N|Quel film d'animation met en scène un petit robot chargé de nettoyer la Terre abandonnée ?|WALL-E|Ratatouille|Là-haut|Cars|
-Cinéma|N|Quel acteur incarne Vito Corleone dans « Le Parrain » ?|Marlon Brando|Al Pacino|Robert De Niro|James Caan|
-Cinéma|N|Quel réalisateur français a signé « La Haine » en 1995 ?|Mathieu Kassovitz|Cédric Klapisch|Éric Toledano|Jacques Audiard|
-Cinéma|N|Quel acteur joue le chauffeur de taxi Daniel dans « Taxi » (1998) ?|Samy Naceri|Frédéric Diefenthal|Bernard Farcy|Jean Reno|Le film a été écrit et produit par Luc Besson.
-Cinéma|N|Quel film de Steven Spielberg raconte l'histoire d'Oskar Schindler ?|La Liste de Schindler|Il faut sauver le soldat Ryan|Munich|Lincoln|Il est tourné en noir et blanc.
-Cinéma|N|Quelle actrice joue Katniss Everdeen dans « Hunger Games » ?|Jennifer Lawrence|Emma Stone|Scarlett Johansson|Shailene Woodley|
-Cinéma|N|Quel film du studio Ghibli met en scène un étrange chat-bus ?|Mon voisin Totoro|Ponyo sur la falaise|Kiki la petite sorcière|Porco Rosso|
-Cinéma|N|Quel festival de cinéma indépendant a été fondé par Robert Redford ?|Sundance|Tribeca|South by Southwest|Toronto|Il se tient dans l'Utah.
-Cinéma|C|Qui a réalisé « Citizen Kane » en 1941 ?|Orson Welles|Alfred Hitchcock|John Ford|Billy Wilder|Il avait 25 ans.
-Cinéma|C|Quel film d'Alfred Hitchcock contient la célèbre scène de la douche ?|Psychose|Les Oiseaux|Fenêtre sur cour|Sueurs froides|
-Cinéma|C|Quel réalisateur japonais a signé « Les Sept Samouraïs » ?|Akira Kurosawa|Hayao Miyazaki|Yasujirō Ozu|Takeshi Kitano|Le film est sorti en 1954.
-Cinéma|C|Quel acteur incarne James Bond dans « Casino Royale » en 2006 ?|Daniel Craig|Pierce Brosnan|Roger Moore|Sean Connery|
-Cinéma|C|Quel film de Jacques Audiard a remporté la Palme d'or en 2015 ?|Dheepan|Un prophète|De rouille et d'os|Les Frères Sisters|
-Cinéma|C|Quel film de 1927 est considéré comme le premier long métrage parlant ?|Le Chanteur de jazz|Metropolis|Le Cuirassé Potemkine|Les Temps modernes|
-Cinéma|C|Qui a réalisé « Les 400 coups » en 1959 ?|François Truffaut|Jean-Luc Godard|Claude Chabrol|Éric Rohmer|Le film est emblématique de la Nouvelle Vague.
-Cinéma|C|Quel film de Charlie Chaplin, sorti en 1936, critique le travail à la chaîne ?|Les Temps modernes|Le Dictateur|La Ruée vers l'or|Le Kid|
-Cinéma|C|Quel film de science-fiction de Ridley Scott, sorti en 1982, est adapté d'un roman de Philip K. Dick ?|Blade Runner|Alien|Total Recall|Minority Report|
-Cinéma|C|Quelle actrice incarne Ellen Ripley dans la saga « Alien » ?|Sigourney Weaver|Linda Hamilton|Jodie Foster|Demi Moore|
-
-# ---------- SCIENCES (lot 2) ----------
-Sciences|N|Quel est le symbole chimique du sodium ?|Na|So|S|Sd|
-Sciences|N|Quel gaz rejetons-nous principalement en expirant ?|Le dioxyde de carbone|L'oxygène|L'hélium|Le méthane|
-Sciences|N|Combien de couleurs compte traditionnellement l'arc-en-ciel ?|7|6|8|5|
-Sciences|N|Quelle planète du système solaire est célèbre pour ses anneaux visibles ?|Saturne|Mars|Vénus|Mercure|
-Sciences|N|Comment s'appelle l'unité de base de tous les êtres vivants ?|La cellule|L'atome|Le tissu|L'organe|
-Sciences|N|Quel est le symbole chimique du fer ?|Fe|Fr|F|Fi|
-Sciences|N|Quelle science étudie les tremblements de terre ?|La sismologie|La volcanologie|L'astronomie|La botanique|
-Sciences|N|Quel instrument mesure la pression atmosphérique ?|Un baromètre|Un thermomètre|Un hygromètre|Un anémomètre|
-Sciences|N|Combien font 2 puissance 10 ?|1024|1000|512|2048|Un nombre bien connu des informaticiens.
-Sciences|N|Comment appelle-t-on le passage de l'état liquide à l'état gazeux ?|L'évaporation|La condensation|La fusion|La solidification|
-Sciences|N|Quel savant a mis au point un vaccin contre la rage en 1885 ?|Louis Pasteur|Robert Koch|Edward Jenner|Alexander Fleming|
-Sciences|N|Quel organe fabrique l'insuline ?|Le pancréas|Le foie|La rate|L'estomac|
-Sciences|N|Quelles cellules du sang transportent l'oxygène ?|Les globules rouges|Les globules blancs|Les plaquettes|Les neurones|
-Sciences|N|Quel gaz, plus léger que l'air, sert à gonfler les ballons qui s'envolent ?|L'hélium|L'oxygène|L'azote|Le dioxyde de carbone|
-Sciences|N|Comment appelle-t-on le phénomène qui se produit quand la Lune passe entre la Terre et le Soleil ?|Une éclipse solaire|Une éclipse lunaire|Une aurore boréale|Une marée|
-Sciences|N|Quel savant italien a observé les lunes de Jupiter avec une lunette en 1610 ?|Galilée|Copernic|Newton|Pasteur|
-Sciences|N|De quel élément chimique le diamant est-il fait ?|Le carbone|Le silicium|Le calcium|Le quartz|Le graphite des crayons est aussi du carbone.
-Sciences|N|Quel est le symbole chimique de l'argent ?|Ag|Ar|Au|Al|
-Sciences|N|Dans quelle unité mesure-t-on la tension électrique ?|Le volt|L'ampère|L'ohm|Le watt|
-Sciences|N|Quelle couche de l'atmosphère nous protège en grande partie des rayons ultraviolets ?|La couche d'ozone|La troposphère|L'exosphère|La magnétosphère|
-Sciences|C|Quel est le numéro atomique du carbone ?|6|8|12|4|Il possède six protons.
-Sciences|C|Quelle est la température du zéro absolu ?|-273,15 °C|-100 °C|-373 °C|-173,15 °C|
-Sciences|C|Quelle planète abrite Olympus Mons, la plus haute montagne du système solaire ?|Mars|Vénus|Jupiter|Mercure|Il culmine à environ 22 km.
-Sciences|C|Quel biologiste a découvert la structure en double hélice de l'ADN avec Francis Crick ?|James Watson|Gregor Mendel|Charles Darwin|Louis Pasteur|
-Sciences|C|Combien de chromosomes compte une cellule humaine ordinaire ?|46|23|44|48|
-Sciences|C|Quelle est la planète la plus chaude du système solaire ?|Vénus|Mercure|Mars|Jupiter|Son atmosphère très épaisse provoque un intense effet de serre.
-Sciences|C|Quel gaz à effet de serre est en grande partie émis par les rots des vaches ?|Le méthane|L'ozone|L'argon|Le néon|
-Sciences|C|Quel mathématicien grec est célèbre pour son théorème sur les triangles rectangles ?|Pythagore|Euclide|Archimède|Thalès|
-Sciences|C|Quel atterrisseur de l'Agence spatiale européenne s'est posé sur une comète en 2014 ?|Philae|Rosetta|Huygens|Schiaparelli|
-Sciences|C|Quelle est la valeur approchée du nombre pi ?|3,14|2,71|1,62|3,41|
-
-# ---------- NATURE (lot 2) ----------
-Nature|N|Comment s'appelle le petit du cygne ?|Le cygneau|Le canardeau|L'oison|Le poussin|
-Nature|N|Quel arbre figure sur le drapeau du Canada ?|L'érable|Le sapin|Le bouleau|Le chêne|
-Nature|N|Quel animal construit des barrages sur les rivières ?|Le castor|La loutre|Le rat musqué|Le ragondin|
-Nature|N|De quel animal provient le lait utilisé pour fabriquer le roquefort ?|La brebis|La vache|La chèvre|La jument|
-Nature|N|Quel mammifère d'Amérique du Sud est réputé pour sa grande lenteur ?|Le paresseux|Le tatou|Le tapir|Le lama|
-Nature|N|Comment appelle-t-on les animaux qui ne mangent que des végétaux ?|Des herbivores|Des carnivores|Des omnivores|Des insectivores|
-Nature|N|Quel petit mammifère couvert de piquants se roule en boule pour se protéger ?|Le hérisson|La taupe|Le porc-épic|Le lérot|
-Nature|N|Quel animal est le symbole du WWF ?|Le panda géant|Le tigre|L'éléphant|La baleine|
-Nature|N|Quel oiseau construit son nid de boue sous les toits ?|L'hirondelle|Le moineau|Le merle|Le pigeon|
-Nature|N|Comment s'appelle le liquide sucré produit par les fleurs que récoltent les abeilles ?|Le nectar|La sève|La résine|Le pollen|
-Nature|N|Quel animal de l'Arctique est reconnaissable à ses longues défenses ?|Le morse|Le phoque|L'ours polaire|Le renard polaire|
-Nature|N|Quel arbre fournit le latex dont on tire le caoutchouc ?|L'hévéa|Le palmier|Le teck|Le bambou|
-Nature|N|De quelle plante se nourrit principalement le panda géant ?|Le bambou|L'eucalyptus|Le trèfle|Le blé|
-Nature|N|Combien de pattes (pinces comprises) possède un crabe ?|10|8|6|12|
-Nature|N|Quel mammifère marin blanc est surnommé le « canari des mers » ?|Le béluga|Le dauphin|Le phoque|Le morse|Il émet de nombreux sons très variés.
-Nature|N|Quel animal marin revient pondre ses œufs sur la plage où il est né ?|La tortue marine|Le crabe|Le phoque|Le dauphin|
-Nature|N|Quel arbre fruitier produit les olives ?|L'olivier|Le figuier|L'amandier|Le cerisier|
-Nature|N|Comment appelle-t-on la longue période de sommeil de certains animaux pendant l'hiver ?|L'hibernation|La migration|La mue|L'estivation|
-Nature|N|Combien de bosses possède un dromadaire ?|1|2|3|0|Le chameau de Bactriane, lui, en a deux.
-Nature|N|Quel est le plus grand des primates ?|Le gorille|L'orang-outan|Le chimpanzé|Le babouin|
-Nature|C|Quel est le plus grand désert du monde, tous types confondus ?|L'Antarctique|Le Sahara|L'Arctique|Le Gobi|Un désert se définit par le manque de précipitations, pas par la chaleur.
-Nature|C|Quel oiseau détient le record de vitesse en piqué, avec plus de 300 km/h ?|Le faucon pèlerin|L'aigle royal|Le martinet|Le vautour|
-Nature|C|Quelle plante carnivore se referme comme un piège sur les insectes ?|La dionée attrape-mouche|Le nénuphar|Le cactus|Le lierre|
-Nature|C|Quel est le plus grand reptile du monde ?|Le crocodile marin|L'anaconda|Le dragon de Komodo|L'alligator|Le dragon de Komodo est le plus grand lézard.
-Nature|C|Quel est le plus petit oiseau du monde ?|Le colibri d'Elena|Le roitelet|La mésange|Le moineau|Il vit à Cuba et ne pèse que quelques grammes.
-Nature|C|Quel arbre aux feuilles odorantes nourrit le koala ?|L'eucalyptus|Le baobab|Le palmier|Le teck|
-Nature|C|Dans quel océan se trouve la fosse des Mariannes, le point le plus profond de la Terre ?|L'océan Pacifique|L'océan Atlantique|L'océan Indien|L'océan Arctique|Elle dépasse 10 900 mètres de profondeur.
-Nature|C|Quel pigment donne leur couleur verte aux feuilles ?|La chlorophylle|La mélanine|Le carotène|L'hémoglobine|Il capte la lumière pour la photosynthèse.
-Nature|C|Quel oiseau marin possède la plus grande envergure ?|L'albatros hurleur|Le pélican|Le goéland|Le cormoran|Ses ailes peuvent dépasser 3 mètres.
-Nature|C|Quel minuscule animal, surnommé « ours d'eau », peut survivre même dans l'espace ?|Le tardigrade|Le rotifère|Le krill|Le nématode|
-
-# ---------- HISTOIRE (lot 2) ----------
-Histoire|N|Quel roi de France aurait souhaité que chaque paysan puisse mettre « la poule au pot » le dimanche ?|Henri IV|Louis XI|François Ier|Louis XIV|
-Histoire|N|Quel général romain a franchi le Rubicon en 49 avant J.-C. ?|Jules César|Auguste|Néron|Hannibal|
-Histoire|N|Comment appelait-on l'empereur de Russie ?|Le tsar|Le sultan|Le kaiser|Le shah|
-Histoire|N|Comment s'appelle le conflit qui a opposé la France et l'Angleterre de 1337 à 1453 ?|La guerre de Cent Ans|La guerre de Trente Ans|La guerre de Sept Ans|La guerre des Deux-Roses|
-Histoire|N|Quel dictateur a dirigé l'Espagne de 1939 à 1975 ?|Franco|Salazar|Mussolini|Primo de Rivera|
-Histoire|N|Quelle reine d'Égypte a séduit Jules César puis Marc Antoine ?|Cléopâtre|Néfertiti|Hatchepsout|Isis|
-Histoire|N|Quel poète grec est considéré comme l'auteur de l'Iliade et de l'Odyssée ?|Homère|Platon|Sophocle|Virgile|
-Histoire|N|Quel président américain a été assassiné à Dallas en 1963 ?|John F. Kennedy|Abraham Lincoln|Franklin Roosevelt|Richard Nixon|
-Histoire|N|Quel peuple venu de Scandinavie naviguait sur des drakkars ?|Les Vikings|Les Mongols|Les Huns|Les Ottomans|
-Histoire|N|Quel roi de France a fait bâtir la Sainte-Chapelle à Paris ?|Saint Louis|Philippe Auguste|Charles V|Louis XI|
-Histoire|N|Quel dirigeant a pris la tête de la révolution russe d'octobre 1917 ?|Lénine|Staline|Trotski|Raspoutine|
-Histoire|N|Quel événement de 1453 marque traditionnellement la fin du Moyen Âge ?|La prise de Constantinople|La Révolution française|La chute de Rome|Le sacre de Charlemagne|
-Histoire|N|Quel explorateur norvégien a atteint le pôle Sud en décembre 1911 ?|Roald Amundsen|Robert Scott|Ernest Shackleton|Fridtjof Nansen|
-Histoire|N|Quel ministre de Louis XIV a développé les manufactures et la marine ?|Colbert|Richelieu|Mazarin|Sully|
-Histoire|N|Quel pays est le berceau de la révolution industrielle au XVIIIe siècle ?|Le Royaume-Uni|La France|L'Allemagne|Les États-Unis|
-Histoire|N|Quel cardinal fut le principal ministre de Louis XIII ?|Richelieu|Mazarin|Colbert|Fleury|
-Histoire|N|Quelle reine de France a été guillotinée en octobre 1793 ?|Marie-Antoinette|Joséphine|Catherine de Médicis|Anne d'Autriche|
-Histoire|N|Quelle ville japonaise a été frappée par la première bombe atomique, en août 1945 ?|Hiroshima|Nagasaki|Tokyo|Kyoto|
-Histoire|N|Comment appelle-t-on le mouvement du XVe et XVIe siècle qui redécouvre l'Antiquité ?|La Renaissance|Les Lumières|Le romantisme|Le classicisme|
-Histoire|N|Quel philosophe des Lumières a écrit « Candide » ?|Voltaire|Rousseau|Diderot|Montesquieu|
-Histoire|C|En quelle année a eu lieu la bataille de Marignan ?|1515|1492|1598|1610|C'est la victoire de François Ier.
-Histoire|C|En quelle année le Titanic a-t-il coulé ?|1912|1905|1920|1898|
-Histoire|C|Quels traités ont mis fin à la guerre de Trente Ans en 1648 ?|Les traités de Westphalie|Le traité d'Utrecht|Le traité de Tordesillas|Le traité de Vienne|
-Histoire|C|Qui fut le dernier empereur des Français ?|Napoléon III|Napoléon Ier|Louis-Philippe|Charles X|Il est renversé après la défaite de Sedan en 1870.
-Histoire|C|En quelle année a eu lieu la Commune de Paris ?|1871|1848|1830|1914|
-Histoire|C|Quel pharaon a fait construire la Grande Pyramide de Gizeh ?|Khéops|Khéphren|Ramsès II|Djéser|
-Histoire|C|Quel navigateur portugais a atteint l'Inde par la mer en 1498 ?|Vasco de Gama|Magellan|Christophe Colomb|Bartolomeu Dias|
-Histoire|C|Quel général carthaginois a traversé les Alpes avec des éléphants ?|Hannibal|Scipion|Hamilcar|Pyrrhus|
-Histoire|C|En quelle année Louis XIV est-il mort ?|1715|1700|1789|1648|
-Histoire|C|En quelle année les Françaises ont-elles obtenu le droit de vote ?|1944|1936|1958|1968|Elles ont voté pour la première fois en 1945.
-
-# ---------- GÉOGRAPHIE (lot 2) ----------
-Géographie|N|Quelle est la capitale du Portugal ?|Lisbonne|Porto|Faro|Coimbra|
-Géographie|N|Quelle est la capitale de la Belgique ?|Bruxelles|Anvers|Liège|Gand|
-Géographie|N|Quel pays est surnommé « le pays du Soleil-Levant » ?|Le Japon|La Chine|La Corée du Sud|La Thaïlande|
-Géographie|N|Quel est le plus grand continent par sa superficie ?|L'Asie|L'Afrique|L'Amérique du Nord|L'Europe|
-Géographie|N|Quel fleuve traverse Londres ?|La Tamise|La Severn|La Clyde|La Mersey|
-Géographie|N|Quelle est la capitale de l'Égypte ?|Le Caire|Alexandrie|Louxor|Gizeh|
-Géographie|N|Quelle est la plus grande île du monde, sans compter les continents ?|Le Groenland|Madagascar|Bornéo|L'Islande|
-Géographie|N|Dans quel pays se trouve le Taj Mahal ?|L'Inde|Le Pakistan|Le Bangladesh|Le Népal|
-Géographie|N|Quelle est la capitale de la Grèce ?|Athènes|Thessalonique|Sparte|Patras|
-Géographie|N|Quel est le plus haut sommet d'Afrique ?|Le Kilimandjaro|Le mont Kenya|Le mont Stanley|Le Toubkal|Il se trouve en Tanzanie.
-Géographie|N|Dans quel pays se trouve le site inca du Machu Picchu ?|Le Pérou|La Bolivie|Le Chili|L'Équateur|
-Géographie|N|Quelle est la capitale de l'Argentine ?|Buenos Aires|Santiago|Lima|Montevideo|
-Géographie|N|Quelle ville est surnommée « la Ville éternelle » ?|Rome|Athènes|Jérusalem|Paris|
-Géographie|N|Quel pays a pour capitale Oslo ?|La Norvège|La Suède|Le Danemark|La Finlande|
-Géographie|N|Dans quelle ville se trouve la basilique de la Sagrada Família ?|Barcelone|Madrid|Séville|Valence|
-Géographie|N|Quelle est la capitale de l'Irlande ?|Dublin|Belfast|Cork|Galway|
-Géographie|N|Quel est le numéro du département de Paris ?|75|77|78|92|
-Géographie|N|Dans quelle région française se trouve la ville de Bordeaux ?|La Nouvelle-Aquitaine|L'Occitanie|Les Pays de la Loire|La Bretagne|
-Géographie|N|Quel est le plus grand pays d'Amérique du Sud par sa superficie ?|Le Brésil|L'Argentine|Le Pérou|La Colombie|
-Géographie|N|Quelle mer se trouve entre l'Italie et la Croatie ?|La mer Adriatique|La mer Noire|La mer Égée|La mer Baltique|
-Géographie|C|Quelle est la capitale de la Mongolie ?|Oulan-Bator|Astana|Tachkent|Bichkek|
-Géographie|C|Quel pays compte le plus grand nombre de lacs au monde ?|Le Canada|La Finlande|La Russie|Les États-Unis|
-Géographie|C|Quelle est la capitale du Kenya ?|Nairobi|Mombasa|Addis-Abeba|Kampala|
-Géographie|C|Quel est le plus grand lac d'Afrique par sa superficie ?|Le lac Victoria|Le lac Tchad|Le lac Tanganyika|Le lac Malawi|
-Géographie|C|Dans quel pays se trouve la ville de Tombouctou ?|Le Mali|Le Niger|La Mauritanie|Le Tchad|
-Géographie|C|Quelle est la capitale de l'Islande ?|Reykjavik|Oslo|Helsinki|Tórshavn|
-Géographie|C|Quelle est la capitale du Kazakhstan ?|Astana|Almaty|Tachkent|Bichkek|
-Géographie|C|Quel désert couvre une partie de la Mongolie et du nord de la Chine ?|Le désert de Gobi|Le Kalahari|Le désert du Thar|Le Namib|
-Géographie|C|Quel détroit sépare l'Asie de l'Amérique du Nord ?|Le détroit de Béring|Le détroit de Malacca|Le détroit d'Ormuz|Le détroit de Messine|
-Géographie|C|Quelle est la plus longue chaîne de montagnes continentale du monde ?|Les Andes|Les Alpes|L'Himalaya|Les Rocheuses|Elle s'étend sur environ 7 000 km.
-
-# ---------- CULTURE GEEK (lot 2) ----------
-Culture geek|N|Comment s'appelle le plombier moustachu à casquette rouge, mascotte de Nintendo ?|Mario|Luigi|Wario|Toad|
-Culture geek|N|Quelle plateforme de jeux de la société Valve est très utilisée sur PC ?|Steam|Origin|Battle.net|Uplay|
-Culture geek|N|Comment s'appelle le héros saiyan du manga Dragon Ball ?|Sangoku|Vegeta|Piccolo|Krilin|
-Culture geek|N|Quel magicien surnommé « le Gris » guide la Communauté de l'Anneau ?|Gandalf|Saroumane|Radagast|Elrond|
-Culture geek|N|Comment s'appelle le héros au chapeau de paille du manga One Piece ?|Luffy|Zoro|Sanji|Ace|
-Culture geek|N|Comment appelle-t-on une image ou une vidéo humoristique qui se répand rapidement sur internet ?|Un mème|Un spam|Un cookie|Un hashtag|
-Culture geek|N|Quelle application est célèbre pour ses courtes vidéos verticales ?|TikTok|Spotify|Telegram|LinkedIn|
-Culture geek|N|Quel raccourci clavier annule la dernière action sous Windows ?|Ctrl + Z|Ctrl + A|Ctrl + S|Ctrl + P|
-Culture geek|N|De quel type est le Pokémon Carapuce ?|Eau|Feu|Plante|Électrique|
-Culture geek|N|Quelle entreprise est derrière le système Android ?|Google|Samsung|Huawei|Sony|
-Culture geek|N|Quel jeu de rôle sur table se joue avec des dés à vingt faces et des donjons ?|Donjons et Dragons|Cluedo|Risk|Monopoly|
-Culture geek|N|Comment s'appelle le vaisseau de Han Solo dans Star Wars ?|Le Faucon Millenium|L'Étoile de la mort|Le Nabuchodonosor|L'Enterprise|
-Culture geek|N|Comment s'appelle l'intelligence artificielle qui assiste Tony Stark dans les films Iron Man ?|J.A.R.V.I.S.|HAL|Skynet|Wall-E|
-Culture geek|N|Dans le jeu Among Us, comment appelle-t-on le joueur qui doit éliminer les autres ?|L'imposteur|Le saboteur|Le tueur|Le loup|
-Culture geek|N|Quel dieu nordique est incarné par Chris Hemsworth dans les films Marvel ?|Thor|Odin|Loki|Baldr|
-Culture geek|N|Quel navigateur web a pour logo un renard roux enroulé autour d'un globe ?|Firefox|Chrome|Safari|Edge|
-Culture geek|N|Quelle application de messagerie a une icône verte avec un combiné de téléphone ?|WhatsApp|Signal|Messenger|Telegram|
-Culture geek|N|Dans quel jeu les joueurs s'affrontent-ils sur une île jusqu'au dernier survivant en construisant des murs ?|Fortnite|Minecraft|Roblox|Rocket League|
-Culture geek|N|Comment s'appelle depuis 2023 le réseau social autrefois nommé Twitter ?|X|Threads|Bluesky|Mastodon|
-Culture geek|N|Quel ordinateur d'IBM a battu le champion d'échecs Garry Kasparov en 1997 ?|Deep Blue|Watson|Deep Thought|Eliza|
-Culture geek|C|En quelle année la console Nintendo Switch est-elle sortie ?|2017|2015|2019|2013|
-Culture geek|C|Qui a fondé Facebook en 2004 ?|Mark Zuckerberg|Jack Dorsey|Larry Page|Elon Musk|
-Culture geek|C|Qui a fondé Amazon en 1994 ?|Jeff Bezos|Bill Gates|Larry Ellison|Steve Wozniak|À l'origine, l'entreprise vendait des livres en ligne.
-Culture geek|C|Quel langage du web a été créé en 1995 par Brendan Eich ?|JavaScript|Java|PHP|C++|Malgré son nom, il n'a presque rien à voir avec Java.
-Culture geek|C|Quelle intelligence artificielle de Google a battu un champion de go en 2016 ?|AlphaGo|Deep Blue|Watson|Siri|Lee Sedol a perdu 4 parties à 1.
-Culture geek|C|Dans quelle ville japonaise se trouve le siège de Nintendo ?|Kyoto|Tokyo|Osaka|Nagoya|
-Culture geek|C|Quelle société a lancé le jeu d'arcade « Pong » en 1972 ?|Atari|Sega|Nintendo|Namco|
-Culture geek|C|Quel créateur japonais est le père de Super Mario et de Zelda ?|Shigeru Miyamoto|Hideo Kojima|Satoru Iwata|Gunpei Yokoi|
-Culture geek|C|Que signifie le sigle « GPS » ?|Global Positioning System|General Position Signal|Global Planet Satellite|Geographic Pointer System|
-Culture geek|C|Dans quelle série de science-fiction le vaisseau USS Enterprise explore-t-il l'espace ?|Star Trek|Star Wars|Battlestar Galactica|Firefly|
-
-# ==================== LOT 3 ====================
-
 # ---------- SPORT (lot 3) ----------
 Sport|N|Combien de sets faut-il gagner pour remporter un match masculin d'un tournoi du Grand Chelem ?|3|2|4|5|Les matchs se jouent au meilleur des cinq sets.
 Sport|N|Dans quel sport dispute-t-on la Coupe Davis ?|Le tennis|Le golf|Le squash|Le badminton|
@@ -490,6 +104,123 @@ Sport|C|À quelle hauteur est placé le filet d'un match de volley-ball masculin
 Sport|C|Quel footballeur brésilien est surnommé « la Perle noire » ?|Pelé|Garrincha|Ronaldinho|Zico|Il a remporté trois Coupes du monde.
 Sport|C|Combien de points faut-il atteindre pour gagner un set classique au volley-ball ?|25|21|15|30|Le set décisif, le cinquième, se joue en 15 points.
 Sport|C|Quel pays a remporté le plus de médailles d'or aux Jeux olympiques d'été, tous Jeux confondus ?|Les États-Unis|La Chine|L'Union soviétique|La Grande-Bretagne|Les États-Unis dominent le classement historique des médailles d'or.
+
+# ---------- SPORT (lot 4) ----------
+Sport|N|Combien de joueurs une équipe de cricket aligne-t-elle sur le terrain ?|11|9|12|15|Le cricket se joue avec une batte et une balle, parfois pendant plusieurs jours.
+Sport|N|Au tennis, comment appelle-t-on un service que l'adversaire ne parvient pas à toucher ?|Un ace|Un let|Un smash|Un lob|
+Sport|N|Quel pays a accueilli la Coupe du monde de football en 2010 ?|L'Afrique du Sud|Le Brésil|L'Allemagne|L'Espagne|C'était la première Coupe du monde organisée sur le continent africain.
+Sport|N|Quel club de football joue ses matchs à domicile au stade d'Anfield ?|Liverpool|Everton|Manchester City|Tottenham|
+Sport|N|Quel tournoi réunit chaque année la France, l'Angleterre, l'Irlande, l'Écosse, l'Italie et le pays de Galles ?|Le Tournoi des Six Nations|La Coupe d'Europe|Le Rugby Championship|La Coupe du monde|Il se déroule en février et en mars.
+Sport|N|Combien de points faut-il marquer pour gagner un jeu au tennis, sans égalité ?|4|3|5|6|On compte 15, 30, 40, puis jeu.
+Sport|N|Dans quelle ville américaine se joue l'US Open de tennis ?|New York|Chicago|Miami|Boston|
+Sport|N|Comment appelle-t-on la piste ovale, souvent en bois, où se courent certaines épreuves de cyclisme ?|Un vélodrome|Un hippodrome|Un stade|Un circuit|Les épreuves sur piste sont au programme olympique.
+Sport|N|Quelle épreuve d'athlétisme réunit dix disciplines réparties sur deux jours ?|Le décathlon|L'heptathlon|Le pentathlon|Le triathlon|Son vainqueur est parfois appelé « le roi des athlètes ».
+Sport|N|Combien de haies un athlète doit-il franchir sur un 110 mètres haies ?|10|8|12|9|Elles mesurent 1,067 m de haut chez les hommes.
+Sport|N|Quel sport d'hiver se pratique à plusieurs dans un engin profilé lancé sur une piste de glace ?|Le bobsleigh|Le curling|Le biathlon|Le patinage de vitesse|
+Sport|N|Quelle écurie italienne de Formule 1, basée à Maranello, court en rouge ?|Ferrari|McLaren|Williams|Alpine|Elle participe au championnat depuis sa création, en 1950.
+Sport|N|Quel rallye-raid, créé en 1978, partait à l'origine de Paris pour rejoindre le Sénégal ?|Le Dakar|Le Tour de Corse|Le Rallye Monte-Carlo|Le Rallye des Pharaons|Il se court aujourd'hui en Arabie saoudite.
+Sport|N|De quel pays vient le taekwondo, dont les pratiquants portent un dobok ?|La Corée|Le Japon|La Chine|Le Vietnam|C'est un sport olympique depuis les Jeux de Sydney en 2000.
+Sport|N|Quel art martial japonais, dont le nom signifie « la main vide », se pratique en kimono ?|Le karaté|Le judo|L'aïkido|Le kendo|Il était au programme des Jeux de Tokyo, disputés en 2021.
+Sport|N|Quelle discipline de combat mélange plusieurs arts martiaux et se dispute dans un octogone grillagé ?|Le MMA|Le kick-boxing|La lutte gréco-romaine|Le jiu-jitsu|Le sigle signifie arts martiaux mixtes.
+Sport|N|Combien de joueurs une équipe de baseball aligne-t-elle sur le terrain en défense ?|9|11|7|10|
+Sport|N|Quelle ligue organise le Super Bowl, la grande finale du football américain ?|La NFL|La NBA|La MLB|La NHL|Il est suivi par des dizaines de millions de spectateurs aux États-Unis.
+Sport|N|Quelle équipe américaine de basket-ball est célèbre pour ses spectacles et ses tournées dans le monde entier ?|Les Harlem Globetrotters|Les Boston Celtics|Les Lakers de Los Angeles|Les Knicks de New York|Ils existent depuis 1926.
+Sport|N|Dans quelle ville grecque la flamme olympique est-elle allumée avant chaque édition des Jeux ?|Olympie|Athènes|Delphes|Sparte|On l'allume avec un miroir parabolique et les rayons du soleil.
+Sport|N|Comment s'appellent les mascottes des Jeux olympiques de Paris 2024 ?|Les Phryges|Les Gaulois|Les Marianne|Les Coqs|Elles prennent la forme d'un bonnet phrygien.
+Sport|N|Quelle ville a accueilli les Jeux olympiques d'été de 2012 ?|Londres|Pékin|Sydney|Rome|Londres avait déjà accueilli les Jeux en 1908 et en 1948.
+Sport|N|Quel footballeur portugais est surnommé « CR7 » ?|Cristiano Ronaldo|Luís Figo|Rúben Dias|Bruno Fernandes|Il a porté les couleurs du Sporting, de Manchester United et du Real Madrid.
+Sport|N|Quel club italien de football est surnommé « la Vieille Dame » ?|La Juventus de Turin|L'AC Milan|L'Inter Milan|L'AS Rome|Il joue en noir et blanc.
+Sport|N|Dans quel pays le football moderne a-t-il été codifié au XIXe siècle ?|L'Angleterre|La France|Le Brésil|L'Italie|La Football Association a été fondée à Londres en 1863.
+Sport|N|Comment s'appelle la discipline équestre où le cavalier franchit des barres et des haies ?|Le saut d'obstacles|Le dressage|Le polo|Le trot attelé|
+Sport|N|Quelles sont les trois armes de l'escrime ?|Le fleuret, l'épée et le sabre|Le fleuret, la rapière et le sabre|L'épée, le sabre et la lance|Le fleuret, l'épée et le katana|Chacune a ses propres règles de touche.
+Sport|N|Quelle nage est la plus rapide en compétition ?|Le crawl|La brasse|Le dos crawlé|Le papillon|On l'appelle aussi la nage libre.
+Sport|N|Quelle course à la voile en solitaire fait le tour du monde sans escale et part des Sables-d'Olonne ?|Le Vendée Globe|La Route du Rhum|La Transat Jacques Vabre|La Solitaire du Figaro|Elle a lieu tous les quatre ans.
+Sport|N|Quelle couleur indique la piste de ski la plus difficile en France ?|Noire|Rouge|Bleue|Verte|Les pistes vertes sont les plus faciles.
+Sport|N|Quel jeu de boules se joue avec un petit « cochonnet » ?|La pétanque|Le bowling|Le billard|Le croquet|Il est né à La Ciotat en 1907.
+Sport|N|Quelle règle du football sanctionne un attaquant trop avancé au moment de la passe ?|Le hors-jeu|La règle de l'avantage|La règle du but en or|Le temps additionnel|
+Sport|N|Combien de joueurs une équipe de rugby à sept aligne-t-elle sur le terrain ?|7|10|9|8|Le rugby à sept est olympique depuis 2016.
+Sport|C|Quel joueur a marqué le but en or qui a offert l'Euro 2000 à la France en finale contre l'Italie ?|David Trezeguet|Zinédine Zidane|Thierry Henry|Sylvain Wiltord|Le but a été marqué en prolongation, à Rotterdam.
+Sport|C|Comment s'appelle le trophée remis au vainqueur de la Coupe du monde de rugby ?|La coupe Webb Ellis|Le Bouclier de Brennus|La coupe Heineken|La coupe Calcutta|Il porte le nom d'un élève de Rugby, selon la légende de la naissance du jeu.
+Sport|C|Quelle Française a remporté Roland-Garros en 2000 ?|Mary Pierce|Amélie Mauresmo|Nathalie Tauziat|Julie Halard-Decugis|Elle a battu l'Espagnole Conchita Martínez en finale.
+Sport|C|Quel coureur slovène a remporté le Tour de France 2020 ?|Tadej Pogačar|Primož Roglič|Jonas Vingegaard|Egan Bernal|Il l'a emporté lors de l'avant-dernière étape, un contre-la-montre.
+Sport|C|Quelle célèbre montée du Tour de France compte 21 virages numérotés ?|L'Alpe d'Huez|Le Mont Ventoux|Le col du Tourmalet|Le col du Galibier|Chaque virage porte le nom d'un vainqueur d'étape.
+Sport|C|Quel pays a accueilli les Jeux olympiques d'hiver de 2018 ?|La Corée du Sud|Le Japon|La Russie|La Chine|Ils se sont déroulés à Pyeongchang.
+Sport|C|Quel skieur français a remporté trois médailles d'or aux Jeux de Grenoble en 1968 ?|Jean-Claude Killy|Franck Piccard|Luc Alphand|Alexis Pinturault|Il a gagné la descente, le slalom et le slalom géant.
+Sport|C|Quel saut du patinage artistique porte le prénom d'un patineur norvégien du XIXe siècle ?|L'axel|Le lutz|Le salchow|Le flip|Axel Paulsen l'a réalisé pour la première fois en 1882.
+Sport|C|Combien de titres de champion du monde de Formule 1 Alain Prost a-t-il remportés ?|4|3|5|2|Il a été sacré en 1985, 1986, 1989 et 1993.
+Sport|C|Quel pilote français a remporté neuf championnats du monde des rallyes consécutifs ?|Sébastien Loeb|Sébastien Ogier|Didier Auriol|Bruno Saby|Il a été champion du monde de 2004 à 2012.
+Sport|C|À quelle distance du but se trouve le point de penalty au football ?|11 mètres|9 mètres|12 mètres|10 mètres|Cela correspond à 12 yards.
+Sport|C|Combien de minutes dure un match de basket-ball en NBA, sans prolongation ?|48|40|45|60|Il se compose de quatre quarts-temps de 12 minutes.
+Sport|C|Quelle joueuse américaine a remporté 23 titres du Grand Chelem en simple ?|Serena Williams|Venus Williams|Steffi Graf|Martina Navratilova|C'est le record de l'ère Open.
+Sport|C|Quelle ville a accueilli les Jeux olympiques d'été de 1992 ?|Barcelone|Séoul|Atlanta|Albertville|Albertville accueillait les Jeux d'hiver la même année.
+Sport|C|Quel athlète américain a révolutionné le saut en hauteur avec un franchissement dorsal aux Jeux de 1968 ?|Dick Fosbury|Bob Beamon|Carl Lewis|Al Oerter|Sa technique a pris le nom de « Fosbury flop ».
+Sport|C|Quel pays a remporté le premier Championnat d'Europe de football, en 1960 ?|L'URSS|La Yougoslavie|L'Espagne|L'Italie|La finale s'est jouée à Paris, au Parc des Princes.
+Sport|C|Quel cycliste espagnol a remporté cinq Tours de France consécutifs, de 1991 à 1995 ?|Miguel Indurain|Pedro Delgado|Alberto Contador|Óscar Pereiro|Il était surnommé « Miguelón ».
+
+# ==================== CINÉMA ====================
+# ---------- CINÉMA (lot 1) ----------
+Cinéma|N|Qui a réalisé le film « Pulp Fiction » ?|Quentin Tarantino|Martin Scorsese|Steven Spielberg|David Fincher|Le film a reçu la Palme d'or à Cannes en 1994.
+Cinéma|N|Quel acteur incarne Obélix dans « Astérix et Obélix contre César » (1999) ?|Gérard Depardieu|Christian Clavier|Jean Reno|Jean-Paul Belmondo|Christian Clavier, lui, joue Astérix.
+Cinéma|N|Qui a réalisé le film « Titanic » (1997) ?|James Cameron|Steven Spielberg|Ridley Scott|Christopher Nolan|
+Cinéma|N|Quel acteur incarne le capitaine Jack Sparrow dans « Pirates des Caraïbes » ?|Johnny Depp|Orlando Bloom|Brad Pitt|Tom Cruise|
+Cinéma|N|Avec quel acteur Louis de Funès joue-t-il dans « La Grande Vadrouille » ?|Bourvil|Jean Gabin|Jean Marais|Fernandel|Le film est sorti en 1966.
+Cinéma|N|Quel film de 2011 met en scène le duo Omar Sy et François Cluzet ?|Intouchables|Les Visiteurs|Bienvenue chez les Ch'tis|Taxi|
+Cinéma|N|Quel festival remet la Palme d'or ?|Le festival de Cannes|La Mostra de Venise|La Berlinale|Le festival de Deauville|
+Cinéma|N|Dans quelle ville a lieu la cérémonie des Oscars ?|Los Angeles|New York|Las Vegas|San Francisco|
+Cinéma|N|Quel réalisateur a signé « Inception » et « Interstellar » ?|Christopher Nolan|Denis Villeneuve|Ridley Scott|James Cameron|
+Cinéma|N|Quelle actrice incarne Hermione Granger dans la saga Harry Potter ?|Emma Watson|Emma Stone|Keira Knightley|Natalie Portman|
+Cinéma|N|Quel studio a produit « Toy Story », premier long métrage entièrement en images de synthèse ?|Pixar|DreamWorks|Illumination|Ghibli|Le film est sorti en 1995.
+Cinéma|N|Quel écrivain est à l'origine de « Le Seigneur des anneaux » ?|J. R. R. Tolkien|C. S. Lewis|J. K. Rowling|George R. R. Martin|
+Cinéma|N|Quel acteur incarne Iron Man dans les films Marvel ?|Robert Downey Jr.|Chris Evans|Chris Hemsworth|Mark Ruffalo|
+Cinéma|N|Quel film de Hayao Miyazaki a reçu l'Oscar du meilleur film d'animation en 2003 ?|Le Voyage de Chihiro|Princesse Mononoké|Mon voisin Totoro|Le Château ambulant|
+Cinéma|N|Quel acteur français est le héros de « OSS 117 : Le Caire, nid d'espions » ?|Jean Dujardin|Gad Elmaleh|Omar Sy|Dany Boon|
+Cinéma|N|Quel réalisateur français a signé « Léon » et « Le Grand Bleu » ?|Luc Besson|Jean-Pierre Jeunet|Claude Lelouch|Jacques Audiard|
+Cinéma|N|Quelle actrice française a reçu l'Oscar de la meilleure actrice en 2008 pour « La Môme » ?|Marion Cotillard|Audrey Tautou|Isabelle Adjani|Catherine Deneuve|Elle y incarnait la chanteuse Édith Piaf.
+Cinéma|N|Quel acteur incarne le Joker dans « The Dark Knight » (2008) ?|Heath Ledger|Joaquin Phoenix|Jack Nicholson|Jared Leto|Il a reçu un Oscar à titre posthume pour ce rôle.
+Cinéma|N|Quel film de Steven Spielberg sorti en 1993 met en scène des dinosaures ramenés à la vie ?|Jurassic Park|Godzilla|Jumanji|King Kong|
+Cinéma|N|Quel acteur joue le rôle-titre de « Forrest Gump » ?|Tom Hanks|Tom Cruise|Kevin Costner|Bruce Willis|
+Cinéma|C|Quel film muet en noir et blanc, réalisé par Michel Hazanavicius, a reçu l'Oscar du meilleur film en 2012 ?|The Artist|Hugo Cabret|Le Discours d'un roi|Intouchables|Jean Dujardin a aussi reçu l'Oscar du meilleur acteur.
+Cinéma|C|Quel film a remporté la Palme d'or à Cannes en 2019 ?|Parasite|Joker|Once Upon a Time... in Hollywood|Portrait de la jeune fille en feu|Il a aussi remporté l'Oscar du meilleur film l'année suivante.
+Cinéma|C|Quel film de Dany Boon, sorti en 2008, a dépassé les 20 millions d'entrées en France ?|Bienvenue chez les Ch'tis|Astérix aux Jeux olympiques|Le Petit Nicolas|Taxi 4|
+Cinéma|C|Combien d'Oscars « Titanic » a-t-il remportés ?|11|9|14|7|Un record égalé par « Ben-Hur » et « Le Retour du roi ».
+Cinéma|C|Quel réalisateur a tourné « Apocalypse Now » ?|Francis Ford Coppola|Oliver Stone|Stanley Kubrick|Martin Scorsese|Le film est sorti en 1979.
+Cinéma|C|Quel film de Stanley Kubrick, sorti en 1968, met en scène l'ordinateur HAL 9000 ?|2001 : l'Odyssée de l'espace|Orange mécanique|Shining|Full Metal Jacket|
+Cinéma|C|Quel acteur est le seul à avoir reçu trois Oscars du meilleur acteur ?|Daniel Day-Lewis|Jack Nicholson|Marlon Brando|Tom Hanks|Pour « My Left Foot », « There Will Be Blood » et « Lincoln ».
+Cinéma|C|Quel est le premier long métrage d'animation de Disney, sorti en 1937 ?|Blanche-Neige et les Sept Nains|Pinocchio|Bambi|Dumbo|
+Cinéma|C|Qui a réalisé « Le Fabuleux Destin d'Amélie Poulain » ?|Jean-Pierre Jeunet|Michel Gondry|Luc Besson|François Ozon|
+Cinéma|C|Dans quelle ville se tient la Mostra, le plus ancien festival de cinéma du monde ?|Venise|Cannes|Berlin|Locarno|Elle existe depuis 1932.
+
+# ---------- CINÉMA (lot 2) ----------
+Cinéma|N|Quel acteur joue Pierre Brochant dans « Le Dîner de cons » ?|Thierry Lhermitte|Jacques Villeret|Christian Clavier|Gérard Jugnot|Jacques Villeret joue François Pignon.
+Cinéma|N|Quel réalisateur a signé « Les Dents de la mer » et « E.T. l'extra-terrestre » ?|Steven Spielberg|George Lucas|Robert Zemeckis|Tim Burton|
+Cinéma|N|De quelle saga fait partie « La Menace fantôme » ?|Star Wars|Star Trek|Matrix|Alien|
+Cinéma|N|Quel acteur joue le policier John McClane dans « Piège de cristal » ?|Bruce Willis|Sylvester Stallone|Arnold Schwarzenegger|Mel Gibson|
+Cinéma|N|Quelle actrice joue dans « Pretty Woman » aux côtés de Richard Gere ?|Julia Roberts|Sandra Bullock|Meg Ryan|Demi Moore|
+Cinéma|N|Dans quel film d'animation de 2001 un ogre vert part sauver une princesse ?|Shrek|Madagascar|Kung Fu Panda|Cars|
+Cinéma|N|Quel acteur incarne le boxeur de « Rocky » ?|Sylvester Stallone|Arnold Schwarzenegger|Jean-Claude Van Damme|Chuck Norris|
+Cinéma|N|Quel acteur et réalisateur italien a signé « La vie est belle » en 1997 ?|Roberto Benigni|Nanni Moretti|Giuseppe Tornatore|Paolo Sorrentino|
+Cinéma|N|Quel acteur joue le chevalier Godefroy de Montmirail dans « Les Visiteurs » ?|Jean Reno|Christian Clavier|Gérard Depardieu|Alain Delon|Christian Clavier joue l'écuyer Jacquouille.
+Cinéma|N|Quelle actrice française est la star des « Parapluies de Cherbourg » ?|Catherine Deneuve|Brigitte Bardot|Sophie Marceau|Isabelle Huppert|Le film a reçu la Palme d'or en 1964.
+Cinéma|N|Quel film de James Cameron, sorti en 2009, se déroule sur la planète Pandora ?|Avatar|Interstellar|Dune|Elysium|
+Cinéma|N|Quel acteur incarne Neo dans « Matrix » ?|Keanu Reeves|Tom Cruise|Brad Pitt|Johnny Depp|
+Cinéma|N|Quel film d'animation met en scène un petit robot chargé de nettoyer la Terre abandonnée ?|WALL-E|Ratatouille|Là-haut|Cars|
+Cinéma|N|Quel acteur incarne Vito Corleone dans « Le Parrain » ?|Marlon Brando|Al Pacino|Robert De Niro|James Caan|
+Cinéma|N|Quel réalisateur français a signé « La Haine » en 1995 ?|Mathieu Kassovitz|Cédric Klapisch|Éric Toledano|Jacques Audiard|
+Cinéma|N|Quel acteur joue le chauffeur de taxi Daniel dans « Taxi » (1998) ?|Samy Naceri|Frédéric Diefenthal|Bernard Farcy|Jean Reno|Le film a été écrit et produit par Luc Besson.
+Cinéma|N|Quel film de Steven Spielberg raconte l'histoire d'Oskar Schindler ?|La Liste de Schindler|Il faut sauver le soldat Ryan|Munich|Lincoln|Il est tourné en noir et blanc.
+Cinéma|N|Quelle actrice joue Katniss Everdeen dans « Hunger Games » ?|Jennifer Lawrence|Emma Stone|Scarlett Johansson|Shailene Woodley|
+Cinéma|N|Quel film du studio Ghibli met en scène un étrange chat-bus ?|Mon voisin Totoro|Ponyo sur la falaise|Kiki la petite sorcière|Porco Rosso|
+Cinéma|N|Quel festival de cinéma indépendant a été fondé par Robert Redford ?|Sundance|Tribeca|South by Southwest|Toronto|Il se tient dans l'Utah.
+Cinéma|C|Qui a réalisé « Citizen Kane » en 1941 ?|Orson Welles|Alfred Hitchcock|John Ford|Billy Wilder|Il avait 25 ans.
+Cinéma|C|Quel film d'Alfred Hitchcock contient la célèbre scène de la douche ?|Psychose|Les Oiseaux|Fenêtre sur cour|Sueurs froides|
+Cinéma|C|Quel réalisateur japonais a signé « Les Sept Samouraïs » ?|Akira Kurosawa|Hayao Miyazaki|Yasujirō Ozu|Takeshi Kitano|Le film est sorti en 1954.
+Cinéma|C|Quel acteur incarne James Bond dans « Casino Royale » en 2006 ?|Daniel Craig|Pierce Brosnan|Roger Moore|Sean Connery|
+Cinéma|C|Quel film de Jacques Audiard a remporté la Palme d'or en 2015 ?|Dheepan|Un prophète|De rouille et d'os|Les Frères Sisters|
+Cinéma|C|Quel film de 1927 est considéré comme le premier long métrage parlant ?|Le Chanteur de jazz|Metropolis|Le Cuirassé Potemkine|Les Temps modernes|
+Cinéma|C|Qui a réalisé « Les 400 coups » en 1959 ?|François Truffaut|Jean-Luc Godard|Claude Chabrol|Éric Rohmer|Le film est emblématique de la Nouvelle Vague.
+Cinéma|C|Quel film de Charlie Chaplin, sorti en 1936, critique le travail à la chaîne ?|Les Temps modernes|Le Dictateur|La Ruée vers l'or|Le Kid|
+Cinéma|C|Quel film de science-fiction de Ridley Scott, sorti en 1982, est adapté d'un roman de Philip K. Dick ?|Blade Runner|Alien|Total Recall|Minority Report|
+Cinéma|C|Quelle actrice incarne Ellen Ripley dans la saga « Alien » ?|Sigourney Weaver|Linda Hamilton|Jodie Foster|Demi Moore|
 
 # ---------- CINÉMA (lot 3) ----------
 Cinéma|N|Quel acteur incarne l'espion Jason Bourne ?|Matt Damon|Mark Wahlberg|Tom Cruise|Liam Neeson|La saga débute avec « La Mémoire dans la peau » en 2002.
@@ -523,6 +254,123 @@ Cinéma|C|Quel acteur incarne le physicien du film « Oppenheimer » (2023) ?|Ci
 Cinéma|C|Quelle réalisatrice française a remporté la Palme d'or en 2023 avec « Anatomie d'une chute » ?|Justine Triet|Julia Ducournau|Céline Sciamma|Mia Hansen-Løve|Julia Ducournau l'avait reçue en 2021 pour « Titane ».
 Cinéma|C|Quel compositeur italien a écrit la musique de nombreux westerns de Sergio Leone ?|Ennio Morricone|Nino Rota|John Williams|Hans Zimmer|Il a notamment composé la musique du « Bon, la Brute et le Truand ».
 
+# ---------- CINÉMA (lot 4) ----------
+Cinéma|N|Quel film Disney de 1994 raconte l'histoire du lionceau Simba ?|Le Roi lion|Bambi|Tarzan|Le Livre de la jungle|Il a été adapté en comédie musicale à Broadway.
+Cinéma|N|Quel film Disney de 2013 met en scène les sœurs Elsa et Anna ?|La Reine des neiges|Raiponce|Vaiana|Rebelle|Son thème principal est devenu un tube mondial.
+Cinéma|N|Quel film culte de 1978 suit des vacanciers dans un village de vacances en Côte d'Ivoire ?|Les Bronzés|Les Vacances de Monsieur Hulot|Le Gendarme de Saint-Tropez|La Cage aux folles|Il est réalisé par Patrice Leconte.
+Cinéma|N|Dans quelle série de films d'animation trouve-t-on de petites créatures jaunes appelées Minions ?|Moi, moche et méchant|Shrek|Madagascar|L'Âge de glace|Ils ont aussi eu leurs propres films.
+Cinéma|N|Quel jeune reporter belge à la houppe blonde est le héros d'un film d'animation sorti en 2011 ?|Tintin|Spirou|Lucky Luke|Gaston Lagaffe|Le film est réalisé par Steven Spielberg.
+Cinéma|N|Dans quel film de 1990 un garçon de huit ans est-il oublié seul à la maison pendant les vacances de Noël ?|Maman, j'ai raté l'avion|Jumanji|Gremlins|La Famille Addams|Macaulay Culkin y tient le rôle principal.
+Cinéma|N|Quelle actrice joue la nounou magique du film « Mary Poppins » de 1964 ?|Julie Andrews|Audrey Hepburn|Grace Kelly|Doris Day|Elle a reçu l'Oscar de la meilleure actrice pour ce rôle.
+Cinéma|N|Quel est le prénom de l'héroïne du « Magicien d'Oz » ?|Dorothy|Alice|Wendy|Judy|Elle suit un chemin de briques jaunes.
+Cinéma|N|Quel acteur incarne Captain America dans les films Marvel ?|Chris Evans|Chris Pratt|Chris Pine|Sebastian Stan|
+Cinéma|N|Quel comédien britannique incarne le personnage de Mr Bean ?|Rowan Atkinson|Hugh Grant|Colin Firth|Ricky Gervais|Son personnage parle très peu.
+Cinéma|N|Quel film Pixar met en scène un poisson-clown nommé Marin qui part à la recherche de son fils ?|Le Monde de Nemo|Les Indestructibles|Vice-versa|Cars|L'action se passe en grande partie dans l'océan.
+Cinéma|N|Quel film d'animation met en scène un rat qui rêve de devenir chef cuisinier à Paris ?|Ratatouille|Souris City|Le Chat potté|Ernest et Célestine|Il a été produit par Pixar en 2007.
+Cinéma|N|Quel film de 2000 raconte la vengeance d'un général romain devenu gladiateur ?|Gladiator|Troie|Alexandre|Spartacus|Il est réalisé par Ridley Scott.
+Cinéma|N|Dans quel film de 1993 un journaliste météo revit sans cesse la même journée ?|Un jour sans fin|Retour vers le futur|Ghostbusters|Edge of Tomorrow|Bill Murray en est la vedette.
+Cinéma|N|Quelle actrice a incarné l'impératrice Élisabeth dans la trilogie « Sissi » ?|Romy Schneider|Marlene Dietrich|Hedy Lamarr|Audrey Hepburn|La trilogie est sortie entre 1955 et 1957.
+Cinéma|N|Quel gorille géant escalade l'Empire State Building dans le film de 1933 ?|King Kong|Godzilla|Mighty Joe Young|Donkey Kong|Le film a été tourné en noir et blanc.
+Cinéma|N|Quel film de 1995 raconte la révolte de l'Écossais William Wallace ?|Braveheart|Rob Roy|Highlander|Le Roi Arthur|Mel Gibson l'a réalisé et y joue le rôle principal.
+Cinéma|N|Quel film de 1994 suit deux prisonniers qui se lient d'amitié à la prison de Shawshank ?|Les Évadés|La Ligne verte|Alcatraz|Papillon|Il est tiré d'un texte de Stephen King.
+Cinéma|N|Quel thriller de 1999 met en scène un petit garçon qui voit des fantômes ?|Sixième Sens|Les Autres|Poltergeist|Ça|Son réalisateur est M. Night Shyamalan.
+Cinéma|N|Quel film Pixar de 2009 voit un vieil homme s'envoler dans sa maison portée par des ballons ?|Là-haut|WALL-E|Ratatouille|Rebelle|Il a reçu l'Oscar du meilleur film d'animation.
+Cinéma|N|Quel jeune acteur britannique joue Peter Parker dans la trilogie « Homecoming » ?|Tom Holland|Andrew Garfield|Tobey Maguire|Daniel Radcliffe|Il apparaît d'abord dans « Captain America : Civil War » en 2016.
+Cinéma|N|Quel film Disney de 2016 met en scène une lapine policière nommée Judy Hopps ?|Zootopie|Vaiana|Les Mondes de Ralph|Raiponce|Un renard malin l'accompagne dans l'enquête.
+Cinéma|N|Quel film Disney met en scène un génie bleu qui sort d'une lampe magique ?|Aladdin|Hercule|Mulan|La Belle et la Bête|La version animée date de 1992.
+Cinéma|N|Quel acteur joue Fernand Naudin dans « Les Tontons flingueurs » ?|Lino Ventura|Bernard Blier|Francis Blanche|Jean Gabin|Le film est sorti en 1963, avec des dialogues signés Michel Audiard.
+Cinéma|N|Quelle actrice française est l'héroïne du film « La Boum », sorti en 1980 ?|Sophie Marceau|Isabelle Adjani|Emmanuelle Béart|Mireille Darc|Elle y interprète une collégienne de treize ans.
+Cinéma|N|Quel thriller de 1991 met en scène le psychiatre cannibale Hannibal Lecter ?|Le Silence des agneaux|Seven|Psychose|Shining|Il a reçu les cinq grands Oscars en 1992.
+Cinéma|N|Quel film musical de 1965 se déroule en Autriche et suit une gouvernante et sept enfants ?|La Mélodie du bonheur|West Side Story|Grease|Oliver !|Il a reçu cinq Oscars.
+Cinéma|N|Quelle actrice américaine incarne Bridget Jones ?|Renée Zellweger|Reese Witherspoon|Kate Winslet|Cameron Diaz|Le personnage est inspiré d'un roman d'Helen Fielding.
+Cinéma|N|Quel acteur australien incarne Wolverine dans la saga « X-Men » ?|Hugh Jackman|Russell Crowe|Chris Hemsworth|Eric Bana|Il a joué ce rôle pendant plus de quinze ans.
+Cinéma|N|Quelle saga de films d'action suit la bande de Dominic Toretto et ses voitures puissantes ?|Fast and Furious|Taxi|Le Transporteur|Mad Max|Vin Diesel y incarne Toretto.
+Cinéma|N|Comment s'appelle la principale récompense du cinéma français, remise chaque année à Paris ?|Les César|Les Molières|Les Victoires de la musique|Les Oscars|Elle existe depuis 1976.
+Cinéma|N|Quelle actrice israélienne incarne Wonder Woman dans les films DC ?|Gal Gadot|Natalie Portman|Scarlett Johansson|Margot Robbie|Elle a été Miss Israël en 2004.
+Cinéma|N|Quel film d'animation Disney de 2016 suit une jeune Polynésienne qui part en mer pour sauver son île ?|Vaiana|Pocahontas|Mulan|Rebelle|Le demi-dieu Maui l'accompagne dans son voyage.
+Cinéma|C|Quel réalisateur a signé « À bout de souffle » en 1960 ?|Jean-Luc Godard|François Truffaut|Claude Chabrol|Jacques Rivette|Le film est un manifeste de la Nouvelle Vague.
+Cinéma|C|Quel réalisateur italien a signé « La Dolce Vita » en 1960 ?|Federico Fellini|Luchino Visconti|Vittorio De Sica|Michelangelo Antonioni|Le film a reçu la Palme d'or à Cannes.
+Cinéma|C|Quel réalisateur allemand a signé « Metropolis » en 1927 ?|Fritz Lang|Friedrich Murnau|Georg Wilhelm Pabst|Werner Herzog|Ce film muet de science-fiction se déroule dans une immense cité futuriste.
+Cinéma|C|Quelle réalisatrice a été la première femme à recevoir l'Oscar du meilleur réalisateur, pour « Démineurs » ?|Kathryn Bigelow|Sofia Coppola|Jane Campion|Greta Gerwig|Elle l'a reçu en 2010.
+Cinéma|C|Quel film de Roman Polanski a remporté la Palme d'or en 2002 ?|Le Pianiste|Chinatown|Rosemary's Baby|Tess|Il s'inspire des mémoires du musicien Władysław Szpilman.
+Cinéma|C|Quelle cinéaste d'origine chinoise a reçu l'Oscar du meilleur réalisateur pour « Nomadland » ?|Chloé Zhao|Jane Campion|Ava DuVernay|Emerald Fennell|Elle est la deuxième femme à recevoir cet Oscar.
+Cinéma|C|Quel film de 2014 de Wes Anderson se déroule dans un palace de la république fictive de Zubrowka ?|The Grand Budapest Hotel|Moonrise Kingdom|La Famille Tenenbaum|L'Île aux chiens|Il a reçu quatre Oscars techniques.
+Cinéma|C|Quel réalisateur mexicain a signé « Le Labyrinthe de Pan » ?|Guillermo del Toro|Alejandro González Iñárritu|Alfonso Cuarón|Robert Rodriguez|Il a aussi reçu un Oscar pour « La Forme de l'eau ».
+Cinéma|C|Quel film de Ladj Ly, qui se déroule à Montfermeil, a reçu le Prix du jury à Cannes en 2019 ?|Les Misérables|La Haine|Bac Nord|Athena|Il a été nommé à l'Oscar du meilleur film international.
+Cinéma|C|Quelle actrice française a été nommée à l'Oscar de la meilleure actrice pour « Elle » de Paul Verhoeven ?|Isabelle Huppert|Juliette Binoche|Catherine Frot|Léa Seydoux|Elle a aussi reçu le César pour ce rôle.
+Cinéma|C|Quel réalisateur australien a signé « Le Cercle des poètes disparus » en 1989 ?|Peter Weir|George Miller|Baz Luhrmann|Phillip Noyce|Robin Williams y joue un professeur de lettres.
+Cinéma|C|Quel réalisateur britannique a signé « Slumdog Millionaire » ?|Danny Boyle|Guy Ritchie|Ken Loach|Sam Mendes|Le film se déroule à Bombay et a reçu huit Oscars.
+Cinéma|C|Quelle actrice américaine détient le record de quatre Oscars de la meilleure actrice ?|Katharine Hepburn|Meryl Streep|Ingrid Bergman|Bette Davis|Elle a été récompensée entre 1934 et 1982.
+Cinéma|C|En quelle année le festival de Cannes a-t-il tenu sa première édition ?|1946|1939|1952|1960|Une première tentative, prévue en 1939, avait été annulée par la guerre.
+Cinéma|C|Quel film français a reçu l'Oscar du meilleur film en langue étrangère en 1993 ?|Indochine|Cyrano de Bergerac|Le Hussard sur le toit|Les Amants du Pont-Neuf|Catherine Deneuve en tenait le rôle principal.
+Cinéma|C|En quelle année les frères Lumière ont-ils organisé la première projection publique payante de cinéma ?|1895|1889|1901|1910|Elle a eu lieu à Paris, au Grand Café, le 28 décembre.
+Cinéma|C|Quel film de Jean Renoir, sorti en 1937, se déroule dans des camps de prisonniers de la Première Guerre mondiale ?|La Grande Illusion|La Règle du jeu|La Bête humaine|Les Enfants du paradis|Jean Gabin et Erich von Stroheim y ont des rôles majeurs.
+
+# ==================== SCIENCES ====================
+# ---------- SCIENCES (lot 1) ----------
+Sciences|N|Quel est le symbole chimique de l'or ?|Au|Or|Ag|Fe|Au vient du latin « aurum ». Ag est le symbole de l'argent.
+Sciences|N|Combien de planètes compte le système solaire ?|8|9|7|10|Pluton a été reclassée planète naine en 2006.
+Sciences|N|Quelle planète est la plus proche du Soleil ?|Mercure|Vénus|Mars|La Terre|
+Sciences|N|Quel gaz les plantes absorbent-elles pour la photosynthèse ?|Le dioxyde de carbone|L'oxygène|L'azote|L'hydrogène|Elles rejettent de l'oxygène en retour.
+Sciences|N|Quelle est la formule chimique de l'eau ?|H2O|CO2|O2|NaCl|Deux atomes d'hydrogène pour un atome d'oxygène.
+Sciences|N|Quelle planète est surnommée la planète rouge ?|Mars|Jupiter|Saturne|Mercure|Sa couleur vient de l'oxyde de fer à sa surface.
+Sciences|N|Quel organe pompe le sang dans notre corps ?|Le cœur|Le foie|Les poumons|Le rein|
+Sciences|N|À quelle température l'eau bout-elle au niveau de la mer ?|100 °C|90 °C|110 °C|120 °C|
+Sciences|N|Quel physicien a formulé la théorie de la relativité ?|Albert Einstein|Isaac Newton|Galilée|Niels Bohr|
+Sciences|N|Quel élément chimique a pour symbole O ?|L'oxygène|L'or|L'osmium|L'ozone|
+Sciences|N|Quelle est l'unité de mesure de la force ?|Le newton|Le joule|Le watt|Le pascal|
+Sciences|N|Quelle scientifique a reçu deux prix Nobel, l'un de physique et l'autre de chimie ?|Marie Curie|Rosalind Franklin|Irène Joliot-Curie|Lise Meitner|Elle a reçu le Nobel de physique en 1903 et celui de chimie en 1911.
+Sciences|N|Quelle est la plus grande planète du système solaire ?|Jupiter|Saturne|Neptune|Uranus|
+Sciences|N|Quel gaz forme la majeure partie de l'air que nous respirons ?|L'azote|L'oxygène|Le dioxyde de carbone|L'argon|L'air contient environ 78 % d'azote.
+Sciences|N|Comment s'appelle notre galaxie ?|La Voie lactée|Andromède|Le Triangle|Le Grand Nuage de Magellan|
+Sciences|N|Combien de dents compte un adulte, dents de sagesse comprises ?|32|28|30|36|
+Sciences|N|Quel est le seul métal liquide à température ambiante ?|Le mercure|Le plomb|L'étain|Le zinc|
+Sciences|N|Quel instrument sert à observer les étoiles et les planètes ?|Un télescope|Un microscope|Un sismographe|Un baromètre|
+Sciences|N|Quel savant est célèbre pour sa théorie de la gravitation universelle ?|Isaac Newton|Galilée|Copernic|Kepler|
+Sciences|N|Quel est l'organe principal de la respiration ?|Les poumons|Le cœur|L'estomac|Le foie|
+Sciences|C|Quelle est la vitesse approximative de la lumière dans le vide ?|300 000 km/s|30 000 km/s|3 000 000 km/s|150 000 km/s|Environ 299 792 km/s, soit sept fois et demie le tour de la Terre en une seconde.
+Sciences|C|Quel est l'élément chimique le plus abondant de l'Univers ?|L'hydrogène|L'hélium|L'oxygène|Le carbone|
+Sciences|C|Quel est l'os le plus long du corps humain ?|Le fémur|Le tibia|L'humérus|Le péroné|Il se trouve dans la cuisse.
+Sciences|C|Quel savant a découvert la pénicilline en 1928 ?|Alexander Fleming|Louis Pasteur|Robert Koch|Marie Curie|
+Sciences|C|Quelle particule de l'atome porte une charge électrique négative ?|L'électron|Le proton|Le neutron|Le photon|
+Sciences|C|Combien d'os compte le squelette d'un adulte ?|206|186|226|256|Un bébé en a plus de 300, qui se soudent en grandissant.
+Sciences|C|Quel est le pH d'une solution neutre, comme l'eau pure à 25 °C ?|7|0|10|14|
+Sciences|C|Qui fut le premier être humain à voyager dans l'espace, en 1961 ?|Youri Gagarine|Neil Armstrong|Alan Shepard|Valentina Terechkova|
+Sciences|C|Que représente le « c » dans la formule E = mc² ?|La vitesse de la lumière|La charge électrique|La chaleur|La capacité thermique|
+Sciences|C|Quelle est l'unité de mesure de la fréquence ?|Le hertz|Le watt|Le volt|Le lumen|
+
+# ---------- SCIENCES (lot 2) ----------
+Sciences|N|Quel est le symbole chimique du sodium ?|Na|So|S|Sd|
+Sciences|N|Quel gaz rejetons-nous principalement en expirant ?|Le dioxyde de carbone|L'oxygène|L'hélium|Le méthane|
+Sciences|N|Combien de couleurs compte traditionnellement l'arc-en-ciel ?|7|6|8|5|
+Sciences|N|Quelle planète du système solaire est célèbre pour ses anneaux visibles ?|Saturne|Mars|Vénus|Mercure|
+Sciences|N|Comment s'appelle l'unité de base de tous les êtres vivants ?|La cellule|L'atome|Le tissu|L'organe|
+Sciences|N|Quel est le symbole chimique du fer ?|Fe|Fr|F|Fi|
+Sciences|N|Quelle science étudie les tremblements de terre ?|La sismologie|La volcanologie|L'astronomie|La botanique|
+Sciences|N|Quel instrument mesure la pression atmosphérique ?|Un baromètre|Un thermomètre|Un hygromètre|Un anémomètre|
+Sciences|N|Combien font 2 puissance 10 ?|1024|1000|512|2048|Un nombre bien connu des informaticiens.
+Sciences|N|Comment appelle-t-on le passage de l'état liquide à l'état gazeux ?|L'évaporation|La condensation|La fusion|La solidification|
+Sciences|N|Quel savant a mis au point un vaccin contre la rage en 1885 ?|Louis Pasteur|Robert Koch|Edward Jenner|Alexander Fleming|
+Sciences|N|Quel organe fabrique l'insuline ?|Le pancréas|Le foie|La rate|L'estomac|
+Sciences|N|Quelles cellules du sang transportent l'oxygène ?|Les globules rouges|Les globules blancs|Les plaquettes|Les neurones|
+Sciences|N|Quel gaz, plus léger que l'air, sert à gonfler les ballons qui s'envolent ?|L'hélium|L'oxygène|L'azote|Le dioxyde de carbone|
+Sciences|N|Comment appelle-t-on le phénomène qui se produit quand la Lune passe entre la Terre et le Soleil ?|Une éclipse solaire|Une éclipse lunaire|Une aurore boréale|Une marée|
+Sciences|N|Quel savant italien a observé les lunes de Jupiter avec une lunette en 1610 ?|Galilée|Copernic|Newton|Pasteur|
+Sciences|N|De quel élément chimique le diamant est-il fait ?|Le carbone|Le silicium|Le calcium|Le quartz|Le graphite des crayons est aussi du carbone.
+Sciences|N|Quel est le symbole chimique de l'argent ?|Ag|Ar|Au|Al|
+Sciences|N|Dans quelle unité mesure-t-on la tension électrique ?|Le volt|L'ampère|L'ohm|Le watt|
+Sciences|N|Quelle couche de l'atmosphère nous protège en grande partie des rayons ultraviolets ?|La couche d'ozone|La troposphère|L'exosphère|La magnétosphère|
+Sciences|C|Quel est le numéro atomique du carbone ?|6|8|12|4|Il possède six protons.
+Sciences|C|Quelle est la température du zéro absolu ?|-273,15 °C|-100 °C|-373 °C|-173,15 °C|
+Sciences|C|Quelle planète abrite Olympus Mons, la plus haute montagne du système solaire ?|Mars|Vénus|Jupiter|Mercure|Il culmine à environ 22 km.
+Sciences|C|Quel biologiste a découvert la structure en double hélice de l'ADN avec Francis Crick ?|James Watson|Gregor Mendel|Charles Darwin|Louis Pasteur|
+Sciences|C|Combien de chromosomes compte une cellule humaine ordinaire ?|46|23|44|48|
+Sciences|C|Quelle est la planète la plus chaude du système solaire ?|Vénus|Mercure|Mars|Jupiter|Son atmosphère très épaisse provoque un intense effet de serre.
+Sciences|C|Quel gaz à effet de serre est en grande partie émis par les rots des vaches ?|Le méthane|L'ozone|L'argon|Le néon|
+Sciences|C|Quel mathématicien grec est célèbre pour son théorème sur les triangles rectangles ?|Pythagore|Euclide|Archimède|Thalès|
+Sciences|C|Quel atterrisseur de l'Agence spatiale européenne s'est posé sur une comète en 2014 ?|Philae|Rosetta|Huygens|Schiaparelli|
+Sciences|C|Quelle est la valeur approchée du nombre pi ?|3,14|2,71|1,62|3,41|
+
 # ---------- SCIENCES (lot 3) ----------
 Sciences|N|Quel est le symbole chimique du potassium ?|K|P|Po|Pt|Il vient du latin « kalium ».
 Sciences|N|Quelle est la planète la plus éloignée du Soleil ?|Neptune|Uranus|Saturne|Jupiter|Neptune met environ 165 ans pour faire le tour du Soleil.
@@ -554,6 +402,123 @@ Sciences|C|Quelle molécule donne au sang sa couleur rouge ?|L'hémoglobine|La m
 Sciences|C|Quelle est l'unité d'énergie du système international ?|Le joule|Le watt|Le newton|La calorie|Un joule correspond à un watt pendant une seconde.
 Sciences|C|Quelle sonde, lancée en 1977, est l'objet fabriqué par l'homme le plus éloigné de la Terre ?|Voyager 1|Pioneer 10|Cassini|New Horizons|Elle a quitté l'héliosphère en 2012.
 Sciences|C|Quel est le plus petit os du corps humain ?|L'étrier|Le marteau|L'enclume|Le coccyx|Il se trouve dans l'oreille moyenne.
+
+# ---------- SCIENCES (lot 4) ----------
+Sciences|N|Dans quelle unité mesure-t-on la résistance électrique ?|L'ohm|L'ampère|Le farad|Le tesla|Elle porte le nom du physicien allemand Georg Ohm.
+Sciences|N|Quel est le symbole chimique du calcium ?|Ca|C|Cl|Cu|Il est présent dans les os et les dents.
+Sciences|N|Quel est le symbole chimique du plomb ?|Pb|Pl|P|Pt|Il vient du latin « plumbum ».
+Sciences|N|Quelle planète est surnommée l'étoile du Berger ?|Vénus|Mars|Jupiter|Mercure|Elle est très brillante à l'aube et au crépuscule.
+Sciences|N|Environ combien de jours la Terre met-elle pour faire un tour autour du Soleil ?|365|300|400|180|C'est pourquoi on ajoute un 29 février tous les quatre ans.
+Sciences|N|Quel nom donne-t-on à la force qui nous attire vers le sol ?|La gravité|Le magnétisme|La pression|L'inertie|Elle maintient aussi la Lune en orbite autour de la Terre.
+Sciences|N|Comment s'appelle la partie noire au centre de l'œil, qui laisse entrer la lumière ?|La pupille|L'iris|La cornée|La rétine|Elle se dilate dans la pénombre.
+Sciences|N|Comment s'appelle l'os plat situé au milieu de la poitrine, auquel sont attachées les côtes ?|Le sternum|La clavicule|L'omoplate|Le coccyx|
+Sciences|N|Quel organe produit la bile, qui aide à digérer les graisses ?|Le foie|Le pancréas|L'estomac|La rate|C'est le plus gros organe interne du corps.
+Sciences|N|Quelle vitamine se trouve en abondance dans les agrumes ?|La vitamine C|La vitamine K|La vitamine B12|La vitamine E|Un manque prolongé provoque le scorbut.
+Sciences|N|Quel appareil mesure la vitesse du vent ?|Un anémomètre|Un baromètre|Un pluviomètre|Un hygromètre|Les stations météo en utilisent souvent un à coupelles.
+Sciences|N|Quel métal rougeâtre sert surtout à fabriquer les fils électriques domestiques ?|Le cuivre|Le plomb|Le zinc|L'étain|Il conduit très bien l'électricité.
+Sciences|N|De quels deux métaux le bronze est-il principalement composé ?|Le cuivre et l'étain|Le fer et le carbone|Le cuivre et le zinc|L'or et l'argent|Le cuivre et le zinc forment, eux, le laiton.
+Sciences|N|Comment appelle-t-on le magma une fois qu'il s'écoule hors d'un volcan ?|La lave|La cendre|Le basalte|Le geyser|
+Sciences|N|Combien de côtés possède un hexagone ?|6|5|7|8|On en retrouve la forme dans les alvéoles des abeilles.
+Sciences|N|Quelle est la somme des angles d'un triangle, en degrés ?|180|90|360|270|Cette règle vaut pour tous les triangles plans.
+Sciences|N|Quel est le seul nombre premier pair ?|2|0|4|6|Tous les autres nombres pairs sont divisibles par 2.
+Sciences|N|Combien de zéros compte le nombre un milliard ?|9|6|8|12|Un million en compte 6.
+Sciences|N|Quel instrument d'orientation fonctionne grâce à une aiguille aimantée ?|Une boussole|Un sextant|Un altimètre|Un GPS|
+Sciences|N|Qui a déposé le brevet du téléphone en 1876 ?|Alexander Graham Bell|Thomas Edison|Guglielmo Marconi|Samuel Morse|
+Sciences|N|Quels frères ont réalisé le premier vol à moteur contrôlé, en 1903 ?|Les frères Wright|Les frères Lumière|Les frères Montgolfier|Les frères Michelin|Ils ont volé à Kitty Hawk, aux États-Unis.
+Sciences|N|Quel astronome polonais a proposé au XVIe siècle que la Terre tourne autour du Soleil ?|Nicolas Copernic|Tycho Brahe|Johannes Kepler|Giordano Bruno|Son livre a été publié en 1543.
+Sciences|N|Comment appelle-t-on le médecin spécialiste du cœur ?|Un cardiologue|Un pneumologue|Un neurologue|Un dermatologue|
+Sciences|N|Quelle est, environ, la température normale du corps humain ?|37 °C|35 °C|39 °C|33 °C|Elle varie légèrement au cours de la journée.
+Sciences|N|Quelle partie du cerveau est surtout chargée de l'équilibre et de la coordination des mouvements ?|Le cervelet|Le cortex|Le bulbe rachidien|L'hippocampe|
+Sciences|N|Comment appelle-t-on l'explosion d'une étoile très massive en fin de vie ?|Une supernova|Une nébuleuse|Une comète|Un pulsar|Elle peut briller autant qu'une galaxie entière pendant un temps.
+Sciences|N|Comment appelle-t-on le changement de direction de la lumière quand elle passe de l'air à l'eau ?|La réfraction|La réflexion|La diffraction|L'absorption|C'est ce qui donne l'impression qu'une paille est brisée dans un verre.
+Sciences|N|Comment s'appelle la plus petite particule d'un élément chimique qui conserve ses propriétés ?|L'atome|La molécule|Le quark|L'ion|
+Sciences|N|Quel acide donne leur goût acide aux citrons ?|L'acide citrique|L'acide acétique|L'acide lactique|L'acide sulfurique|Il est aussi utilisé comme conservateur alimentaire.
+Sciences|N|Combien de cavités, ou chambres, le cœur humain compte-t-il ?|4|2|3|5|Deux oreillettes et deux ventricules.
+Sciences|N|Quelle science étudie les roches et l'histoire de la Terre ?|La géologie|La météorologie|L'océanographie|L'astronomie|
+Sciences|N|Combien de secondes compte une heure ?|3 600|360|6 000|1 440|
+Sciences|N|Quel phénomène explique la couleur bleue du ciel en plein jour ?|La diffusion de la lumière par l'atmosphère|Le reflet des océans sur les nuages|La chaleur dégagée par le Soleil|La poussière rejetée par les volcans|Le bleu est diffusé davantage que le rouge.
+Sciences|C|Quel physicien français a découvert la radioactivité en 1896 ?|Henri Becquerel|Paul Langevin|Jean Perrin|Louis de Broglie|Il a partagé le prix Nobel de physique 1903 avec Pierre et Marie Curie.
+Sciences|C|Quel physicien allemand a découvert les rayons X en 1895 ?|Wilhelm Röntgen|Max Planck|Heinrich Hertz|Otto Hahn|Il a reçu le premier prix Nobel de physique, en 1901.
+Sciences|C|Quelle est l'étoile la plus proche du Soleil ?|Proxima du Centaure|Sirius|Bételgeuse|Véga|Elle se trouve à environ 4,2 années-lumière.
+Sciences|C|Quelle planète tourne presque couchée sur le côté autour du Soleil ?|Uranus|Neptune|Saturne|Vénus|Son axe est incliné d'environ 98 degrés.
+Sciences|C|Comment s'appelle le télescope spatial lancé en 1990, nommé d'après un astronome américain ?|Hubble|Kepler|Spitzer|Chandra|Il a observé des galaxies parmi les plus lointaines.
+Sciences|C|Quelle est l'unité de la quantité de matière dans le système international ?|La mole|Le kelvin|La candela|Le gramme|Une mole contient environ 6,02 x 10 puissance 23 entités.
+Sciences|C|Comment appelle-t-on le supercontinent unique qui s'est fragmenté pour former les continents actuels ?|La Pangée|Le Gondwana|La Laurasia|L'Atlantide|Il a commencé à se disloquer il y a environ 200 millions d'années.
+Sciences|C|Combien de paires de côtes compte le squelette humain ?|12|10|11|14|Les deux dernières paires sont dites flottantes.
+Sciences|C|Environ combien de litres de sang un adulte possède-t-il ?|5 litres|3 litres|8 litres|10 litres|Le cœur en fait circuler l'équivalent environ une fois par minute.
+Sciences|C|Que signifie le sigle « LED » ?|Diode électroluminescente|Lampe à économie d'énergie|Lumière électrique diffuse|Laser à émission directe|En anglais : Light Emitting Diode.
+Sciences|C|Quel gaz forme l'essentiel de l'atmosphère de Mars ?|Le dioxyde de carbone|L'azote|L'oxygène|Le méthane|Il représente environ 95 % de l'atmosphère martienne.
+Sciences|C|Quelle est, environ, la vitesse du son dans l'air à 20 °C ?|340 m/s|34 m/s|3 400 m/s|700 m/s|Soit un peu plus de 1 200 km/h.
+Sciences|C|Quel physicien danois a proposé en 1913 un modèle de l'atome avec des électrons sur des niveaux d'énergie ?|Niels Bohr|Ernest Rutherford|Max Planck|Werner Heisenberg|Il a reçu le prix Nobel de physique en 1922.
+Sciences|C|Quelle est la masse approximative d'un litre d'eau pure ?|1 kilogramme|500 grammes|1,5 kilogramme|100 grammes|C'est la définition historique du kilogramme.
+Sciences|C|Quel savant italien a inventé la pile électrique vers 1800 ?|Alessandro Volta|Luigi Galvani|Galileo Ferraris|Enrico Fermi|L'unité de tension électrique porte son nom.
+Sciences|C|Quel physiologiste russe a étudié le réflexe conditionné avec des chiens ?|Ivan Pavlov|Sigmund Freud|Jean Piaget|Burrhus Skinner|Il a reçu le prix Nobel de médecine en 1904.
+Sciences|C|Quel élément chimique a pour symbole W ?|Le tungstène|Le vanadium|Le zinc|Le titane|On l'appelle aussi le wolfram.
+
+# ==================== NATURE ====================
+# ---------- NATURE (lot 1) ----------
+Nature|N|Quel est le plus grand animal terrestre ?|L'éléphant d'Afrique|La girafe|Le rhinocéros blanc|L'hippopotame|La girafe est plus haute, mais l'éléphant est le plus lourd et le plus grand par la masse.
+Nature|N|Combien de pattes possède une araignée ?|8|6|10|12|Les insectes en ont 6, les araignées 8 : ce ne sont pas des insectes.
+Nature|N|Quel est le plus grand félin du monde ?|Le tigre|Le lion|Le jaguar|Le léopard|
+Nature|N|Quel arbre produit des glands ?|Le chêne|Le hêtre|Le châtaignier|Le noyer|
+Nature|N|Combien de pattes a un insecte ?|6|8|4|10|
+Nature|N|Quel est le plus grand océan du monde ?|L'océan Pacifique|L'océan Atlantique|L'océan Indien|L'océan Arctique|
+Nature|N|Comment appelle-t-on le petit de la vache ?|Le veau|Le poulain|Le chevreau|L'agneau|
+Nature|N|Quel oiseau qui ne vole pas vit en Antarctique ?|Le manchot|L'albatros|Le pélican|Le cormoran|Les pingouins, eux, vivent dans l'hémisphère nord.
+Nature|N|Quel insecte fabrique le miel ?|L'abeille|La guêpe|Le bourdon|La fourmi|
+Nature|N|Quelle est la plus grande forêt tropicale du monde ?|L'Amazonie|Le bassin du Congo|Bornéo|Sumatra|
+Nature|N|Quel est l'animal terrestre le plus rapide ?|Le guépard|Le lion|L'antilope|Le cheval|Il peut dépasser 100 km/h sur de courtes distances.
+Nature|N|Quel est le plus grand animal marin ?|La baleine bleue|Le cachalot|L'orque|Le requin-baleine|C'est le plus grand animal ayant jamais existé.
+Nature|N|Comment s'appelle le petit de la grenouille ?|Le têtard|L'alevin|Le chiot|Le faon|
+Nature|N|Quelle fleur tourne sa corolle vers le soleil ?|Le tournesol|La rose|Le coquelicot|La marguerite|
+Nature|N|Quel est l'animal le plus haut du monde ?|La girafe|L'éléphant|L'autruche|Le chameau|
+Nature|N|De quel arbre provient le liège ?|Le chêne-liège|Le pin|Le bouleau|Le hêtre|On récolte son écorce environ tous les neuf ans.
+Nature|N|Quel animal produit la soie ?|Le ver à soie|Le ver de terre|Le criquet|Le scarabée|
+Nature|N|Quelle partie de la plante absorbe l'eau dans le sol ?|Les racines|Les feuilles|Les fleurs|La tige|
+Nature|N|Comment s'appelle la transformation de la chenille en papillon ?|La métamorphose|La photosynthèse|La germination|La pollinisation|
+Nature|N|Quel reptile est célèbre pour changer de couleur ?|Le caméléon|Le crocodile|La tortue|Le serpent à sonnette|
+Nature|C|Quel est le seul mammifère capable de véritablement voler ?|La chauve-souris|L'écureuil volant|Le phalanger volant|Le pangolin|Les écureuils et phalangers « volants » ne font que planer.
+Nature|C|Quel est le plus grand désert chaud du monde ?|Le Sahara|Le Gobi|Le Kalahari|L'Atacama|
+Nature|C|Quel animal a la gestation la plus longue des mammifères terrestres, environ 22 mois ?|L'éléphant|La girafe|Le rhinocéros|L'hippopotame|
+Nature|C|Quel oiseau est capable de voler en marche arrière ?|Le colibri|Le martin-pêcheur|L'hirondelle|Le moineau|Il bat des ailes jusqu'à 80 fois par seconde.
+Nature|C|Combien de cœurs possède une pieuvre ?|3|2|1|4|Deux pour les branchies, un pour le reste du corps.
+Nature|C|Quel arbre détient le record de hauteur, avec plus de 110 mètres ?|Le séquoia côtier|Le baobab|Le chêne|Le sapin|
+Nature|C|Quel est le plus gros oiseau du monde ?|L'autruche|Le condor|L'émeu|Le casoar|Elle peut dépasser 2,5 mètres et 100 kg.
+Nature|C|Quel est le plus grand poisson du monde ?|Le requin-baleine|Le grand requin blanc|Le requin-marteau|Le requin-tigre|Il se nourrit surtout de plancton.
+Nature|C|Quel mammifère australien à bec de canard pond des œufs ?|L'ornithorynque|Le koala|Le kangourou|Le wombat|Il fait partie des monotrèmes, avec l'échidné.
+Nature|C|Quel animal australien possède des empreintes digitales presque identiques à celles des humains ?|Le koala|Le kangourou|Le wombat|Le diable de Tasmanie|Elles sont si proches qu'elles pourraient troubler une enquête.
+
+# ---------- NATURE (lot 2) ----------
+Nature|N|Comment s'appelle le petit du cygne ?|Le cygneau|Le canardeau|L'oison|Le poussin|
+Nature|N|Quel arbre figure sur le drapeau du Canada ?|L'érable|Le sapin|Le bouleau|Le chêne|
+Nature|N|Quel animal construit des barrages sur les rivières ?|Le castor|La loutre|Le rat musqué|Le ragondin|
+Nature|N|De quel animal provient le lait utilisé pour fabriquer le roquefort ?|La brebis|La vache|La chèvre|La jument|
+Nature|N|Quel mammifère d'Amérique du Sud est réputé pour sa grande lenteur ?|Le paresseux|Le tatou|Le tapir|Le lama|
+Nature|N|Comment appelle-t-on les animaux qui ne mangent que des végétaux ?|Des herbivores|Des carnivores|Des omnivores|Des insectivores|
+Nature|N|Quel petit mammifère couvert de piquants se roule en boule pour se protéger ?|Le hérisson|La taupe|Le porc-épic|Le lérot|
+Nature|N|Quel animal est le symbole du WWF ?|Le panda géant|Le tigre|L'éléphant|La baleine|
+Nature|N|Quel oiseau construit son nid de boue sous les toits ?|L'hirondelle|Le moineau|Le merle|Le pigeon|
+Nature|N|Comment s'appelle le liquide sucré produit par les fleurs que récoltent les abeilles ?|Le nectar|La sève|La résine|Le pollen|
+Nature|N|Quel animal de l'Arctique est reconnaissable à ses longues défenses ?|Le morse|Le phoque|L'ours polaire|Le renard polaire|
+Nature|N|Quel arbre fournit le latex dont on tire le caoutchouc ?|L'hévéa|Le palmier|Le teck|Le bambou|
+Nature|N|De quelle plante se nourrit principalement le panda géant ?|Le bambou|L'eucalyptus|Le trèfle|Le blé|
+Nature|N|Combien de pattes (pinces comprises) possède un crabe ?|10|8|6|12|
+Nature|N|Quel mammifère marin blanc est surnommé le « canari des mers » ?|Le béluga|Le dauphin|Le phoque|Le morse|Il émet de nombreux sons très variés.
+Nature|N|Quel animal marin revient pondre ses œufs sur la plage où il est né ?|La tortue marine|Le crabe|Le phoque|Le dauphin|
+Nature|N|Quel arbre fruitier produit les olives ?|L'olivier|Le figuier|L'amandier|Le cerisier|
+Nature|N|Comment appelle-t-on la longue période de sommeil de certains animaux pendant l'hiver ?|L'hibernation|La migration|La mue|L'estivation|
+Nature|N|Combien de bosses possède un dromadaire ?|1|2|3|0|Le chameau de Bactriane, lui, en a deux.
+Nature|N|Quel est le plus grand des primates ?|Le gorille|L'orang-outan|Le chimpanzé|Le babouin|
+Nature|C|Quel est le plus grand désert du monde, tous types confondus ?|L'Antarctique|Le Sahara|L'Arctique|Le Gobi|Un désert se définit par le manque de précipitations, pas par la chaleur.
+Nature|C|Quel oiseau détient le record de vitesse en piqué, avec plus de 300 km/h ?|Le faucon pèlerin|L'aigle royal|Le martinet|Le vautour|
+Nature|C|Quelle plante carnivore se referme comme un piège sur les insectes ?|La dionée attrape-mouche|Le nénuphar|Le cactus|Le lierre|
+Nature|C|Quel est le plus grand reptile du monde ?|Le crocodile marin|L'anaconda|Le dragon de Komodo|L'alligator|Le dragon de Komodo est le plus grand lézard.
+Nature|C|Quel est le plus petit oiseau du monde ?|Le colibri d'Elena|Le roitelet|La mésange|Le moineau|Il vit à Cuba et ne pèse que quelques grammes.
+Nature|C|Quel arbre aux feuilles odorantes nourrit le koala ?|L'eucalyptus|Le baobab|Le palmier|Le teck|
+Nature|C|Dans quel océan se trouve la fosse des Mariannes, le point le plus profond de la Terre ?|L'océan Pacifique|L'océan Atlantique|L'océan Indien|L'océan Arctique|Elle dépasse 10 900 mètres de profondeur.
+Nature|C|Quel pigment donne leur couleur verte aux feuilles ?|La chlorophylle|La mélanine|Le carotène|L'hémoglobine|Il capte la lumière pour la photosynthèse.
+Nature|C|Quel oiseau marin possède la plus grande envergure ?|L'albatros hurleur|Le pélican|Le goéland|Le cormoran|Ses ailes peuvent dépasser 3 mètres.
+Nature|C|Quel minuscule animal, surnommé « ours d'eau », peut survivre même dans l'espace ?|Le tardigrade|Le rotifère|Le krill|Le nématode|
 
 # ---------- NATURE (lot 3) ----------
 Nature|N|Comment s'appelle le petit de la chèvre ?|Le chevreau|L'agneau|Le faon|Le veau|Le mâle de la chèvre s'appelle le bouc.
@@ -587,6 +552,123 @@ Nature|C|Quel félin vit en groupes sociaux stables, appelés « troupes » ?|Le
 Nature|C|Quel organe permet au serpent de « goûter » les odeurs de l'air avec sa langue ?|L'organe de Jacobson|La fossette thermique|Le tympan|La glande à venin|Aussi appelé organe voméronasal.
 Nature|C|Quel singe vit au Japon et se baigne dans les sources chaudes en hiver ?|Le macaque japonais|Le babouin|Le gibbon|Le capucin|Les macaques de Jigokudani, dans les Alpes japonaises, sont célèbres.
 
+# ---------- NATURE (lot 4) ----------
+Nature|N|Quel animal d'Afrique est reconnaissable à ses rayures noires et blanches ?|Le zèbre|Le gnou|L'oryx|Le buffle|Chaque zèbre a des rayures uniques, comme une empreinte.
+Nature|N|Quel animal pousse un cri appelé le « brame » en automne ?|Le cerf|Le sanglier|Le loup|Le chamois|Il se fait entendre en forêt pendant la saison des amours.
+Nature|N|Quel animal australien porte son petit dans une poche ventrale et se déplace en sautant ?|Le kangourou|Le koala|Le wombat|Le dingo|Un bébé kangourou s'appelle un joey.
+Nature|N|Quel petit insecte est célèbre pour porter des charges bien plus lourdes que lui ?|La fourmi|Le grillon|La coccinelle|La mouche|Elle peut porter plusieurs dizaines de fois son poids.
+Nature|N|Quel insecte du sud de la France chante en été en faisant vibrer son abdomen ?|La cigale|Le criquet|Le grillon|La sauterelle|Seul le mâle produit ce chant.
+Nature|N|Quel oiseau est l'emblème de la France ?|Le coq|L'aigle|Le faucon|Le cygne|Il figure sur le maillot de l'équipe de France de football.
+Nature|N|Quel oiseau mâle déploie une longue queue en forme de roue colorée pour séduire la femelle ?|Le paon|Le faisan|La pintade|Le coq|
+Nature|N|Quel mammifère marin communique par des sons et des ultrasons et saute souvent hors de l'eau ?|Le dauphin|Le phoque|Le lamantin|Le morse|Il vit en groupes et chasse souvent en équipe.
+Nature|N|Avec quel animal le poisson-clown vit-il en association ?|L'anémone de mer|L'étoile de mer|L'oursin|L'hippocampe|Ils se protègent mutuellement.
+Nature|N|Quels minuscules animaux construisent les récifs coralliens ?|Les coraux|Les éponges|Les algues|Les méduses|Ils vivent en colonies fixées sur les rochers.
+Nature|N|De quelle plante grimpante provient le raisin ?|La vigne|Le houblon|Le lierre|Le kiwi|On en tire le vin après fermentation.
+Nature|N|Quel arbre est le symbole du Liban, représenté sur son drapeau ?|Le cèdre|Le chêne|Le palmier|L'olivier|Il peut vivre plusieurs siècles.
+Nature|N|De quel animal sauvage le chien est-il le descendant ?|Le loup|Le renard|Le chacal|Le coyote|Cette domestication remonte à des milliers d'années.
+Nature|N|De quelle plante provient le café ?|Le caféier|Le théier|Le cacaoyer|Le vanillier|Les grains sont en fait les graines d'un fruit rouge, la cerise.
+Nature|N|Comment s'appelle la forêt tropicale côtière aux racines aériennes, entre terre et mer ?|La mangrove|La taïga|La savane|La toundra|Elle sert de nurserie à de nombreux poissons.
+Nature|N|Comment s'appelle la grande forêt de conifères qui borde le nord de la Russie et du Canada ?|La taïga|La mangrove|La toundra|La steppe|C'est le plus vaste biome forestier de la planète.
+Nature|N|Quel vent froid et violent souffle dans la vallée du Rhône et en Provence ?|Le mistral|La tramontane|Le sirocco|Le blizzard|Il peut dépasser les 100 km/h.
+Nature|N|Quel phénomène lumineux colore parfois le ciel près des pôles ?|Une aurore polaire|Un halo solaire|Un arc-en-ciel|Un éclair|Elle est due à des particules du Soleil qui frappent l'atmosphère.
+Nature|N|Comment appelle-t-on une vague géante provoquée par un séisme sous la mer ?|Un tsunami|Un cyclone|Une marée haute|Un mascaret|Le mot est d'origine japonaise.
+Nature|N|Comment appelle-t-on une source qui projette régulièrement de l'eau chaude et de la vapeur ?|Un geyser|Un cratère|Une fumerolle|Un puits|L'Islande en abrite de célèbres.
+Nature|N|Quel animal de la ferme fournit la laine ?|Le mouton|La chèvre|La vache|Le cochon|On le tond généralement une fois par an.
+Nature|N|Quel insecte construit de hautes termitières en terre ?|Le termite|La guêpe|Le bourdon|Le scarabée|Certaines dépassent plusieurs mètres de hauteur.
+Nature|N|Chez quel animal marin est-ce le mâle qui porte les œufs dans une poche ?|L'hippocampe|Le thon|La raie|La sardine|Le mâle donne ensuite naissance aux petits.
+Nature|N|Quel petit mammifère d'Afrique australe monte la garde debout sur ses pattes arrière ?|Le suricate|Le fennec|Le lémurien|Le hérisson|Il vit en groupes dans des terriers.
+Nature|N|Quel animal porte sa coquille sur le dos et laisse une trace de mucus ?|L'escargot|La tortue|Le crabe|La moule|
+Nature|N|Quel insecte transmet le paludisme en piquant l'être humain ?|Le moustique|La puce|La tique|La mouche tsé-tsé|Seule la femelle pique.
+Nature|N|Quel grand singe roux d'Asie porte un nom malais qui signifie « homme de la forêt » ?|L'orang-outan|Le gorille|Le chimpanzé|Le gibbon|Il vit à Bornéo et à Sumatra.
+Nature|N|Quelle plante du désert est couverte d'épines et stocke de l'eau ?|Le cactus|Le pissenlit|Le lierre|Le trèfle|Elle pousse surtout dans les régions sèches des Amériques.
+Nature|N|Quelle plante donne sa couleur violette aux champs de Provence en été ?|La lavande|Le coquelicot|Le lilas|La violette|On en tire une huile essentielle très parfumée.
+Nature|N|Comment s'appelle le gros nuage sombre, très haut, annonciateur d'orage ?|Le cumulonimbus|Le cirrus|Le stratus|Le cumulus|Il peut dépasser 10 kilomètres de hauteur.
+Nature|N|Comment s'appelle le vent saisonnier qui apporte les pluies d'été en Asie du Sud ?|La mousson|Le sirocco|L'alizé|Le blizzard|Elle conditionne les récoltes de riz.
+Nature|N|Quel est le plus petit océan du monde ?|L'océan Arctique|L'océan Indien|L'océan Atlantique|L'océan Austral|Il est en grande partie recouvert de glace.
+Nature|N|Comment s'appelle la femelle du cheval ?|La jument|La pouliche|La mule|L'ânesse|Son petit s'appelle le poulain.
+Nature|C|Quel mammifère vit le plus longtemps, avec plus de deux siècles pour certains individus ?|La baleine boréale|L'éléphant d'Asie|Le cachalot|Le dauphin|Son corps est adapté aux eaux glacées de l'Arctique.
+Nature|C|Quelle formation corallienne longue de plus de 2 000 kilomètres borde le Queensland, en Australie ?|La Grande Barrière de corail|Le récif de Belize|Le récif de la mer Rouge|Le récif de Nouvelle-Calédonie|Elle est classée au patrimoine mondial de l'UNESCO depuis 1981.
+Nature|C|Quel arbre africain au tronc énorme est parfois surnommé « l'arbre à l'envers » ?|Le baobab|L'acacia|Le teck|L'ébénier|Ses branches ressemblent à des racines dressées vers le ciel.
+Nature|C|Quel mammifère est le seul à être entièrement couvert d'écailles ?|Le pangolin|Le tatou|Le hérisson|Le porc-épic|Ces écailles sont faites de kératine, comme nos ongles.
+Nature|C|Quel oiseau est capable de dormir et de rester en vol pendant des mois sans se poser ?|Le martinet noir|La mésange|Le pigeon|Le rouge-gorge|Il ne touche le sol que pour nicher.
+Nature|C|Quel conifère des Alpes perd ses aiguilles chaque automne ?|Le mélèze|L'épicéa|Le sapin blanc|Le pin cembro|Elles deviennent dorées avant de tomber.
+Nature|C|Quel mammifère d'Afrique centrale aux pattes rayées est le seul cousin vivant de la girafe ?|L'okapi|Le zèbre|Le bongo|Le kudu|Il a été découvert par les scientifiques occidentaux en 1901.
+Nature|C|Quelle est la plus grande tortue marine du monde ?|La tortue luth|La tortue verte|La tortue caouanne|La tortue imbriquée|Elle peut dépasser 500 kg.
+Nature|C|Quelle plante, dont certaines espèces poussent de près d'un mètre par jour, détient le record de croissance ?|Le bambou|Le lierre|Le tournesol|Le pissenlit|Il appartient à la famille des herbes.
+Nature|C|À quelle famille d'animaux appartient l'orque ?|Celle des dauphins|Celle des baleines à fanons|Celle des requins|Celle des phoques|Elle chasse en groupes familiaux soudés.
+Nature|C|Quel grand rapace est l'emblème des États-Unis ?|Le pygargue à tête blanche|L'aigle royal|Le condor de Californie|Le faucon pèlerin|Il se nourrit surtout de poissons.
+Nature|C|Quel animal marin peut régénérer un bras perdu, voire parfois un corps entier ?|L'étoile de mer|La méduse|Le dauphin|La raie|Certaines espèces repoussent un bras en quelques mois.
+Nature|C|Quel fruit d'Asie du Sud-Est est surnommé « le roi des fruits » malgré son odeur très forte ?|Le durian|Le litchi|Le ramboutan|La papaye|Son odeur est parfois interdite dans les hôtels et les transports.
+Nature|C|Quel nom porte le réchauffement périodique des eaux du Pacifique tropical qui perturbe le climat mondial ?|El Niño|La Niña|Le Gulf Stream|La mousson|Il revient tous les deux à sept ans environ.
+Nature|C|Comment s'appelle l'étage supérieur d'une forêt tropicale, formé par la cime des arbres ?|La canopée|Le sous-bois|La litière|L'humus|Elle abrite une grande partie de la biodiversité de la forêt.
+Nature|C|Quel arbre aux feuilles en éventail est surnommé « fossile vivant » ?|Le ginkgo|Le tulipier|L'érable du Japon|Le palmier nain|Son espèce existe depuis plus de 200 millions d'années.
+Nature|C|Quels organes permettent aux requins de détecter les faibles champs électriques de leurs proies ?|Les ampoules de Lorenzini|Les nageoires pectorales|Les branchies|Les dents|Elles sont reliées à de petits pores sur la tête.
+
+# ==================== HISTOIRE ====================
+# ---------- HISTOIRE (lot 1) ----------
+Histoire|N|En quelle année a eu lieu la prise de la Bastille ?|1789|1792|1776|1804|Le 14 juillet 1789.
+Histoire|N|Quel roi de France était surnommé « le Roi-Soleil » ?|Louis XIV|Louis XVI|Louis XIII|Henri IV|Il a régné 72 ans, de 1643 à 1715.
+Histoire|N|Qui fut le premier président de la Ve République, élu en 1958 ?|Charles de Gaulle|Georges Pompidou|René Coty|François Mitterrand|
+Histoire|N|En quelle année a commencé la Première Guerre mondiale ?|1914|1912|1916|1918|
+Histoire|N|En quelle année s'est terminée la Seconde Guerre mondiale ?|1945|1944|1943|1946|
+Histoire|N|Quel empereur français a été définitivement vaincu à Waterloo ?|Napoléon Ier|Napoléon III|Louis XVIII|Charlemagne|C'était en 1815.
+Histoire|N|Quelle reine du Royaume-Uni a régné plus de 70 ans ?|Elizabeth II|Victoria|Elizabeth Ire|Anne|De 1952 à 2022.
+Histoire|N|Quel peuple a construit les pyramides de Gizeh ?|Les Égyptiens|Les Mayas|Les Romains|Les Grecs|
+Histoire|N|À quelle date célèbre-t-on la fête nationale française ?|Le 14 juillet|Le 11 novembre|Le 8 mai|Le 1er mai|
+Histoire|N|Quel navigateur a atteint l'Amérique en 1492 ?|Christophe Colomb|Vasco de Gama|Magellan|Jacques Cartier|
+Histoire|N|Quelle cité antique a été ensevelie par l'éruption du Vésuve en 79 ?|Pompéi|Carthage|Troie|Sparte|
+Histoire|N|Quelle jeune femme a mené des armées françaises contre les Anglais au XVe siècle ?|Jeanne d'Arc|Aliénor d'Aquitaine|Catherine de Médicis|Anne de Bretagne|
+Histoire|N|En quelle année le mur de Berlin est-il tombé ?|1989|1991|1985|1987|
+Histoire|N|Qui a lancé l'appel du 18 juin 1940 depuis Londres ?|Charles de Gaulle|Philippe Pétain|Jean Moulin|Winston Churchill|
+Histoire|N|Quel roi de France a été guillotiné en 1793 ?|Louis XVI|Louis XV|Charles X|Louis XVIII|
+Histoire|N|Quel peuple de l'Antiquité a inventé les Jeux olympiques ?|Les Grecs|Les Romains|Les Égyptiens|Les Perses|
+Histoire|N|Quel pays a offert la statue de la Liberté aux États-Unis ?|La France|L'Angleterre|L'Italie|L'Espagne|Elle a été inaugurée à New York en 1886.
+Histoire|N|Quel événement a eu lieu le 6 juin 1944 ?|Le débarquement de Normandie|La libération de Paris|La bataille de Verdun|La signature de l'armistice|
+Histoire|N|Quel peuple, mené par Vercingétorix, a résisté à Jules César ?|Les Gaulois|Les Francs|Les Huns|Les Vikings|La bataille d'Alésia a eu lieu en 52 avant J.-C.
+Histoire|N|Qui a mis au point l'imprimerie à caractères mobiles en Europe vers 1450 ?|Gutenberg|Léonard de Vinci|Galilée|Marco Polo|
+Histoire|C|En quelle année l'homme a-t-il marché pour la première fois sur la Lune ?|1969|1965|1972|1961|Neil Armstrong a posé le pied sur la Lune le 21 juillet 1969 (heure de Paris).
+Histoire|C|En quelle année Charlemagne a-t-il été couronné empereur ?|800|962|476|1066|C'était à Rome, le jour de Noël.
+Histoire|C|En quelle année a eu lieu la bataille de Hastings, où Guillaume le Conquérant a vaincu les Anglo-Saxons ?|1066|1215|1415|987|
+Histoire|C|Quel traité a fixé la paix avec l'Allemagne après la Première Guerre mondiale, en 1919 ?|Le traité de Versailles|Le traité de Rome|Le traité de Vienne|Le traité de Paris|
+Histoire|C|Qui a été Premier ministre britannique de mai 1940 à juillet 1945 ?|Winston Churchill|Neville Chamberlain|Clement Attlee|Margaret Thatcher|
+Histoire|C|En quelle année les billets et pièces en euros sont-ils entrés en circulation ?|2002|1999|2000|2004|L'euro existait déjà comme monnaie scripturale depuis 1999.
+Histoire|C|Quel pharaon est célèbre pour son tombeau découvert quasi intact en 1922 ?|Toutânkhamon|Ramsès II|Khéops|Akhenaton|Howard Carter a mené la fouille.
+Histoire|C|En quelle année Henri IV a-t-il signé l'édit de Nantes, favorable aux protestants ?|1598|1515|1685|1648|Louis XIV le révoquera en 1685.
+Histoire|C|En quelle année la peine de mort a-t-elle été abolie en France ?|1981|1977|1989|1974|Grâce à la loi portée par Robert Badinter.
+Histoire|C|Quelle bataille de 1805 a vu Napoléon vaincre les armées russe et autrichienne ?|Austerlitz|Waterloo|Trafalgar|Wagram|On l'appelle aussi la bataille des Trois Empereurs.
+
+# ---------- HISTOIRE (lot 2) ----------
+Histoire|N|Quel roi de France aurait souhaité que chaque paysan puisse mettre « la poule au pot » le dimanche ?|Henri IV|Louis XI|François Ier|Louis XIV|
+Histoire|N|Quel général romain a franchi le Rubicon en 49 avant J.-C. ?|Jules César|Auguste|Néron|Hannibal|
+Histoire|N|Comment appelait-on l'empereur de Russie ?|Le tsar|Le sultan|Le kaiser|Le shah|
+Histoire|N|Comment s'appelle le conflit qui a opposé la France et l'Angleterre de 1337 à 1453 ?|La guerre de Cent Ans|La guerre de Trente Ans|La guerre de Sept Ans|La guerre des Deux-Roses|
+Histoire|N|Quel dictateur a dirigé l'Espagne de 1939 à 1975 ?|Franco|Salazar|Mussolini|Primo de Rivera|
+Histoire|N|Quelle reine d'Égypte a séduit Jules César puis Marc Antoine ?|Cléopâtre|Néfertiti|Hatchepsout|Isis|
+Histoire|N|Quel poète grec est considéré comme l'auteur de l'Iliade et de l'Odyssée ?|Homère|Platon|Sophocle|Virgile|
+Histoire|N|Quel président américain a été assassiné à Dallas en 1963 ?|John F. Kennedy|Abraham Lincoln|Franklin Roosevelt|Richard Nixon|
+Histoire|N|Quel peuple venu de Scandinavie naviguait sur des drakkars ?|Les Vikings|Les Mongols|Les Huns|Les Ottomans|
+Histoire|N|Quel roi de France a fait bâtir la Sainte-Chapelle à Paris ?|Saint Louis|Philippe Auguste|Charles V|Louis XI|
+Histoire|N|Quel dirigeant a pris la tête de la révolution russe d'octobre 1917 ?|Lénine|Staline|Trotski|Raspoutine|
+Histoire|N|Quel événement de 1453 marque traditionnellement la fin du Moyen Âge ?|La prise de Constantinople|La Révolution française|La chute de Rome|Le sacre de Charlemagne|
+Histoire|N|Quel explorateur norvégien a atteint le pôle Sud en décembre 1911 ?|Roald Amundsen|Robert Scott|Ernest Shackleton|Fridtjof Nansen|
+Histoire|N|Quel ministre de Louis XIV a développé les manufactures et la marine ?|Colbert|Richelieu|Mazarin|Sully|
+Histoire|N|Quel pays est le berceau de la révolution industrielle au XVIIIe siècle ?|Le Royaume-Uni|La France|L'Allemagne|Les États-Unis|
+Histoire|N|Quel cardinal fut le principal ministre de Louis XIII ?|Richelieu|Mazarin|Colbert|Fleury|
+Histoire|N|Quelle reine de France a été guillotinée en octobre 1793 ?|Marie-Antoinette|Joséphine|Catherine de Médicis|Anne d'Autriche|
+Histoire|N|Quelle ville japonaise a été frappée par la première bombe atomique, en août 1945 ?|Hiroshima|Nagasaki|Tokyo|Kyoto|
+Histoire|N|Comment appelle-t-on le mouvement du XVe et XVIe siècle qui redécouvre l'Antiquité ?|La Renaissance|Les Lumières|Le romantisme|Le classicisme|
+Histoire|N|Quel philosophe des Lumières a écrit « Candide » ?|Voltaire|Rousseau|Diderot|Montesquieu|
+Histoire|C|En quelle année a eu lieu la bataille de Marignan ?|1515|1492|1598|1610|C'est la victoire de François Ier.
+Histoire|C|En quelle année le Titanic a-t-il coulé ?|1912|1905|1920|1898|
+Histoire|C|Quels traités ont mis fin à la guerre de Trente Ans en 1648 ?|Les traités de Westphalie|Le traité d'Utrecht|Le traité de Tordesillas|Le traité de Vienne|
+Histoire|C|Qui fut le dernier empereur des Français ?|Napoléon III|Napoléon Ier|Louis-Philippe|Charles X|Il est renversé après la défaite de Sedan en 1870.
+Histoire|C|En quelle année a eu lieu la Commune de Paris ?|1871|1848|1830|1914|
+Histoire|C|Quel pharaon a fait construire la Grande Pyramide de Gizeh ?|Khéops|Khéphren|Ramsès II|Djéser|
+Histoire|C|Quel navigateur portugais a atteint l'Inde par la mer en 1498 ?|Vasco de Gama|Magellan|Christophe Colomb|Bartolomeu Dias|
+Histoire|C|Quel général carthaginois a traversé les Alpes avec des éléphants ?|Hannibal|Scipion|Hamilcar|Pyrrhus|
+Histoire|C|En quelle année Louis XIV est-il mort ?|1715|1700|1789|1648|
+Histoire|C|En quelle année les Françaises ont-elles obtenu le droit de vote ?|1944|1936|1958|1968|Elles ont voté pour la première fois en 1945.
+
 # ---------- HISTOIRE (lot 3) ----------
 Histoire|N|Quel empereur romain a fondé la ville de Constantinople ?|Constantin Ier|Auguste|Néron|Hadrien|Elle est aujourd'hui Istanbul.
 Histoire|N|Quel chef des Huns était surnommé « le fléau de Dieu » ?|Attila|Gengis Khan|Alaric|Clovis|
@@ -618,6 +700,123 @@ Histoire|C|Quel roi de France est surnommé le « Roi-Chevalier » ?|François I
 Histoire|C|Quelle dynastie a régné sur la Chine de 1368 à 1644 ?|Les Ming|Les Han|Les Tang|Les Qing|C'est à cette époque que la Cité interdite a été construite.
 Histoire|C|En quelle année l'URSS a-t-elle été dissoute ?|1991|1989|1993|1985|Elle a laissé la place à quinze États indépendants.
 Histoire|C|En quelle année a commencé la guerre d'Algérie ?|1954|1958|1962|1945|Elle s'est terminée en 1962 avec l'indépendance du pays.
+
+# ---------- HISTOIRE (lot 4) ----------
+Histoire|N|Quel empereur romain est resté célèbre pour l'incendie de Rome en 64 ?|Néron|Caligula|Marc Aurèle|Trajan|Il a accusé les chrétiens de l'avoir provoqué.
+Histoire|N|Quel amphithéâtre de Rome accueillait les combats de gladiateurs ?|Le Colisée|Le Panthéon|Le Forum|Le Circus Maximus|Il pouvait accueillir des dizaines de milliers de spectateurs.
+Histoire|N|Quel président américain a été assassiné en 1865, peu après la fin de la guerre de Sécession ?|Abraham Lincoln|James Garfield|Ulysses Grant|Andrew Jackson|Il a été tué au théâtre Ford, à Washington.
+Histoire|N|Quel pays a été dirigé par le dictateur fasciste Benito Mussolini ?|L'Italie|L'Espagne|Le Portugal|La Grèce|Il a pris le pouvoir en 1922.
+Histoire|N|Quel dirigeant était chancelier d'Allemagne de 1933 jusqu'à sa mort en 1945 ?|Adolf Hitler|Paul von Hindenburg|Hermann Göring|Otto von Bismarck|Il a mis fin à la République de Weimar.
+Histoire|N|Quel maréchal a signé l'armistice de juin 1940 et dirigé le régime de Vichy ?|Philippe Pétain|Ferdinand Foch|Philippe Leclerc|Joseph Joffre|Il a été condamné pour trahison en 1945.
+Histoire|N|Qui a été la première femme Première ministre du Royaume-Uni, de 1979 à 1990 ?|Margaret Thatcher|Theresa May|Indira Gandhi|Golda Meir|Elle était surnommée la « Dame de fer ».
+Histoire|N|Quel peuple d'Amérique du Sud avait pour capitale Cuzco ?|Les Incas|Les Mayas|Les Aztèques|Les Olmèques|Leur empire s'étendait le long des Andes.
+Histoire|N|Quelle immense muraille a été construite pour protéger la Chine des invasions du nord ?|La Grande Muraille|Le mur d'Hadrien|La ligne Maginot|Le mur de Berlin|Elle s'étend sur des milliers de kilomètres.
+Histoire|N|Quelle reine britannique a régné de 1837 à 1901 ?|Victoria|Elizabeth II|Anne|Marie Stuart|Son règne a donné son nom à une époque.
+Histoire|N|Quel écrivain a publié « J'accuse… ! » en 1898 pour défendre le capitaine Dreyfus ?|Émile Zola|Victor Hugo|Alexandre Dumas|Gustave Flaubert|La lettre est parue à la une du journal L'Aurore.
+Histoire|N|Quel leader indien a mené l'indépendance de son pays par la non-violence ?|Le Mahatma Gandhi|Jawaharlal Nehru|Muhammad Ali Jinnah|Subhas Chandra Bose|L'Inde est devenue indépendante en 1947.
+Histoire|N|Quelle épidémie a tué environ un tiers de la population européenne au milieu du XIVe siècle ?|La peste noire|Le choléra|La grippe espagnole|La variole|Elle est arrivée en Europe par des navires venus de la mer Noire.
+Histoire|N|Quel monument parisien a été construit pour l'Exposition universelle de 1889 ?|La tour Eiffel|L'Arc de triomphe|Le Sacré-Cœur|Le Grand Palais|Elle devait être démontée après vingt ans.
+Histoire|N|Quel texte de 1789 proclame les droits fondamentaux de tous les citoyens ?|La Déclaration des droits de l'homme et du citoyen|La Constitution de 1958|Le Code civil|Le Concordat|Elle est adoptée le 26 août 1789.
+Histoire|N|Quel navigateur français a pris possession du Canada au nom du roi en 1534 ?|Jacques Cartier|Samuel de Champlain|La Pérouse|Bougainville|Il a exploré le fleuve Saint-Laurent.
+Histoire|N|Quelle princesse de Galles est morte à Paris en août 1997 ?|Diana|Camilla|Sarah Ferguson|Margaret|Sa mort a provoqué une immense émotion au Royaume-Uni.
+Histoire|N|Qui a été le premier président des États-Unis ?|George Washington|Thomas Jefferson|Benjamin Franklin|John Adams|Il a pris ses fonctions en 1789.
+Histoire|N|Dans quelle ville allemande les dirigeants nazis ont-ils été jugés après la guerre ?|Nuremberg|Berlin|Munich|Francfort|Le procès s'est ouvert en novembre 1945.
+Histoire|N|Quelle base américaine d'Hawaï a été attaquée par surprise par le Japon en 1941 ?|Pearl Harbor|San Diego|Guantánamo|Norfolk|Cette attaque a précipité l'entrée en guerre des États-Unis.
+Histoire|N|Quel président français a été élu en 1981 et réélu en 1988 ?|François Mitterrand|Valéry Giscard d'Estaing|Jacques Chirac|Georges Pompidou|Il est resté quatorze ans à l'Élysée.
+Histoire|N|Comment appelle-t-on la période de tension entre les États-Unis et l'URSS après 1945 ?|La guerre froide|La guerre des étoiles|La guerre éclair|La drôle de guerre|Elle n'a jamais débouché sur un conflit direct entre les deux puissances.
+Histoire|N|Quelle civilisation a construit la cité de Chichén Itzá, au Mexique ?|Les Mayas|Les Aztèques|Les Incas|Les Olmèques|On y voit la pyramide de Kukulcán.
+Histoire|N|Quel dirigeant soviétique a lancé la perestroïka, dans les années 1980 ?|Mikhaïl Gorbatchev|Leonid Brejnev|Boris Eltsine|Nikita Khrouchtchev|Ce mot russe signifie « restructuration ».
+Histoire|N|Comment appelait-on les soldats français de la Première Guerre mondiale ?|Les poilus|Les grognards|Les mousquetaires|Les chevau-légers|Ils ont vécu de longs mois dans les tranchées.
+Histoire|N|Quel roi mérovingien est resté célèbre dans une chanson pour avoir mis sa culotte à l'envers ?|Dagobert|Clovis|Childéric|Pépin|La chanson date du XVIIIe siècle.
+Histoire|N|Qui est le premier empereur romain ?|Auguste|Jules César|Néron|Constantin|Il est le petit-neveu et fils adoptif de César.
+Histoire|N|Quel stratagème a permis aux Grecs de pénétrer dans la ville de Troie ?|Un cheval de bois|Un tunnel secret|Un incendie|Un faux traité|Des guerriers s'y étaient cachés.
+Histoire|N|Quel événement commémore-t-on en France chaque 11 novembre ?|L'armistice de 1918|La fin de la guerre d'Algérie|La libération de Paris|Le débarquement en Provence|Il met fin aux combats de la Première Guerre mondiale.
+Histoire|N|Quel dirigeant a proclamé la République populaire de Chine en 1949 ?|Mao Zedong|Deng Xiaoping|Sun Yat-sen|Chiang Kai-shek|Il dirigeait le Parti communiste chinois.
+Histoire|N|Dans quel pays a eu lieu la catastrophe nucléaire de Tchernobyl en 1986 ?|L'Ukraine|La Russie|La Pologne|La Roumanie|À l'époque, le pays faisait partie de l'URSS.
+Histoire|N|Contre quel pays la France a-t-elle perdu la guerre de 1870 ?|La Prusse|L'Autriche|La Russie|L'Angleterre|Cette défaite a entraîné la perte de l'Alsace et d'une partie de la Lorraine.
+Histoire|N|Quelle dynastie régnait en Russie jusqu'à la révolution de 1917 ?|Les Romanov|Les Habsbourg|Les Windsor|Les Tudor|Le dernier tsar était Nicolas II.
+Histoire|C|Quel résistant a été arrêté à Caluire en juin 1943 et est mort après avoir été torturé ?|Jean Moulin|Pierre Brossolette|Lucie Aubrac|Honoré d'Estienne d'Orves|Il avait réuni le premier Conseil national de la Résistance.
+Histoire|C|Quelle civilisation a bâti les temples d'Angkor, au Cambodge ?|Les Khmers|Les Thaïs|Les Vietnamiens|Les Birmans|Angkor Vat est le plus grand monument religieux du monde.
+Histoire|C|Quel premier empereur de Chine est enterré avec une armée de soldats en terre cuite ?|Qin Shi Huang|Kubilai Khan|Wu Zetian|Han Wudi|L'armée a été découverte en 1974 près de Xi'an.
+Histoire|C|Quelle dynastie a commencé avec Hugues Capet en 987 ?|Les Capétiens|Les Carolingiens|Les Mérovingiens|Les Plantagenêts|Elle a régné sur la France pendant plusieurs siècles.
+Histoire|C|Quel roi de France a fait arrêter les Templiers en 1307 ?|Philippe IV le Bel|Louis IX|Charles V|Philippe Auguste|Cette arrestation a eu lieu un vendredi 13.
+Histoire|C|Quel navigateur a dirigé la première expédition autour du monde, achevée en 1522 sans lui ?|Magellan|Colomb|Vasco de Gama|Francis Drake|Il est mort aux Philippines en 1521.
+Histoire|C|Quelle bataille navale de 1805 a vu Nelson vaincre la flotte franco-espagnole ?|Trafalgar|Aboukir|Lépante|Actium|Nelson y a trouvé la mort.
+Histoire|C|Dans quel château a été proclamé l'Empire allemand en 1871 ?|Versailles|Fontainebleau|Chambord|Compiègne|La cérémonie s'est tenue dans la galerie des Glaces.
+Histoire|C|Quel navigateur britannique a cartographié la côte est de l'Australie en 1770 ?|James Cook|Francis Drake|Matthew Flinders|Abel Tasman|Il a donné le nom de Nouvelle-Galles du Sud à cette côte.
+Histoire|C|Quel empereur moghol a fait construire le Taj Mahal pour son épouse défunte ?|Shah Jahan|Akbar|Aurangzeb|Babur|Le monument a été achevé au milieu du XVIIe siècle.
+Histoire|C|Quel pape a lancé l'appel à la première croisade en 1095 ?|Urbain II|Grégoire VII|Innocent III|Jean XXII|Il l'a fait lors du concile de Clermont.
+Histoire|C|Quel conquistador a mis fin à l'empire aztèque au début du XVIe siècle ?|Hernán Cortés|Francisco Pizarro|Pedro de Alvarado|Diego de Almagro|Il a pris Tenochtitlan en 1521.
+Histoire|C|Quel pays a connu en 1974 la « révolution des œillets » ?|Le Portugal|L'Espagne|La Grèce|L'Italie|Les soldats avaient glissé des œillets dans le canon de leurs fusils.
+Histoire|C|Quels hommes préhistoriques ont réalisé les peintures de la grotte de Lascaux ?|Les Cro-Magnon|Les Néandertaliens|Les Australopithèques|Les Homo erectus|Les peintures ont environ 17 000 ans.
+Histoire|C|Quelle civilisation de Mésopotamie a inventé l'écriture cunéiforme ?|Les Sumériens|Les Égyptiens|Les Phéniciens|Les Hittites|Cette écriture était gravée sur des tablettes d'argile.
+Histoire|C|Comment s'appelle l'ère de modernisation du Japon qui débute en 1868 ?|L'ère Meiji|L'ère Edo|L'ère Heian|L'ère Showa|Elle a ouvert le pays à l'industrialisation occidentale.
+Histoire|C|Quel roi d'Angleterre a signé la Grande Charte en 1215 ?|Jean sans Terre|Richard Cœur de Lion|Henri VIII|Édouard Ier|Ce texte a limité le pouvoir du roi.
+
+# ==================== GÉOGRAPHIE ====================
+# ---------- GÉOGRAPHIE (lot 1) ----------
+Géographie|N|Quelle est la capitale de l'Australie ?|Canberra|Sydney|Melbourne|Perth|Sydney est la plus grande ville, mais la capitale est Canberra.
+Géographie|N|Quel est le plus long fleuve de France ?|La Loire|La Seine|Le Rhône|La Garonne|La Loire mesure environ 1 000 km.
+Géographie|N|Quelle est la capitale de l'Italie ?|Rome|Milan|Naples|Venise|
+Géographie|N|Quel est le plus grand pays du monde par sa superficie ?|La Russie|Le Canada|La Chine|Les États-Unis|
+Géographie|N|Quel fleuve traverse Paris ?|La Seine|La Loire|La Marne|Le Rhône|
+Géographie|N|Quelle est la capitale du Canada ?|Ottawa|Toronto|Montréal|Vancouver|
+Géographie|N|Sur quel continent se trouve l'Égypte ?|En Afrique|En Asie|En Europe|En Amérique du Sud|
+Géographie|N|Quelle est la capitale de l'Espagne ?|Madrid|Barcelone|Séville|Valence|
+Géographie|N|Quel est le plus haut sommet du monde ?|L'Everest|Le K2|Le Mont Blanc|Le Kilimandjaro|Il culmine à environ 8 849 mètres.
+Géographie|N|Quelle mer borde le sud de la France ?|La Méditerranée|La Manche|La mer du Nord|La mer Baltique|
+Géographie|N|Quelle est la capitale du Japon ?|Tokyo|Kyoto|Osaka|Séoul|
+Géographie|N|Quelle ville américaine est surnommée « la Grosse Pomme » ?|New York|Los Angeles|Chicago|Washington|
+Géographie|N|Dans quel pays se trouve la tour de Pise ?|L'Italie|La France|L'Espagne|La Grèce|
+Géographie|N|Quelle est la capitale du Brésil ?|Brasilia|Rio de Janeiro|São Paulo|Salvador|
+Géographie|N|Quel est le plus petit pays du monde ?|Le Vatican|Monaco|Saint-Marin|Le Liechtenstein|Il couvre environ 0,44 km².
+Géographie|N|Quelle est la capitale de l'Allemagne ?|Berlin|Munich|Francfort|Hambourg|
+Géographie|N|Quelle chaîne de montagnes sépare la France de l'Espagne ?|Les Pyrénées|Les Alpes|Le Jura|Les Vosges|
+Géographie|N|Dans quelle région française se trouve la ville de Toulouse ?|L'Occitanie|La Nouvelle-Aquitaine|Provence-Alpes-Côte d'Azur|Auvergne-Rhône-Alpes|
+Géographie|N|Quel océan borde la côte ouest de la France ?|L'océan Atlantique|L'océan Indien|L'océan Pacifique|L'océan Arctique|
+Géographie|N|Dans quel pays se trouve la ville de Marrakech ?|Le Maroc|La Tunisie|L'Égypte|L'Algérie|
+Géographie|C|Quel est le plus haut sommet des Alpes ?|Le Mont Blanc|Le Cervin|Le Mont Rose|Le Grand Paradis|Il culmine à environ 4 800 mètres.
+Géographie|C|Quel est le pays le plus peuplé du monde depuis 2023 ?|L'Inde|La Chine|Les États-Unis|L'Indonésie|Elle a dépassé la Chine en 2023.
+Géographie|C|Quelle est la capitale de la Turquie ?|Ankara|Istanbul|Izmir|Antalya|Istanbul est la plus grande ville, mais pas la capitale.
+Géographie|C|Quel est le lac le plus profond du monde ?|Le lac Baïkal|Le lac Tanganyika|Le lac Supérieur|Le lac Victoria|Il dépasse 1 600 mètres de profondeur, en Sibérie.
+Géographie|C|Quelle est la capitale de la Nouvelle-Zélande ?|Wellington|Auckland|Christchurch|Queenstown|
+Géographie|C|Quel détroit sépare l'Espagne du Maroc ?|Le détroit de Gibraltar|Le Bosphore|Le détroit de Magellan|Le Pas de Calais|Il relie la Méditerranée à l'Atlantique.
+Géographie|C|Quel est le pays le plus étendu d'Afrique ?|L'Algérie|Le Soudan|La République démocratique du Congo|La Libye|
+Géographie|C|Quelle est la capitale de la Suisse ?|Berne|Zurich|Genève|Lausanne|
+Géographie|C|Quelle est la plus grande île de la Méditerranée ?|La Sicile|La Sardaigne|La Corse|Chypre|
+Géographie|C|Quel est le plus long fleuve d'Europe ?|La Volga|Le Danube|Le Rhin|La Loire|Elle traverse la Russie sur environ 3 500 km.
+
+# ---------- GÉOGRAPHIE (lot 2) ----------
+Géographie|N|Quelle est la capitale du Portugal ?|Lisbonne|Porto|Faro|Coimbra|
+Géographie|N|Quelle est la capitale de la Belgique ?|Bruxelles|Anvers|Liège|Gand|
+Géographie|N|Quel pays est surnommé « le pays du Soleil-Levant » ?|Le Japon|La Chine|La Corée du Sud|La Thaïlande|
+Géographie|N|Quel est le plus grand continent par sa superficie ?|L'Asie|L'Afrique|L'Amérique du Nord|L'Europe|
+Géographie|N|Quel fleuve traverse Londres ?|La Tamise|La Severn|La Clyde|La Mersey|
+Géographie|N|Quelle est la capitale de l'Égypte ?|Le Caire|Alexandrie|Louxor|Gizeh|
+Géographie|N|Quelle est la plus grande île du monde, sans compter les continents ?|Le Groenland|Madagascar|Bornéo|L'Islande|
+Géographie|N|Dans quel pays se trouve le Taj Mahal ?|L'Inde|Le Pakistan|Le Bangladesh|Le Népal|
+Géographie|N|Quelle est la capitale de la Grèce ?|Athènes|Thessalonique|Sparte|Patras|
+Géographie|N|Quel est le plus haut sommet d'Afrique ?|Le Kilimandjaro|Le mont Kenya|Le mont Stanley|Le Toubkal|Il se trouve en Tanzanie.
+Géographie|N|Dans quel pays se trouve le site inca du Machu Picchu ?|Le Pérou|La Bolivie|Le Chili|L'Équateur|
+Géographie|N|Quelle est la capitale de l'Argentine ?|Buenos Aires|Santiago|Lima|Montevideo|
+Géographie|N|Quelle ville est surnommée « la Ville éternelle » ?|Rome|Athènes|Jérusalem|Paris|
+Géographie|N|Quel pays a pour capitale Oslo ?|La Norvège|La Suède|Le Danemark|La Finlande|
+Géographie|N|Dans quelle ville se trouve la basilique de la Sagrada Família ?|Barcelone|Madrid|Séville|Valence|
+Géographie|N|Quelle est la capitale de l'Irlande ?|Dublin|Belfast|Cork|Galway|
+Géographie|N|Quel est le numéro du département de Paris ?|75|77|78|92|
+Géographie|N|Dans quelle région française se trouve la ville de Bordeaux ?|La Nouvelle-Aquitaine|L'Occitanie|Les Pays de la Loire|La Bretagne|
+Géographie|N|Quel est le plus grand pays d'Amérique du Sud par sa superficie ?|Le Brésil|L'Argentine|Le Pérou|La Colombie|
+Géographie|N|Quelle mer se trouve entre l'Italie et la Croatie ?|La mer Adriatique|La mer Noire|La mer Égée|La mer Baltique|
+Géographie|C|Quelle est la capitale de la Mongolie ?|Oulan-Bator|Astana|Tachkent|Bichkek|
+Géographie|C|Quel pays compte le plus grand nombre de lacs au monde ?|Le Canada|La Finlande|La Russie|Les États-Unis|
+Géographie|C|Quelle est la capitale du Kenya ?|Nairobi|Mombasa|Addis-Abeba|Kampala|
+Géographie|C|Quel est le plus grand lac d'Afrique par sa superficie ?|Le lac Victoria|Le lac Tchad|Le lac Tanganyika|Le lac Malawi|
+Géographie|C|Dans quel pays se trouve la ville de Tombouctou ?|Le Mali|Le Niger|La Mauritanie|Le Tchad|
+Géographie|C|Quelle est la capitale de l'Islande ?|Reykjavik|Oslo|Helsinki|Tórshavn|
+Géographie|C|Quelle est la capitale du Kazakhstan ?|Astana|Almaty|Tachkent|Bichkek|
+Géographie|C|Quel désert couvre une partie de la Mongolie et du nord de la Chine ?|Le désert de Gobi|Le Kalahari|Le désert du Thar|Le Namib|
+Géographie|C|Quel détroit sépare l'Asie de l'Amérique du Nord ?|Le détroit de Béring|Le détroit de Malacca|Le détroit d'Ormuz|Le détroit de Messine|
+Géographie|C|Quelle est la plus longue chaîne de montagnes continentale du monde ?|Les Andes|Les Alpes|L'Himalaya|Les Rocheuses|Elle s'étend sur environ 7 000 km.
 
 # ---------- GÉOGRAPHIE (lot 3) ----------
 Géographie|N|Quelle est la capitale de la Suède ?|Stockholm|Göteborg|Malmö|Uppsala|Elle est construite sur quatorze îles.
@@ -651,6 +850,123 @@ Géographie|C|Quel fleuve traverse Bagdad ?|Le Tigre|L'Euphrate|Le Nil|Le Jourda
 Géographie|C|Quelle est la plus grande ville de Suisse ?|Zurich|Genève|Bâle|Berne|Berne est la capitale fédérale.
 Géographie|C|Quelle est la plus grande mer intérieure du monde ?|La mer Caspienne|La mer Noire|La mer d'Aral|La mer Baltique|Elle est bordée par cinq pays.
 
+# ---------- GÉOGRAPHIE (lot 4) ----------
+Géographie|N|Quelle est la capitale du Danemark ?|Copenhague|Aarhus|Odense|Malmö|La statue de la Petite Sirène s'y trouve.
+Géographie|N|Quelle est la capitale de la Finlande ?|Helsinki|Tallinn|Riga|Turku|
+Géographie|N|Quelle est la capitale de la Hongrie ?|Budapest|Bucarest|Belgrade|Vienne|Elle est née de la réunion de plusieurs villes sur le Danube.
+Géographie|N|Quelle est la capitale de la Thaïlande ?|Bangkok|Hanoï|Manille|Kuala Lumpur|
+Géographie|N|Quelle est la capitale du Pérou ?|Lima|Quito|La Paz|Cusco|
+Géographie|N|Quel grand fleuve traverse Vienne, Budapest et Belgrade ?|Le Danube|Le Rhin|L'Elbe|La Vistule|Il traverse dix pays.
+Géographie|N|Quel fleuve forme une partie de la frontière entre la France et l'Allemagne ?|Le Rhin|La Meuse|Le Danube|L'Elbe|Il passe tout près de Strasbourg.
+Géographie|N|Quel fleuve traverse Toulouse puis Bordeaux ?|La Garonne|La Dordogne|Le Tarn|Le Lot|Il se jette dans l'Atlantique par l'estuaire de la Gironde.
+Géographie|N|Quel est le plus puissant fleuve du monde par son débit ?|L'Amazone|Le Nil|Le Mississippi|Le Congo|Il se jette dans l'océan Atlantique.
+Géographie|N|Quel volcan de Sicile est l'un des plus actifs d'Europe ?|L'Etna|Le Vésuve|Le Stromboli|Le Piton de la Fournaise|Il se trouve près de Catane.
+Géographie|N|Quelle mer borde le nord de la Turquie et le sud de l'Ukraine ?|La mer Noire|La mer Morte|La mer Baltique|La mer Égée|Elle est reliée à la Méditerranée par le Bosphore.
+Géographie|N|Quelle mer sépare l'Égypte de l'Arabie saoudite ?|La mer Rouge|La mer Noire|Le golfe Persique|La mer d'Oman|Elle est reliée à la Méditerranée par le canal de Suez.
+Géographie|N|Quel est le plus petit continent par sa superficie ?|L'Océanie|L'Europe|L'Antarctique|L'Amérique du Sud|L'Australie en constitue la plus grande partie.
+Géographie|N|Quel pays d'Europe a une forme qui ressemble à une botte ?|L'Italie|La Grèce|L'Espagne|La Norvège|La Sicile se trouve au bout de la « botte ».
+Géographie|N|Quelle ville est la capitale de la région Bretagne ?|Rennes|Brest|Nantes|Vannes|Elle se situe en Ille-et-Vilaine.
+Géographie|N|Dans quel océan se trouve l'île française de La Réunion ?|L'océan Indien|L'océan Atlantique|L'océan Pacifique|L'océan Arctique|Elle est célèbre pour son volcan, le Piton de la Fournaise.
+Géographie|N|Quelle ville est surnommée la « Cité phocéenne » ?|Marseille|Nice|Toulon|Montpellier|Elle a été fondée par des Grecs venus de Phocée.
+Géographie|N|Quelle ville française accueille le siège officiel du Parlement européen ?|Strasbourg|Lille|Lyon|Metz|Il siège aussi à Bruxelles pour certaines sessions.
+Géographie|N|Quelle ville est la préfecture du département du Nord ?|Lille|Dunkerque|Roubaix|Calais|Elle est aussi la capitale de la région Hauts-de-France.
+Géographie|N|Dans quelle ville se trouve la célèbre tour de l'Horloge connue sous le nom de Big Ben ?|Londres|Édimbourg|Manchester|Liverpool|Big Ben désigne en fait la cloche de la tour.
+Géographie|N|Dans quelle ville se trouve le célèbre opéra aux toits en forme de voiles ?|Sydney|Melbourne|Auckland|Singapour|Il a été inauguré en 1973.
+Géographie|N|Quelle grande île de l'océan Indien se trouve à l'est de l'Afrique ?|Madagascar|Zanzibar|Maurice|La Réunion|Elle est surtout connue pour ses lémuriens.
+Géographie|N|Quelle ville est la capitale du Sénégal ?|Dakar|Abidjan|Bamako|Conakry|Elle est située sur la presqu'île du Cap-Vert.
+Géographie|N|Quelle ville est la capitale de la Tunisie ?|Tunis|Sfax|Sousse|Alger|Les ruines de Carthage sont toutes proches.
+Géographie|N|Quelles chutes d'eau célèbres se trouvent entre le Canada et les États-Unis ?|Les chutes du Niagara|Les chutes Victoria|Les chutes d'Iguazú|Les chutes Angel|Elles attirent des millions de visiteurs chaque année.
+Géographie|N|Quel canal relie l'océan Atlantique à l'océan Pacifique en Amérique centrale ?|Le canal de Panama|Le canal de Suez|Le canal du Midi|Le canal de Corinthe|Il a été inauguré en 1914.
+Géographie|N|Quelle est la capitale du Vietnam ?|Hanoï|Hô Chi Minh-Ville|Da Nang|Huế|Hô Chi Minh-Ville en est la plus grande ville.
+Géographie|N|Quelle est la capitale de la Russie ?|Moscou|Saint-Pétersbourg|Kiev|Minsk|Le Kremlin s'y trouve.
+Géographie|N|Quelle est la capitale de la Croatie ?|Zagreb|Split|Belgrade|Ljubljana|Elle se trouve dans le nord du pays.
+Géographie|N|Quel grand lac est partagé entre la France et la Suisse ?|Le lac Léman|Le lac de Constance|Le lac Majeur|Le lac d'Annecy|Genève et Lausanne sont sur ses rives.
+Géographie|N|Dans quel archipel se trouve la ville de Honolulu ?|Hawaï|Les Philippines|Les Bahamas|Les Fidji|C'est le cinquantième État américain.
+Géographie|N|Dans quel pays se trouve la ville médiévale de Bruges ?|La Belgique|Les Pays-Bas|Le Luxembourg|L'Allemagne|Ses canaux lui valent le surnom de « Venise du Nord ».
+Géographie|N|Quelle est la capitale de l'Écosse ?|Édimbourg|Glasgow|Aberdeen|Inverness|Son château domine la ville.
+Géographie|C|Quelle chaîne de montagnes sépare traditionnellement l'Europe et l'Asie en Russie ?|L'Oural|L'Altaï|Les Carpates|Les Balkans|Elle s'étend sur environ 2 500 km du nord au sud.
+Géographie|C|Quel est le pays le plus peuplé d'Afrique ?|Le Nigéria|L'Éthiopie|L'Égypte|L'Afrique du Sud|Il compte plus de 200 millions d'habitants.
+Géographie|C|Quel département français porte le numéro 13 ?|Les Bouches-du-Rhône|Le Var|Le Vaucluse|Les Alpes-Maritimes|Sa préfecture est Marseille.
+Géographie|C|Dans quelle région administrative se trouve la ville de Reims, capitale historique du Champagne ?|Le Grand Est|Les Hauts-de-France|L'Île-de-France|Le Centre-Val de Loire|Sa cathédrale était celle où l'on sacrait les rois de France.
+Géographie|C|Dans quel pays se trouve la cité antique de Pétra, creusée dans la roche rose ?|La Jordanie|La Syrie|L'Égypte|Israël|Elle est classée au patrimoine mondial de l'UNESCO.
+Géographie|C|Quelle île des Caraïbes est partagée entre Haïti et la République dominicaine ?|Hispaniola|Cuba|La Jamaïque|Porto Rico|Christophe Colomb l'a découverte en 1492.
+Géographie|C|Avec quel pays la France partage-t-elle sa plus longue frontière terrestre ?|Le Brésil|L'Espagne|La Belgique|L'Italie|Elle passe par la Guyane française.
+Géographie|C|Quelle petite république est entièrement enclavée dans l'Italie, près de Rimini ?|Saint-Marin|Monaco|Andorre|Le Liechtenstein|C'est l'une des plus anciennes républiques du monde.
+Géographie|C|Quelle est la capitale de l'Éthiopie ?|Addis-Abeba|Nairobi|Khartoum|Asmara|Son nom signifie « nouvelle fleur » en amharique.
+Géographie|C|Quelle ville russe a été fondée par Pierre le Grand en 1703 ?|Saint-Pétersbourg|Moscou|Kazan|Novgorod|Elle a été la capitale de l'empire russe pendant plus de deux siècles.
+Géographie|C|Quelle est la capitale de l'Ouzbékistan ?|Tachkent|Samarcande|Boukhara|Douchanbé|Samarcande, célèbre sur la route de la soie, n'est pas la capitale.
+Géographie|C|Quelle est la capitale du Cambodge ?|Phnom Penh|Vientiane|Rangoun|Siem Reap|Elle est située au confluent du Mékong et du Tonlé Sap.
+Géographie|C|Quel est le plus long fleuve d'Asie ?|Le Yangzi Jiang|Le Mékong|Le Gange|L'Indus|On l'appelle aussi le fleuve Bleu.
+Géographie|C|Quel est le plus haut sommet d'Amérique du Sud ?|L'Aconcagua|Le Chimborazo|Le Huascarán|L'Illimani|Il culmine à environ 6 960 mètres, en Argentine.
+Géographie|C|Quel lac partagé entre le Pérou et la Bolivie se situe à près de 3 800 mètres d'altitude ?|Le lac Titicaca|Le lac Poopó|Le lac Maracaibo|Le lac Nicaragua|C'est l'un des plus hauts grands lacs navigables du monde.
+Géographie|C|Quelle est la capitale du Venezuela ?|Caracas|Bogotá|Quito|Maracaibo|Elle est entourée de montagnes, près de la mer des Caraïbes.
+Géographie|C|Quel pays possède le plus grand nombre de fuseaux horaires, territoires d'outre-mer compris ?|La France|La Russie|Les États-Unis|Le Royaume-Uni|Elle en compte douze, voire treize avec l'Antarctique.
+
+# ==================== CULTURE GEEK ====================
+# ---------- CULTURE GEEK (lot 1) ----------
+Culture geek|N|Dans Minecraft, quelle créature verte explose quand elle s'approche du joueur ?|Le creeper|Le zombie|Le squelette|L'enderman|Le creeper est né d'un bug de programmation lors de la création du jeu.
+Culture geek|N|Quel langage de programmation porte le nom d'un serpent ?|Python|Java|Ruby|Swift|Le nom vient des Monty Python, pas du reptile.
+Culture geek|N|Quel est le héros de la série de jeux vidéo « The Legend of Zelda » ?|Link|Zelda|Ganon|Mario|Zelda est la princesse, pas le héros.
+Culture geek|N|De quelle couleur est le hérisson star de Sega ?|Bleu|Rouge|Jaune|Vert|C'est Sonic.
+Culture geek|N|Quelle console portable de Nintendo est sortie en 1989 ?|La Game Boy|La Game Gear|La PSP|La Switch|
+Culture geek|N|Quelle entreprise fabrique l'iPhone ?|Apple|Samsung|Google|Microsoft|
+Culture geek|N|Comment s'appelle le petit maître Jedi vert de Star Wars ?|Yoda|Obi-Wan Kenobi|Mace Windu|Chewbacca|
+Culture geek|N|Comment s'appelle l'assistant vocal d'Apple ?|Siri|Alexa|Cortana|Bixby|
+Culture geek|N|Quelle série met en scène des guerres pour le Trône de fer ?|Game of Thrones|Vikings|The Witcher|Lost|
+Culture geek|N|Quel personnage jaune mange des pastilles dans un labyrinthe ?|Pac-Man|Kirby|Sonic|Donkey Kong|
+Culture geek|N|Comment s'appelle l'école de sorcellerie de Harry Potter ?|Poudlard|Beauxbâtons|Durmstrang|Serdaigle|Serdaigle est l'une des quatre maisons de Poudlard.
+Culture geek|N|Combien de bits compte un octet ?|8|4|16|10|
+Culture geek|N|Quel jeu consiste à assembler des pièces appelées tétrominos ?|Tetris|Puyo Puyo|Bejeweled|Candy Crush|Il a été créé en 1984 par Alekseï Pajitnov.
+Culture geek|N|Dans quelle série Walter White, professeur de chimie, devient fabricant de drogue ?|Breaking Bad|Narcos|Dexter|Mr. Robot|
+Culture geek|N|Quelle plateforme de streaming a produit la série « Stranger Things » ?|Netflix|Disney+|Prime Video|Canal+|
+Culture geek|N|Quel raccourci clavier permet de copier sous Windows ?|Ctrl + C|Ctrl + V|Ctrl + X|Ctrl + Z|
+Culture geek|N|Quel animal est la mascotte du système Linux ?|Un manchot|Un chat|Un loup|Un panda|Il s'appelle Tux.
+Culture geek|N|Quel Pokémon électrique de couleur jaune est la mascotte de la franchise ?|Pikachu|Salamèche|Carapuce|Bulbizarre|
+Culture geek|N|Comment s'appelle l'arme laser des chevaliers Jedi ?|Un sabre laser|Un blaster|Un désintégrateur|Un rayon tracteur|
+Culture geek|N|Quelle société a créé la console PlayStation ?|Sony|Sega|Nintendo|Microsoft|
+Culture geek|C|Que signifie le sigle « USB » ?|Universal Serial Bus|United System Bus|Universal Security Bridge|Unified Serial Board|En français : bus série universel.
+Culture geek|C|En quelle année le premier iPhone a-t-il été présenté ?|2007|2005|2009|2010|Steve Jobs l'a dévoilé en janvier 2007.
+Culture geek|C|Qui a fondé Microsoft avec Paul Allen ?|Bill Gates|Steve Jobs|Mark Zuckerberg|Elon Musk|C'était en 1975.
+Culture geek|C|Qui a inventé le World Wide Web ?|Tim Berners-Lee|Linus Torvalds|Vint Cerf|Alan Turing|Il l'a imaginé en 1989 au CERN.
+Culture geek|C|Combien de cases compte un échiquier ?|64|36|81|100|Huit rangées de huit cases.
+Culture geek|C|Dans Minecraft, quel matériau faut-il pour construire un portail vers le Nether ?|L'obsidienne|Le diamant|La bedrock|La netherite|
+Culture geek|C|Quelle entreprise française a créé la série de jeux « Assassin's Creed » ?|Ubisoft|Quantic Dream|Focus Entertainment|Ankama|
+Culture geek|C|Qui a créé le noyau du système Linux en 1991 ?|Linus Torvalds|Richard Stallman|Dennis Ritchie|Ken Thompson|
+Culture geek|C|Que signifie le sigle « HTML » ?|HyperText Markup Language|HighText Machine Language|Hyper Transfer Markup Logic|Home Tool Markup Language|C'est le langage de base des pages web.
+Culture geek|C|Quel mathématicien britannique, père de l'informatique, a contribué à casser le code Enigma ?|Alan Turing|Charles Babbage|John von Neumann|Tim Berners-Lee|
+
+# ---------- CULTURE GEEK (lot 2) ----------
+Culture geek|N|Comment s'appelle le plombier moustachu à casquette rouge, mascotte de Nintendo ?|Mario|Luigi|Wario|Toad|
+Culture geek|N|Quelle plateforme de jeux de la société Valve est très utilisée sur PC ?|Steam|Origin|Battle.net|Uplay|
+Culture geek|N|Comment s'appelle le héros saiyan du manga Dragon Ball ?|Sangoku|Vegeta|Piccolo|Krilin|
+Culture geek|N|Quel magicien surnommé « le Gris » guide la Communauté de l'Anneau ?|Gandalf|Saroumane|Radagast|Elrond|
+Culture geek|N|Comment s'appelle le héros au chapeau de paille du manga One Piece ?|Luffy|Zoro|Sanji|Ace|
+Culture geek|N|Comment appelle-t-on une image ou une vidéo humoristique qui se répand rapidement sur internet ?|Un mème|Un spam|Un cookie|Un hashtag|
+Culture geek|N|Quelle application est célèbre pour ses courtes vidéos verticales ?|TikTok|Spotify|Telegram|LinkedIn|
+Culture geek|N|Quel raccourci clavier annule la dernière action sous Windows ?|Ctrl + Z|Ctrl + A|Ctrl + S|Ctrl + P|
+Culture geek|N|De quel type est le Pokémon Carapuce ?|Eau|Feu|Plante|Électrique|
+Culture geek|N|Quelle entreprise est derrière le système Android ?|Google|Samsung|Huawei|Sony|
+Culture geek|N|Quel jeu de rôle sur table se joue avec des dés à vingt faces et des donjons ?|Donjons et Dragons|Cluedo|Risk|Monopoly|
+Culture geek|N|Comment s'appelle le vaisseau de Han Solo dans Star Wars ?|Le Faucon Millenium|L'Étoile de la mort|Le Nabuchodonosor|L'Enterprise|
+Culture geek|N|Comment s'appelle l'intelligence artificielle qui assiste Tony Stark dans les films Iron Man ?|J.A.R.V.I.S.|HAL|Skynet|Wall-E|
+Culture geek|N|Dans le jeu Among Us, comment appelle-t-on le joueur qui doit éliminer les autres ?|L'imposteur|Le saboteur|Le tueur|Le loup|
+Culture geek|N|Quel dieu nordique est incarné par Chris Hemsworth dans les films Marvel ?|Thor|Odin|Loki|Baldr|
+Culture geek|N|Quel navigateur web a pour logo un renard roux enroulé autour d'un globe ?|Firefox|Chrome|Safari|Edge|
+Culture geek|N|Quelle application de messagerie a une icône verte avec un combiné de téléphone ?|WhatsApp|Signal|Messenger|Telegram|
+Culture geek|N|Dans quel jeu les joueurs s'affrontent-ils sur une île jusqu'au dernier survivant en construisant des murs ?|Fortnite|Minecraft|Roblox|Rocket League|
+Culture geek|N|Comment s'appelle depuis 2023 le réseau social autrefois nommé Twitter ?|X|Threads|Bluesky|Mastodon|
+Culture geek|N|Quel ordinateur d'IBM a battu le champion d'échecs Garry Kasparov en 1997 ?|Deep Blue|Watson|Deep Thought|Eliza|
+Culture geek|C|En quelle année la console Nintendo Switch est-elle sortie ?|2017|2015|2019|2013|
+Culture geek|C|Qui a fondé Facebook en 2004 ?|Mark Zuckerberg|Jack Dorsey|Larry Page|Elon Musk|
+Culture geek|C|Qui a fondé Amazon en 1994 ?|Jeff Bezos|Bill Gates|Larry Ellison|Steve Wozniak|À l'origine, l'entreprise vendait des livres en ligne.
+Culture geek|C|Quel langage du web a été créé en 1995 par Brendan Eich ?|JavaScript|Java|PHP|C++|Malgré son nom, il n'a presque rien à voir avec Java.
+Culture geek|C|Quelle intelligence artificielle de Google a battu un champion de go en 2016 ?|AlphaGo|Deep Blue|Watson|Siri|Lee Sedol a perdu 4 parties à 1.
+Culture geek|C|Dans quelle ville japonaise se trouve le siège de Nintendo ?|Kyoto|Tokyo|Osaka|Nagoya|
+Culture geek|C|Quelle société a lancé le jeu d'arcade « Pong » en 1972 ?|Atari|Sega|Nintendo|Namco|
+Culture geek|C|Quel créateur japonais est le père de Super Mario et de Zelda ?|Shigeru Miyamoto|Hideo Kojima|Satoru Iwata|Gunpei Yokoi|
+Culture geek|C|Que signifie le sigle « GPS » ?|Global Positioning System|General Position Signal|Global Planet Satellite|Geographic Pointer System|
+Culture geek|C|Dans quelle série de science-fiction le vaisseau USS Enterprise explore-t-il l'espace ?|Star Trek|Star Wars|Battlestar Galactica|Firefly|
+
 # ---------- CULTURE GEEK (lot 3) ----------
 Culture geek|N|Comment s'appelle le frère de Mario dans les jeux Nintendo ?|Luigi|Wario|Yoshi|Bowser|Il est vêtu de vert, alors que Mario est en rouge.
 Culture geek|N|Quelle société a créé le jeu Fortnite ?|Epic Games|Valve|Ubisoft|Activision|Fortnite est sorti en 2017.
@@ -682,3 +998,55 @@ Culture geek|C|Que signifie le sigle « HTTP » ?|HyperText Transfer Protocol|Hy
 Culture geek|C|Qui a cofondé Google avec Larry Page ?|Sergey Brin|Eric Schmidt|Jeff Bezos|Sundar Pichai|Ils se sont rencontrés à l'université Stanford.
 Culture geek|C|En quelle année est sorti le premier film « Iron Man », qui a lancé l'univers cinématographique Marvel ?|2008|2005|2010|2012|Robert Downey Jr. y incarne Tony Stark.
 Culture geek|C|Comment appelle-t-on un programme malveillant qui se propage de lui-même à travers les réseaux ?|Un ver informatique|Un cookie|Un pare-feu|Un proxy|Contrairement à un virus, il n'a pas besoin d'un fichier hôte.
+
+# ---------- CULTURE GEEK (lot 4) ----------
+Culture geek|N|Comment s'appelle la princesse que Mario doit sauver dans la plupart de ses aventures ?|Peach|Zelda|Daisy|Rosalina|Elle est enlevée par Bowser.
+Culture geek|N|Quelle série de jeux de Capcom met en scène des zombies et un manoir hanté ?|Resident Evil|Silent Hill|Dead Space|Left 4 Dead|Le premier jeu est sorti en 1996.
+Culture geek|N|Dans quelle série de jeux de combat s'affrontent Ryu et Ken ?|Street Fighter|Mortal Kombat|Tekken|Soulcalibur|Ryu y lance la célèbre boule d'énergie appelée Hadoken.
+Culture geek|N|Quel jeu de tir en ligne oppose des terroristes et des antiterroristes ?|Counter-Strike|Call of Duty|Halo|Doom|Il est né comme modification du jeu Half-Life.
+Culture geek|N|Quel jeu de course de Nintendo permet de lancer des carapaces sur ses adversaires ?|Mario Kart|Need for Speed|Gran Turismo|F-Zero|Le premier est sorti en 1992 sur Super Nintendo.
+Culture geek|N|Dans quel jeu Nintendo gère-t-on un village peuplé d'animaux, avec Tom Nook ?|Animal Crossing|Pokémon|Splatoon|Kirby|Tom Nook, un tanuki, y propose des prêts.
+Culture geek|N|Quelle héroïne archéologue est la star de la série Tomb Raider ?|Lara Croft|Samus Aran|Nathan Drake|Aloy|Elle est apparue pour la première fois en 1996.
+Culture geek|N|Quelle entreprise a créé la console Xbox ?|Microsoft|Sony|Sega|Nintendo|La première Xbox est sortie en 2001.
+Culture geek|N|Dans quel jeu mobile lance-t-on des oiseaux avec une fronde pour détruire des constructions de cochons ?|Angry Birds|Flappy Bird|Fruit Ninja|Candy Crush|Le jeu a été créé par le studio finlandais Rovio.
+Culture geek|N|Comment appelle-t-on les courriels publicitaires non sollicités ?|Des spams|Des cookies|Des avatars|Des pare-feu|Le mot vient d'un sketch des Monty Python.
+Culture geek|N|Quelle entreprise américaine fabrique les processeurs de la gamme Core ?|Intel|Nvidia|Qualcomm|Samsung|Elle a été fondée en 1968.
+Culture geek|N|Quel réseau social est destiné aux contacts professionnels et à la recherche d'emploi ?|LinkedIn|Pinterest|Snapchat|Tumblr|Il appartient à Microsoft depuis 2016.
+Culture geek|N|Quelle plateforme est très utilisée pour diffuser des parties de jeux vidéo en direct ?|Twitch|Spotify|Vimeo|Deezer|Elle appartient à Amazon.
+Culture geek|N|Quelle encyclopédie en ligne collaborative, lancée en 2001, est rédigée par des bénévoles ?|Wikipédia|Encarta|Larousse en ligne|Britannica|Elle existe dans plus de 300 langues.
+Culture geek|N|Quel dieu espiègle est le frère adoptif de Thor dans les films Marvel ?|Loki|Odin|Heimdall|Thanos|Il est interprété par Tom Hiddleston.
+Culture geek|N|Quel titan violet cherche à rassembler les pierres d'Infini dans les films Marvel ?|Thanos|Loki|Ultron|Dormammu|Il porte un gant doré pour les enchâsser.
+Culture geek|N|Quel super-héros de DC Comics vient de la planète Krypton ?|Superman|Batman|Flash|Aquaman|Son nom d'origine est Kal-El.
+Culture geek|N|Quelle planète désertique est le monde natal de Luke Skywalker dans Star Wars ?|Tatooine|Hoth|Endor|Naboo|Elle possède deux soleils.
+Culture geek|N|Quel héros adolescent, fils de Poséidon, est le personnage principal d'une série de romans de Rick Riordan ?|Percy Jackson|Eragon|Artemis Fowl|Alex Rider|Les dieux de la mythologie grecque y vivent aujourd'hui aux États-Unis.
+Culture geek|N|Quelle série britannique met en scène un voyageur du temps qui se déplace dans le TARDIS ?|Doctor Who|Black Mirror|Sherlock|Torchwood|Elle existe depuis 1963.
+Culture geek|N|Quel écrivain français est l'auteur de « Vingt mille lieues sous les mers » ?|Jules Verne|Victor Hugo|Alexandre Dumas|Maurice Leblanc|Le capitaine Nemo y commande le Nautilus.
+Culture geek|N|Quel manga suit une humanité retranchée derrière des murs pour échapper à des géants ?|L'Attaque des Titans|Death Note|Fullmetal Alchemist|Bleach|Il a été créé par Hajime Isayama.
+Culture geek|N|Quel animé met en scène un lycéen détective rajeuni qui se fait appeler Conan ?|Détective Conan|Pokémon|Fairy Tail|Dragon Ball Z|Son vrai nom est Shinichi Kudo.
+Culture geek|N|Dans quel manga un lycéen trouve-t-il un carnet qui permet de tuer en écrivant des noms ?|Death Note|Naruto|One Piece|Bleach|Le héros s'appelle Light Yagami.
+Culture geek|N|Quel personnage est un chat robot venu du futur qui aide le petit Nobita ?|Doraemon|Totoro|Pikachu|Hello Kitty|Il sort ses gadgets de sa poche ventrale.
+Culture geek|N|Dans quelle série d'amis new-yorkais se retrouve-t-on souvent au café Central Perk ?|Friends|How I Met Your Mother|Seinfeld|Les Simpson|Elle compte dix saisons.
+Culture geek|N|Quelle famille jaune vit à Springfield dans une célèbre série d'animation ?|Les Simpson|Les Pierrafeu|Les Griffin|South Park|La série existe depuis 1989.
+Culture geek|N|Quelle série espagnole fait porter des masques de Dalí à des braqueurs ?|La Casa de Papel|Élite|Narcos|Lupin|Le Professeur dirige la bande.
+Culture geek|N|Quelle série sud-coréenne de 2021 voit des candidats s'affronter dans des jeux d'enfants mortels ?|Squid Game|Hellbound|Kingdom|Sweet Home|Elle a été diffusée sur Netflix.
+Culture geek|N|Quel personnage jaune vit dans un ananas sous la mer ?|Bob l'éponge|Patrick l'étoile de mer|Carlo|Sheldon Plankton|Il travaille au Crabe Croustillant.
+Culture geek|N|Quelle sitcom suit les physiciens Sheldon et Leonard à Pasadena ?|The Big Bang Theory|Friends|Silicon Valley|The IT Crowd|Elle a duré douze saisons.
+Culture geek|N|Quel jeu de société consiste à construire des lignes de chemin de fer entre des villes ?|Les Aventuriers du rail|Monopoly|Catane|Carcassonne|Il existe en version Europe, États-Unis et bien d'autres.
+Culture geek|N|Dans quel jeu de société faut-il deviner l'assassin, l'arme et la pièce ?|Cluedo|Risk|Dixit|Scrabble|Il se déroule dans un manoir anglais.
+Culture geek|C|Quel écrivain américain est l'auteur du roman de science-fiction « Dune » ?|Frank Herbert|Isaac Asimov|Philip K. Dick|Arthur C. Clarke|Le roman a été publié en 1965.
+Culture geek|C|Quel écrivain a imaginé les trois lois de la robotique ?|Isaac Asimov|Ray Bradbury|Stanislas Lem|Robert Heinlein|Elles apparaissent dans sa nouvelle « Cercle vicieux », publiée en 1942.
+Culture geek|C|Comment s'appelle le dragon qui garde le trésor d'Erebor dans « Le Hobbit » ?|Smaug|Glaurung|Ancalagon|Drogon|Il est tué par l'archer Bard.
+Culture geek|C|En quelle année est sorti le premier « Super Mario Bros. » au Japon ?|1985|1981|1989|1992|Il a été créé par Shigeru Miyamoto.
+Culture geek|C|Quel informaticien a créé le langage de programmation C au début des années 1970 ?|Dennis Ritchie|Bjarne Stroustrup|James Gosling|Guido van Rossum|Il a aussi participé à la création d'Unix.
+Culture geek|C|Que signifie le sigle « CPU » en informatique ?|Central Processing Unit|Computer Power Unit|Central Program Utility|Core Processing Update|En français, on parle de processeur.
+Culture geek|C|Que signifie le sigle « URL » dans une adresse web ?|Uniform Resource Locator|Universal Remote Link|United Resource Line|User Request Language|C'est l'adresse complète d'une page sur le web.
+Culture geek|C|Quel pays fictif d'Afrique est dirigé par T'Challa dans l'univers Marvel ?|Le Wakanda|La Zamunda|Genosha|Latvéria|Il est riche d'un métal rare, le vibranium.
+Culture geek|C|Quel ordinateur lancé par Apple en 1984 a popularisé l'interface graphique et la souris ?|Le Macintosh|L'Amiga|L'Atari ST|Le Commodore 64|Son slogan publicitaire a été diffusé pendant le Super Bowl.
+Culture geek|C|Quel écrivain britannique a créé le monde de Narnia ?|C. S. Lewis|J. R. R. Tolkien|Roald Dahl|Terry Pratchett|Il était ami avec l'auteur du « Seigneur des anneaux ».
+Culture geek|C|Quel mangaka japonais est surnommé « le dieu du manga » et a créé Astro Boy ?|Osamu Tezuka|Akira Toriyama|Hayao Miyazaki|Eiichirō Oda|Il est considéré comme le père du manga moderne.
+Culture geek|C|Quelle société japonaise est à l'origine de la série de jeux Final Fantasy ?|Square|Capcom|Konami|Namco|Elle a fusionné avec Enix en 2003.
+Culture geek|C|En quelle année YouTube a-t-il été fondé ?|2005|2001|2008|2010|La première vidéo a été mise en ligne en avril 2005.
+Culture geek|C|Quel auteur américain est à l'origine du mythe de Cthulhu ?|H. P. Lovecraft|Edgar Allan Poe|Stephen King|Robert E. Howard|Il a écrit « L'Appel de Cthulhu » en 1926.
+Culture geek|C|Quel jeu de cartes à collectionner créé par Richard Garfield est sorti en 1993 ?|Magic : l'Assemblée|Pokémon|Yu-Gi-Oh !|Hearthstone|Il se joue avec des mages appelés « planeswalkers ».
+Culture geek|C|Quelle série britannique d'anthologie explore les dérives des technologies modernes ?|Black Mirror|Doctor Who|Years and Years|Utopia|Elle a été lancée en 2011 sur Channel 4.
+Culture geek|C|Quel studio français a créé le jeu d'aventure « Life is Strange » ?|Dontnod|Quantic Dream|Ankama|Cyanide|Il est basé en région parisienne.
