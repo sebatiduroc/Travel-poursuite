@@ -35,6 +35,9 @@
   .team .name{font-weight:700;font-size:1.05rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .team svg{width:92px;height:92px;display:block;margin:6px auto 2px}
   .team .count{font-size:.95rem;color:var(--muted)}
+  /* Le camembert de l'équipe qui joue tourne sur lui-même : un tour en 6 s */
+  .team.active svg{animation:tourne 6s linear infinite}
+  @keyframes tourne{to{transform:rotate(360deg)}}
   /* Progression sur la part en cours : clignote jusqu'à la réponse suivante */
   .team .enjeu{animation:clignote .9s ease-in-out infinite}
   @keyframes clignote{0%,100%{opacity:1}50%{opacity:.15}}
@@ -94,6 +97,10 @@
 
   .win{text-align:center;padding:26px 10px}
   .win .trophy{font-size:4rem}
+  .rang{list-style:none;margin:14px 0;padding:0;display:grid;gap:8px;text-align:left}
+  .rang li{background:var(--card2);border-radius:12px;padding:.5em .8em}
+  .rang b,.rang span,.rang small{display:block}
+  .rang small{color:var(--accent)}
   .err{color:#fca5a5}
   .foot{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
   .hint{color:var(--muted);font-size:.9rem}
@@ -195,7 +202,7 @@ function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowe
 function rnd(n){return Math.floor(Math.random()*n);}
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=rnd(i+1);var t=a[i];a[i]=a[j];a[j]=t;}return a;}
 function cat(id){return CATS.filter(function(c){return c.id===id;})[0];}
-function save(){try{localStorage.setItem(SAVE_KEY,JSON.stringify(G));}catch(e){}}
+function save(){compte();try{localStorage.setItem(SAVE_KEY,JSON.stringify(G));}catch(e){}}
 function load(){try{var s=localStorage.getItem(SAVE_KEY);return s?JSON.parse(s):null;}catch(e){return null;}}
 function clearSave(){try{localStorage.removeItem(SAVE_KEY);}catch(e){}}
 function nextIdx(){return (G.current+1)%G.teams.length;}
@@ -208,6 +215,34 @@ function deNom(n){
   if((m=n.match(/^le\s+(.*)$/i))) return 'du '+m[1];
   if(/^(la\s|l['’])/i.test(n)) return 'de '+dansPhrase(n);
   return (/^[aàâeéèêëiîïoôuùûœæh]/i.test(n)?'d’':'de ')+n;
+}
+
+/* ===== Chrono : temps pendant lequel chaque camembert tourne (1 tour = 6 s) ===== */
+var TOUR_MS = 6000;
+var chrono = {i:null, t0:0};
+function compte(){
+  var now=Date.now();
+  if(G && chrono.i!==null && G.teams[chrono.i]) G.teams[chrono.i].ms=(G.teams[chrono.i].ms||0)+(now-chrono.t0);
+  chrono.t0=now;
+}
+function lanceChrono(){
+  compte();
+  chrono.i = (G && !G.over && !document.hidden) ? G.current : null;
+}
+// Écran éteint ou page quittée : le chrono s'arrête
+document.addEventListener('visibilitychange',function(){
+  if(document.hidden){ if(G && !G.over) save(); chrono.i=null; }
+  else lanceChrono();
+});
+window.addEventListener('pagehide',function(){ if(G && !G.over) save(); });
+
+/* ===== Fin de partie ===== */
+function complet(t){ return t.w.length>=playableCats().length; }
+// Vrai quand un camembert est complet et que le tour en cours est le dernier de la manche
+function dernierTour(){ return nextIdx()===G.first && G.teams.some(complet); }
+// Camemberts complets : le plus de bonnes réponses, puis le moins de tours de camembert
+function classement(){
+  return G.teams.filter(complet).sort(function(a,b){ return (b.good||0)-(a.good||0) || (a.ms||0)-(b.ms||0); });
 }
 
 /* ===== Sons (synthétisés par le navigateur, aucun fichier à charger) ===== */
@@ -297,6 +332,7 @@ function pie(owned,enjeu){
   return '<svg viewBox="0 0 100 100" aria-hidden="true">'+out+'<circle cx="50" cy="50" r="9" fill="#1a2133"/></svg>';
 }
 function renderBoard(){
+  lanceChrono();
   $('report').hidden=true;
   document.body.classList.toggle('playing',!!G);
   if(!G){screen.style.fontSize='';board.hidden=true;resetBtn.hidden=true;return;}
@@ -316,6 +352,9 @@ function renderBoard(){
       '<div class="count">🧀 '+t.w.length+' / '+total+'</div>'+
       '<div class="icons">'+icons+'</div></div>';
   }).join('');
+  // Le tableau est redessiné à chaque étape : on reprend la rotation à l'angle courant, sans à-coup
+  var actif=board.querySelector('.team.active svg');
+  if(actif) actif.style.animationDelay=-(Date.now()%6000)+'ms';
 }
 
 /* ===== Plein écran et ajustement à l'écran ===== */
@@ -398,7 +437,7 @@ function showHome(){
     '<button class="btn" id="go">Jouer !</button>'+warn+'</div>'+
     '<div class="card"><h2>Règles</h2><p class="hint" style="margin:0;font-size:1rem">'+
     'Un thème est tiré au hasard. Bonne réponse : deuxième question du même thème. Encore bonne : question camembert, et si elle est réussie, '+
-    'l\'équipe gagne le camembert du thème. Une mauvaise réponse passe la main à l\'équipe suivante. La première équipe qui réunit tous les camemberts gagne la partie !</p></div>';
+    'l\'équipe gagne le camembert du thème. Une mauvaise réponse passe la main à l\'équipe suivante. Dès qu\'une équipe réunit tous les camemberts, on termine la manche pour que chacune ait joué autant de tours. Parmi les camemberts complets, la victoire va au plus grand nombre de bonnes réponses, puis, en cas d\'égalité, au camembert qui a le moins tourné (un tour = 6 secondes de jeu).</p></div>';
   drawTeams();
   $('minus').addEventListener('click',function(){ if(setup.n>MIN_TEAMS){setup.n--;drawTeams();} });
   $('plus').addEventListener('click',function(){ if(setup.n<MAX_TEAMS){setup.n++;drawTeams();} });
@@ -418,11 +457,13 @@ function showHome(){
 }
 
 function newGame(names){
-  G={teams:names.map(function(n){return {name:n,w:[]};}),current:rnd(names.length),used:[],turn:null,over:false};
+  var debut=rnd(names.length);
+  G={teams:names.map(function(n){return {name:n,w:[],good:0,ms:0};}),current:debut,first:debut,used:[],turn:null,over:false};
   save(); startTurn();
 }
 function resume(s){
   G=s;
+  if(G.first===undefined) G.first=G.current;   // partie sauvegardée avec l'ancienne version
   var t=G.turn;
   if(t && t.q!=null && QUESTIONS[t.q] && QUESTIONS[t.q].cat===t.cat && t.order && t.order.length===4){ renderQuestion(); }
   else startTurn();
@@ -432,14 +473,14 @@ function resume(s){
 function startTurn(){
   var team=G.teams[G.current];
   var avail=playableCats().filter(function(c){return team.w.indexOf(c.id)<0;});
-  if(!avail.length){return win(G.current);}
+  if(!avail.length){return win();}
   var chosen=avail[rnd(avail.length)];
   G.turn={cat:chosen.id,step:0,q:null,order:null,picked:null,seen:[]};
   save(); renderBoard();
   var seq=[], i;
   for(i=0;i<11;i++) seq.push(avail[rnd(avail.length)]);
   seq.push(chosen);
-  screen.innerHTML='<div class="card spin"><div class="lbl">Au tour <b>'+esc(deNom(team.name))+'</b></div><div class="big" id="spin">…</div></div>';
+  screen.innerHTML='<div class="card spin">'+(G.teams.some(complet)?'<div class="lbl">🏁 Dernière manche</div>':'')+'<div class="lbl">Au tour <b>'+esc(deNom(team.name))+'</b></div><div class="big" id="spin">…</div></div>';
   fit();
   var el=$('spin'), k=0;
   (function tick(){
@@ -492,10 +533,12 @@ function renderQuestion(){
   html+='</div>';
   if(!done) html+='<div class="help" id="help">Touchez une réponse pour la sélectionner</div>';
   if(done){
-    var other=G.teams[nextIdx()].name, msg;
+    var other=G.teams[nextIdx()].name, msg, fin=dernierTour();
+    var suite=fin?'La partie est terminée.':'Au tour '+esc(deNom(other))+'.';
     if(ok && t.step<3) msg='<b>✅ Bonne réponse !</b>'+(t.step===2?'Question camembert 🧀':'Question suivante')+' pour '+esc(dansPhrase(team.name))+'.';
+    else if(ok && complet(team)) msg='<b>🧀 Camembert complet !</b>'+(fin?suite:'On termine la manche. '+suite);
     else if(ok) msg='<b>🧀 Camembert '+esc(c.label)+' gagné !</b>Ce thème est acquis pour '+esc(dansPhrase(team.name))+'.';
-    else msg='<b>❌ Raté…</b>'+(t.step===3?'Pas de camembert cette fois. ':'')+'Au tour '+esc(deNom(other))+'.';
+    else msg='<b>❌ Raté…</b>'+(t.step===3?'Pas de camembert cette fois. ':'')+suite;
     html+='<div class="feedback '+(ok?'ok':'ko')+'">'+msg+(q.exp?'<div class="exp">'+esc(q.exp)+'</div>':'')+'</div>'+
           '<div class="nextwrap"><button class="btn" id="next">Continuer</button></div>';
   }
@@ -548,6 +591,7 @@ function answer(i){
   var t=G.turn; if(t.picked!==null) return;
   t.picked=i; G.used.push(t.q);
   var ok=t.order[i]===0;
+  if(ok) G.teams[G.current].good=(G.teams[G.current].good||0)+1;
   if(ok && t.step===3){ var w=G.teams[G.current].w; if(w.indexOf(t.cat)<0) w.push(t.cat); }
   play(ok ? (t.step===3 ? 'wedge' : 'good') : 'bad');
   save(); renderQuestion();
@@ -556,18 +600,27 @@ function answer(i){
 function afterAnswer(){
   var t=G.turn, ok=t.order[t.picked]===0, team=G.teams[G.current];
   if(ok && t.step<3) return nextQuestion(t.step+1);
-  if(ok && t.step===3){
-    if(team.w.length>=playableCats().length) return win(G.current);
-    if(REJOUE_APRES_CAMEMBERT) return startTurn();
-  }
+  if(ok && t.step===3 && REJOUE_APRES_CAMEMBERT && !complet(team)) return startTurn();
+  if(dernierTour()) return win();
   G.current=nextIdx();
   startTurn();
 }
 
-function win(i){
-  G.over=true; G.turn=null; G.current=i; renderBoard(); clearSave(); play('win');
-  screen.innerHTML='<div class="card win"><div class="trophy">🏆</div><h1>'+esc(G.teams[i].name)+'</h1>'+
-    '<p style="font-size:1.3rem;margin:6px 0 18px">Victoire, avec tous les camemberts !</p>'+
+function win(){
+  compte();
+  var rang=classement(), v=rang[0];
+  G.over=true; G.turn=null; G.current=G.teams.indexOf(v); renderBoard(); clearSave(); play('win');
+  function tours(t){ return ((t.ms||0)/TOUR_MS).toFixed(1).replace('.',','); }
+  var lignes=rang.map(function(t,i){
+    var avant=rang[i-1], critere='';
+    if(avant) critere=(t.good||0)<(avant.good||0) ? 'Départagé aux bonnes réponses' : 'Égalité de bonnes réponses : départagé aux tours';
+    return '<li><b>'+(['🥇','🥈','🥉'][i]||(i+1)+'.')+' '+esc(t.name)+'</b>'+
+      '<span>✅ '+(t.good||0)+' bonnes réponses · 🔄 '+tours(t)+' tours</span>'+
+      (critere?'<small>'+critere+'</small>':'')+'</li>';
+  }).join('');
+  screen.innerHTML='<div class="card win"><div class="trophy">🏆</div><h1>'+esc(v.name)+'</h1>'+
+    '<p style="margin:6px 0 0">Victoire !</p><ol class="rang">'+lignes+'</ol>'+
+    '<p class="hint">Camemberts complets classés au nombre de bonnes réponses, puis au moins de tours de camembert.</p>'+
     '<button class="btn" id="again">Rejouer</button></div>';
   fit();
   $('again').addEventListener('click',function(){G=null;renderBoard();showHome();});
