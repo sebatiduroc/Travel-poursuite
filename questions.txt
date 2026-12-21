@@ -793,7 +793,7 @@ Géographie|N|Quel pays est surnommé « le pays du Soleil-Levant » ?|Le Japon|
 Géographie|N|Quel est le plus grand continent par sa superficie ?|L'Asie|L'Afrique|L'Amérique du Nord|L'Europe|
 Géographie|N|Quel fleuve traverse Londres ?|La Tamise|La Severn|La Clyde|La Mersey|
 Géographie|N|Quelle est la capitale de l'Égypte ?|Le Caire|Alexandrie|Louxor|Gizeh|
-Géographie|N|Quelle est la plus grande île du monde, sans compter les continents ?|Le Groenland|Madagascar|Bornéo|L'Islande|
+Géographie|N|Quelle est la plus grande île du monde, après l'Australie, sans compter les continents ?|Le Groenland|Madagascar|Bornéo|L'Islande|l'Australie est parfois vue comme un continent.
 Géographie|N|Dans quel pays se trouve le Taj Mahal ?|L'Inde|Le Pakistan|Le Bangladesh|Le Népal|
 Géographie|N|Quelle est la capitale de la Grèce ?|Athènes|Thessalonique|Sparte|Patras|
 Géographie|N|Quel est le plus haut sommet d'Afrique ?|Le Kilimandjaro|Le mont Kenya|Le mont Stanley|Le Toubkal|Il se trouve en Tanzanie.
