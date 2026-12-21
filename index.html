@@ -95,6 +95,7 @@
   .spin .big{font-size:2.2rem;font-weight:800;border-radius:20px;padding:26px 10px;color:#10131c;transition:background .08s}
   .spin .lbl{color:var(--muted);margin-bottom:14px}
 
+  .spinlogo{display:block;margin:12px auto 0}
   .win{text-align:center;padding:26px 10px}
   .win .trophy{font-size:4rem}
   .rang{list-style:none;margin:14px 0;padding:0;display:grid;gap:8px;text-align:left}
@@ -455,6 +456,7 @@ function showHome(){
     '<span class="lbl">('+MIN_TEAMS+' à '+MAX_TEAMS+')</span></div>'+
     '<div id="teamsForm"></div>'+
     '<button class="btn" id="go">Jouer !</button>'+warn+'</div>'+
+    '<p class="sub">📚 '+QUESTIONS.length.toLocaleString('fr-FR')+(QUESTIONS.length>1?' questions':' question')+' dans la banque</p>'+
     '<div class="card"><h2>Règles</h2><p class="hint" style="margin:0;font-size:1rem">'+
     'Un thème est tiré au hasard. Bonne réponse : deuxième question du même thème. Encore bonne : question camembert, et si elle est réussie, '+
     'l\'équipe gagne le camembert du thème. Une mauvaise réponse passe la main à l\'équipe suivante. Dès qu\'une équipe réunit tous les camemberts, on termine la manche pour que chacune ait joué autant de tours. Parmi les camemberts complets, la victoire va au plus grand nombre de bonnes réponses, puis, en cas d\'égalité, au camembert qui a le moins tourné (il tourne pendant que l\'équipe réfléchit, un tour = 6 secondes).</p></div>';
@@ -478,7 +480,7 @@ function showHome(){
 
 function newGame(names){
   var debut=rnd(names.length);
-  G={teams:names.map(function(n){return {name:n,w:[],good:0,ms:0};}),current:debut,first:debut,turn:null,over:false};
+  G={teams:names.map(function(n){return {name:n,w:[],good:0,ms:0};}),current:debut,first:debut,jouees:[],turn:null,over:false};
   save(); startTurn();
 }
 function resume(s){
@@ -502,10 +504,18 @@ function startTurn(){
   seq.push(chosen);
   screen.innerHTML='<div class="card spin">'+(G.teams.some(complet)?'<div class="lbl">🏁 Dernière manche</div>':'')+'<div class="lbl">Au tour <b>'+esc(deNom(team.name))+'</b></div><div class="big" id="spin">…</div></div>';
   fit();
+  // Logo sous le tirage, dimensionné selon la place libre (absent s'il n'y en a pas assez)
+  var taille=Math.floor(Math.min(screen.clientHeight-screen.firstChild.offsetHeight-16, screen.clientWidth*0.7, 280)), logo=null;
+  if(taille>=60){
+    logo=new Image(); logo.src='icon.svg'; logo.alt=''; logo.className='spinlogo';
+    logo.width=logo.height=taille;
+    logo.onerror=function(){logo.remove();};
+    screen.appendChild(logo);
+  }
   var el=$('spin'), k=0;
   (function tick(){
     var c=seq[k]; el.textContent=c.icon+' '+c.label; el.style.background=c.color;
-    if(k===seq.length-1){ setTimeout(function(){nextQuestion(1);},1100); return; }
+    if(k===seq.length-1){ if(logo) logo.remove(); setTimeout(function(){nextQuestion(1);},1100); return; }
     k++; setTimeout(tick,70+k*22);
   })();
 }
@@ -517,11 +527,15 @@ function pickQuestion(catId,lvl){
   var deja=posees[catId]||[];
   var free=pool.filter(function(i){return deja.indexOf(cle(QUESTIONS[i]))<0;});
   if(!free.length){
-    // Toutes posées : on oublie celles-ci, pour cette catégorie et ce niveau seulement
-    var cles=pool.map(function(i){return cle(QUESTIONS[i]);});
+    // Toutes posées : on oublie celles-ci, pour cette catégorie et ce niveau seulement,
+    // sauf celles de la partie en cours, qui ne doivent pas revenir
+    var jouees=G.jouees||[];
+    var cles=pool.map(function(i){return cle(QUESTIONS[i]);}).filter(function(k){return jouees.indexOf(k)<0;});
     posees[catId]=deja.filter(function(k){return cles.indexOf(k)<0;});
     ecritPosees();
-    free=pool.filter(function(i){return G.turn.seen.indexOf(i)<0;});
+    free=pool.filter(function(i){return cles.indexOf(cle(QUESTIONS[i]))>=0;});
+    // Cas extrême : tout a été posé pendant cette seule partie
+    if(!free.length) free=pool.filter(function(i){return G.turn.seen.indexOf(i)<0;});
     if(!free.length) free=pool;
   }
   return free[rnd(free.length)];
@@ -529,7 +543,7 @@ function pickQuestion(catId,lvl){
 function nextQuestion(step){
   var t=G.turn;
   t.step=step; t.q=pickQuestion(t.cat,step===3?'C':'N');
-  t.seen.push(t.q); marquePosee(QUESTIONS[t.q]); t.order=shuffle([0,1,2,3]); t.picked=null;
+  t.seen.push(t.q); marquePosee(QUESTIONS[t.q]); (G.jouees||(G.jouees=[])).push(cle(QUESTIONS[t.q])); t.order=shuffle([0,1,2,3]); t.picked=null;
   save(); renderQuestion();
 }
 
