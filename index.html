@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f1420">
-<title>Quiz Camembert</title>
+<title>QuiQueQuoi</title>
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Quiz Camembert">
+<meta name="apple-mobile-web-app-title" content="QuiQueQuoi">
 <style>
   :root{
     --bg:#0f1420; --card:#1a2133; --card2:#232c44; --text:#f1f5f9; --muted:#94a3b8;
@@ -318,7 +318,7 @@ document.addEventListener('webkitfullscreenchange',function(){ setTimeout(fit,10
 /* ===== Écrans ===== */
 function showLoadError(){
   board.hidden=true; resetBtn.hidden=true;
-  screen.innerHTML='<h1>🧀 Quiz Camembert</h1>'+
+  screen.innerHTML='<h1>🧀 QuiQueQuoi</h1>'+
    '<div class="card"><h2 class="err">Impossible de charger '+QUESTIONS_FILE+'</h2>'+
    '<p>Le fichier de questions ne peut pas être lu quand la page est ouverte directement depuis le téléphone ou le disque. '+
    'Une fois publiée sur GitHub Pages, tout fonctionne. Pour tester en local, lance <code>python3 -m http.server</code> dans le dossier.</p>'+
@@ -354,12 +354,12 @@ function showHome(){
   var pc=playableCats();
   var warn = (BAD_LINES? '<p class="err">'+BAD_LINES+' ligne(s) de '+QUESTIONS_FILE+' ignorée(s) (format incorrect).</p>':'')+
              (pc.length<CATS.length?'<p class="err">Thèmes sans question : '+CATS.filter(function(c){return pc.indexOf(c)<0;}).map(function(c){return c.label;}).join(', ')+'.</p>':'');
-  screen.innerHTML='<h1>🧀 Quiz Camembert</h1><p class="sub">Le jeu de culture générale pour la route</p>'+
+  screen.innerHTML='<h1>🧀 QuiQueQuoi</h1><p class="sub">Le jeu de culture générale pour la route</p>'+
     '<div class="card">'+btns+
-    '<h2 style="margin-top:'+(btns?'18px':'0')+'">Nouvelle partie</h2>'+
+    '<h2 style="margin-top:'+(btns?'18px':'0')+'">Équipes</h2>'+
     '<div class="stepper"><button type="button" id="minus" aria-label="Une équipe de moins">−</button>'+
     '<span class="val" id="nval">2</span><button type="button" id="plus" aria-label="Une équipe de plus">+</button>'+
-    '<span class="lbl">équipes ('+MIN_TEAMS+' à '+MAX_TEAMS+')</span></div>'+
+    '<span class="lbl">('+MIN_TEAMS+' à '+MAX_TEAMS+')</span></div>'+
     '<div id="teamsForm"></div>'+
     '<button class="btn" id="go">Jouer !</button>'+warn+'</div>'+
     '<div class="card"><h2>Règles</h2><p class="hint" style="margin:0;font-size:1rem">'+

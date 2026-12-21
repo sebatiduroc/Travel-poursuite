@@ -1,6 +1,6 @@
 {
-  "name": "Quiz Camembert",
-  "short_name": "Quiz Camembert",
+  "name": "QuiQueQuoi",
+  "short_name": "QuiQueQuoi",
   "description": "Quiz familial de type Trivial Pursuit",
   "lang": "fr",
   "start_url": "./index.html",
