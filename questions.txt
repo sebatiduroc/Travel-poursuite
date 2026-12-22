@@ -6,8 +6,8 @@
 # NIVEAU : N = question normale (les 2 premières du tour), C = question camembert (la 3e)
 # Ne pas utiliser le caractère | dans le texte. Les lignes qui commencent par # sont ignorées.
 # Le jeu mélange l'ordre des réponses : la bonne réponse se met toujours en premier ici.
-# Contenu : 230 questions par thème (153 N + 77 C), soit 1610 questions.
-# Organisation : un bloc par thème, puis les lots 1 à 3 d'origine et les lots 4 à 7 (nouvelles questions).
+# Contenu : 260 questions par thème (173 N + 87 C), soit 1820 questions.
+# Organisation : un bloc par thème, puis les lots 1 à 3 d'origine et les lots 4 à 8 (nouvelles questions).
 
 # ==================== SPORT ====================
 # ---------- SPORT (lot 1) ----------
@@ -251,6 +251,37 @@
 1428|Sport|C|Quel coureur britannique a couru le premier le mile en moins de quatre minutes, en 1954 ?|Roger Bannister|Sebastian Coe|Steve Ovett|Christopher Chataway|L'exploit a eu lieu à Oxford.
 1429|Sport|C|Quelle est la longueur officielle d'une piste d'aviron pour les épreuves olympiques classiques ?|2 000 m|1 000 m|1 500 m|5 000 m|Les bateaux s'affrontent sur des couloirs parallèles.
 1430|Sport|C|Quel Français a gagné le Tour de France en 1975 et 1977, privant Merckx d'un sixième succès la première fois ?|Bernard Thévenet|Lucien Aimar|Raymond Poulidor|Joop Zoetemelk|En 1975, il a détrôné Merckx.
+# ---------- SPORT (lot 8) ----------
+1611|Sport|N|Comment appelle-t-on le fait de marquer trois buts dans un même match de football ?|Un triplé|Un doublé|Un grand chelem|Un carton plein|Les Anglais parlent de « hat-trick ».
+1612|Sport|N|Au rugby, combien de minutes dure l'exclusion temporaire provoquée par un carton jaune ?|10 minutes|2 minutes|5 minutes|15 minutes|
+1613|Sport|N|Au bowling, comment appelle-t-on le fait d'abattre toutes les quilles en un seul lancer ?|Un strike|Un spare|Un split|Un tie-break|Si deux lancers sont nécessaires, on parle de spare.
+1614|Sport|N|Dans quel sport le Norvégien Magnus Carlsen est-il devenu champion du monde ?|Les échecs|Le ski de fond|Le golf|Le handball|Il a conquis le titre mondial en 2013.
+1615|Sport|N|Quel sport oppose deux équipes qui tirent chacune sur une extrémité d'une corde ?|Le tir à la corde|La lutte bretonne|Le touch rugby|La crosse|Il a figuré aux Jeux olympiques jusqu'en 1920.
+1616|Sport|N|Quel sport de combat brésilien mêle acrobaties et musique ?|La capoeira|Le jiu-jitsu|La boxe thaïe|Le sambo|Elle est née parmi les esclaves africains au Brésil.
+1617|Sport|N|Dans quel sport le Jamaïcain Asafa Powell s'est-il illustré ?|Le sprint|Le saut en longueur|Le marathon|La boxe|Il a détenu le record du monde du 100 mètres.
+1618|Sport|N|En boxe, comment appelle-t-on la mise hors de combat d'un adversaire incapable de reprendre à temps ?|Le K.-O.|Le clinch|L'uppercut|Le crochet|L'arbitre compte jusqu'à dix.
+1619|Sport|N|Dans quel sport la Française Perrine Laffont est-elle devenue championne olympique en 2018 ?|Le ski de bosses|Le patinage artistique|La luge|Le biathlon|C'était aux Jeux de PyeongChang, en Corée du Sud.
+1620|Sport|N|Quelle navigatrice britannique a marqué le Vendée Globe en terminant deuxième en 2001 ?|Ellen MacArthur|Isabelle Autissier|Samantha Davies|Catherine Chabaud|Elle avait alors 24 ans.
+1621|Sport|N|Comment appelle-t-on le parcours à pied, à vélo et à la nage quand on retire la natation au profit d'une seconde course ?|Le duathlon|Le biathlon|Le pentathlon|L'heptathlon|
+1622|Sport|N|Quel sport de glisse se pratique tiré par un cerf-volant sur l'eau ?|Le kitesurf|La planche à voile|Le wakeboard|Le bodyboard|
+1623|Sport|N|Dans quel sport réalise-t-on des « kickflips » sur une planche à roulettes ?|Le skateboard|Le surf|Le snowboard|La trottinette|Il est olympique depuis les Jeux de Tokyo.
+1624|Sport|N|Dans quelle discipline le Français Sébastien Ogier s'est-il imposé comme multiple champion du monde ?|Le rallye|La Formule 1|L'endurance|La moto|
+1625|Sport|N|Quel nageur australien était surnommé « la Torpille » ?|Ian Thorpe|Grant Hackett|Kieren Perkins|Michael Klim|
+1626|Sport|N|Quel boxeur américain, né Cassius Clay, était surnommé « The Greatest » ?|Mohamed Ali|Joe Frazier|George Foreman|Sugar Ray Leonard|
+1627|Sport|N|Comment s'appelle le coup qui consiste à frapper la balle avant son rebond au tennis ?|La volée|Le lob|L'amorti|Le passing|Elle se joue le plus souvent près du filet.
+1628|Sport|N|Comment appelle-t-on le conducteur qui annonce les virages dans un rallye ?|Le copilote|Le commissaire|Le mécanicien|Le starter|
+1629|Sport|N|Dans quel sport utilise-t-on un arc et des flèches sur une cible à cercles colorés ?|Le tir à l'arc|Le javelot|Les fléchettes|Le ball-trap|Le centre de la cible est jaune.
+1630|Sport|N|Quelle judokate française a été championne olympique à Tokyo en 2021 dans la catégorie des moins de 63 kg ?|Clarisse Agbégnénou|Romane Dicko|Amandine Buchard|Madeleine Malonga|
+1631|Sport|C|En quelle année les femmes ont-elles pu participer pour la première fois aux Jeux olympiques modernes ?|1900|1896|1912|1928|C'était lors des Jeux de Paris.
+1632|Sport|C|Quel Australien a remporté le Tour de France en 2011 ?|Cadel Evans|Richie Porte|Andy Schleck|Bradley Wiggins|Il fut le premier Australien à gagner le Tour.
+1633|Sport|C|Quel Américain a battu le record du monde du saut en longueur en 1968 avec 8,90 m ?|Bob Beamon|Carl Lewis|Ralph Boston|Larry Myricks|Ce bond à Mexico a tenu près de 23 ans.
+1634|Sport|C|Quel gardien italien a remporté la Coupe du monde 2006 avec la Juventus comme club ?|Gianluigi Buffon|Francesco Toldo|Angelo Peruzzi|Dino Zoff|L'Italie a battu la France en finale aux tirs au but.
+1635|Sport|C|Quelle Française a remporté le 400 m nage libre aux Jeux d'Athènes en 2004 ?|Laure Manaudou|Malia Metella|Coralie Balmy|Camille Muffat|Elle avait 17 ans.
+1636|Sport|C|Quel entraîneur français a dirigé le club d'Arsenal de 1996 à 2018 ?|Arsène Wenger|Gérard Houllier|Claude Puel|Rémi Garde|Son équipe a été invaincue en championnat en 2003-2004.
+1637|Sport|C|Quelle gymnaste roumaine a obtenu la première note de 10 aux Jeux de Montréal en 1976 ?|Nadia Comaneci|Olga Korbut|Larissa Latynina|Nellie Kim|Elle avait 14 ans.
+1638|Sport|C|Quelle ville a accueilli les Jeux olympiques d'été de 1968 ?|Mexico|Munich|Montréal|Rome|L'altitude y a favorisé les sprinteurs et les sauteurs.
+1639|Sport|C|Combien de cases numérotées comporte une cible de fléchettes traditionnelle, hors le centre ?|20|18|24|12|Le 20 se trouve tout en haut.
+1640|Sport|C|Quelle patineuse norvégienne a remporté trois titres olympiques, en 1928, 1932 et 1936 ?|Sonja Henie|Katarina Witt|Peggy Fleming|Surya Bonaly|Elle fit ensuite carrière à Hollywood.
 
 # ==================== CINÉMA ====================
 # ---------- CINÉMA (lot 1) ----------
@@ -494,6 +525,37 @@
 1458|Cinéma|C|Quel cinéaste indien a réalisé « La Complainte du sentier » en 1955 ?|Satyajit Ray|Raj Kapoor|Guru Dutt|Mrinal Sen|C'est le premier volet de la trilogie d'Apu.
 1459|Cinéma|C|Quel acteur a refusé son Oscar pour « Patton » ?|George C. Scott|Marlon Brando|Paul Newman|Peter O'Toole|La cérémonie s'est tenue en 1971.
 1460|Cinéma|C|Quel cinéaste sud-coréen a réalisé « Old Boy » ?|Park Chan-wook|Bong Joon-ho|Kim Ki-duk|Lee Chang-dong|Le film a reçu le Grand Prix à Cannes en 2004.
+# ---------- CINÉMA (lot 8) ----------
+1641|Cinéma|N|Dans quelle comédie de 1981 Louis de Funès reçoit-il la visite d'un extraterrestre ?|La Soupe aux choux|L'Aile ou la Cuisse|Le Tatoué|Hibernatus|Jean Carmet et Jacques Villeret complètent la distribution.
+1642|Cinéma|N|Quel acteur français partage avec Charlotte Gainsbourg l'affiche du film « Samba » ?|Omar Sy|Gad Elmaleh|Tahar Rahim|JoeyStarr|
+1643|Cinéma|N|Quel film Pixar de 2020 suit un professeur de musique passionné de jazz ?|Soul|Luca|Élémentaire|En avant|Il a remporté l'Oscar du meilleur film d'animation.
+1644|Cinéma|N|Quel documentaire de 2002 suit un instituteur et ses élèves dans une classe unique d'Auvergne ?|Être et avoir|Entre les murs|La Classe de neige|Les Héritiers|
+1645|Cinéma|N|Dans quelle comédie d'Étienne Chatiliez, sortie en 2001, un fils de 28 ans refuse-t-il de quitter ses parents ?|Tanguy|Retour chez ma mère|Babysitting|La vie est un long fleuve tranquille|
+1646|Cinéma|N|Dans quel film de 1994 Jim Carrey devient-il un héros au visage vert grâce à un objet magique ?|The Mask|Ace Ventura|Disjoncté|Menteur, menteur|
+1647|Cinéma|N|Quel dessin animé met en scène une petite Hawaïenne qui adopte un extraterrestre bleu ?|Lilo et Stitch|Lucas la fourmi|Monstres contre Aliens|En route !|
+1648|Cinéma|N|Quel film de 1996 réunit Daniel Auteuil et Pascal Duquenne, acteur porteur de trisomie 21 ?|Le Huitième Jour|Rain Man|Toto le héros|Hors normes|
+1649|Cinéma|N|Quel film d'animation raconte la traversée des générations et de la mémoire chez une famille colombienne dotée de pouvoirs ?|Encanto|Coco|Luca|Raya et le Dernier Dragon|Il a remporté l'Oscar du meilleur film d'animation.
+1650|Cinéma|N|Dans quel film Pixar une fourmi nommée Tilt part-elle chercher de l'aide pour sa colonie ?|1001 Pattes|Fourmiz|Lucas, fourmi malgré lui|Drôles de petites bêtes|Le film est sorti en 1998.
+1651|Cinéma|N|Quelle actrice incarne Bella Swan dans la saga « Twilight » ?|Kristen Stewart|Dakota Fanning|Emma Roberts|Lily Collins|
+1652|Cinéma|N|Quel humoriste a réalisé et interprété « Supercondriaque » ?|Dany Boon|Franck Dubosc|Gad Elmaleh|Kad Merad|
+1653|Cinéma|N|Dans quel film d'animation un lion, un zèbre et une girafe quittent-ils le zoo de New York ?|Madagascar|La Ferme en folie|The Wild|Rio|
+1654|Cinéma|N|Quel film d'animation de Disney met en scène une jeune femme aux très longs cheveux enfermée dans une tour ?|Raiponce|Rebelle|Mulan|Pocahontas|Le film s'inspire d'un conte des frères Grimm.
+1655|Cinéma|N|Quelle comédie de 1981 envoie Pierre Richard et Gérard Depardieu au Mexique ?|La Chèvre|Les Compères|Les Fugitifs|La Carapate|Le film est signé Francis Veber.
+1656|Cinéma|N|Quel acteur incarne le magicien Gandalf au cinéma dans les films de Peter Jackson ?|Ian McKellen|Christopher Lee|Michael Gambon|Ian Holm|Il a aussi joué Magnéto dans la saga « X-Men ».
+1657|Cinéma|N|Dans quel film Omar Sy joue-t-il un père poule qui élève seul sa fille Gloria à Londres ?|Demain tout commence|Samba|Chocolat|Yao|Le film est sorti en 2016.
+1658|Cinéma|N|Dans quel film de Ridley Scott deux amies prennent-elles la route à bord d'une décapotable ?|Thelma et Louise|Boulevard de la mort|Sailor et Lula|Telle mère, telle fille|Susan Sarandon et Geena Davis en sont les héroïnes.
+1659|Cinéma|N|Dans quel film de 1987 Patrick Swayze enseigne-t-il la danse à une jeune fille en vacances ?|Dirty Dancing|Footloose|Flashdance|Grease|
+1660|Cinéma|N|Quelle actrice incarne la tueuse à la combinaison jaune dans « Kill Bill » ?|Uma Thurman|Lucy Liu|Daryl Hannah|Vivica A. Fox|Son personnage est surnommé « la Mariée ».
+1661|Cinéma|C|Quel film a été le premier à remporter onze Oscars, en 1960 ?|Ben-Hur|West Side Story|Lawrence d'Arabie|Gigi|William Wyler en est le réalisateur.
+1662|Cinéma|C|Quel réalisateur italien a signé « Le Bon, la Brute et le Truand » ?|Sergio Leone|Sergio Corbucci|Dario Argento|Luchino Visconti|Clint Eastwood y tient le rôle du « Bon ».
+1663|Cinéma|C|Quelle actrice française a reçu un Oscar en 1960 pour « Les Chemins de la haute ville » ?|Simone Signoret|Michèle Morgan|Jeanne Moreau|Danielle Darrieux|Elle fut la première Française à recevoir l'Oscar de la meilleure actrice.
+1664|Cinéma|C|Qui a réalisé « La Règle du jeu », sorti en 1939 ?|Jean Renoir|Jean Vigo|Julien Duvivier|René Clair|Il était le fils du peintre Auguste Renoir.
+1665|Cinéma|C|Quel acteur français tient le rôle principal de « Pépé le Moko », sorti en 1937 ?|Jean Gabin|Michel Simon|Louis Jouvet|Pierre Fresnay|Il y joue un caïd réfugié dans la casbah d'Alger.
+1666|Cinéma|C|Quel cinéaste japonais a réalisé « Voyage à Tokyo » en 1953 ?|Yasujirō Ozu|Kenji Mizoguchi|Mikio Naruse|Nagisa Ōshima|Le film suit un couple âgé rendant visite à ses enfants.
+1667|Cinéma|C|Qui a réalisé « Le Pont de la rivière Kwaï » ?|David Lean|John Huston|Carol Reed|Billy Wilder|Le film a remporté sept Oscars.
+1668|Cinéma|C|Quelle réalisatrice française a obtenu la Palme d'or en 2021 pour « Titane » ?|Julia Ducournau|Céline Sciamma|Mia Hansen-Løve|Rebecca Zlotowski|Jane Campion l'avait obtenue avant elle, pour « La Leçon de piano ».
+1669|Cinéma|C|Quel film de Wong Kar-wai, sorti en 2000, suit deux voisins à Hong Kong dont les conjoints les trompent ?|In the Mood for Love|Chungking Express|2046|Happy Together|Tony Leung et Maggie Cheung en sont les interprètes.
+1670|Cinéma|C|Quel réalisateur soviétique a signé « Andreï Roublev » et « Stalker » ?|Andreï Tarkovski|Sergueï Eisenstein|Dziga Vertov|Mikhaïl Kalatozov|Il est aussi le réalisateur de « Solaris ».
 
 # ==================== SCIENCES ====================
 # ---------- SCIENCES (lot 1) ----------
@@ -737,6 +799,37 @@
 1488|Sciences|C|Quel physicien italien a dirigé la mise en route de la première pile atomique, en 1942 ?|Enrico Fermi|Guglielmo Marconi|Emilio Segrè|Ettore Majorana|L'expérience a eu lieu à Chicago.
 1489|Sciences|C|Quelle unité mesure l'effet biologique d'une dose de rayonnement sur le corps ?|Le sievert|Le gray|Le curie|Le tesla|Elle doit son nom à un physicien suédois.
 1490|Sciences|C|Quel chirurgien français du XVIe siècle est célèbre pour avoir ligaturé les artères lors des amputations ?|Ambroise Paré|Guy de Chauliac|André Vésale|Dominique Larrey|Il a soigné plusieurs rois de France.
+# ---------- SCIENCES (lot 8) ----------
+1671|Sciences|N|Quel organe du corps humain commande la pensée et les mouvements ?|Le cerveau|Le cœur|La rate|La moelle osseuse|
+1672|Sciences|N|Quel organe filtre l'air en premier en le réchauffant avant qu'il n'atteigne les poumons ?|Le nez|L'œsophage|Le palais|L'estomac|Il humidifie aussi l'air et retient des poussières.
+1673|Sciences|N|Comment appelle-t-on un triangle qui possède un angle droit ?|Un triangle rectangle|Un triangle isocèle|Un triangle obtus|Un triangle scalène|
+1674|Sciences|N|Quelle partie de l'œil, au fond, reçoit les images comme un écran ?|La rétine|La cornée|Le cristallin|La sclère|Elle transforme la lumière en signaux nerveux.
+1675|Sciences|N|Comment appelle-t-on un médecin spécialiste des yeux ?|Un ophtalmologue|Un opticien|Un orthophoniste|Un rhumatologue|
+1676|Sciences|N|Quel est le périmètre d'un carré de 5 cm de côté ?|20 cm|10 cm|25 cm|15 cm|
+1677|Sciences|N|Quel instrument permet de mesurer le poids ou la masse d'un objet ?|Une balance|Un altimètre|Un voltmètre|Un chronomètre|
+1678|Sciences|N|Comment appelle-t-on les blocs de roche qui atteignent le sol après avoir traversé l'atmosphère ?|Des météorites|Des comètes|Des astéroïdes|Des nébuleuses|Dans le ciel, leur traînée lumineuse s'appelle un météore.
+1679|Sciences|N|Comment s'appelle le premier homme à avoir marché sur la Lune ?|Neil Armstrong|Buzz Aldrin|Michael Collins|John Glenn|C'était en juillet 1969.
+1680|Sciences|N|Quel métal précieux a pour symbole chimique Pt ?|Le platine|Le plomb|Le palladium|Le plutonium|Il est très résistant à la corrosion.
+1681|Sciences|N|Comment appelle-t-on les dents définitives situées au fond de la bouche, qui apparaissent souvent à l'âge adulte ?|Les dents de sagesse|Les incisives|Les dents de lait|Les prémolaires|
+1682|Sciences|N|Comment appelle-t-on le résultat d'une multiplication ?|Le produit|La somme|Le quotient|La différence|La somme vient d'une addition.
+1683|Sciences|N|Comment appelle-t-on l'appareil qui mesure la pression artérielle ?|Un tensiomètre|Un oxymètre|Un podomètre|Un dynamomètre|La tension s'exprime avec deux valeurs.
+1684|Sciences|N|Comment appelle-t-on un animal ou un végétal conservé dans la roche depuis très longtemps ?|Un fossile|Un minerai|Un cristal|Une stalactite|
+1685|Sciences|N|Quel pigment donne à la peau sa couleur et brunit au soleil ?|La mélanine|La kératine|La chlorophylle|La myéline|Elle protège la peau contre une partie des rayons ultraviolets.
+1686|Sciences|N|Quelle force fait tourner l'aiguille d'une boussole ?|Le magnétisme terrestre|La gravité|Le vent solaire|La rotation de la Lune|
+1687|Sciences|N|Comment appelle-t-on le nombre qui n'est divisible que par 1 et par lui-même ?|Un nombre premier|Un nombre pair|Un nombre décimal|Un nombre carré|Le chiffre 1 n'en fait pas partie.
+1688|Sciences|N|Quel gaz fait pétiller les sodas ?|Le gaz carbonique|L'azote|L'oxygène|L'hélium|Il est dissous sous pression dans la bouteille.
+1689|Sciences|N|Quel liquide produit dans la bouche commence la digestion des aliments ?|La salive|La bile|Le suc gastrique|La lymphe|Elle contient de l'amylase, qui attaque l'amidon.
+1690|Sciences|N|Quel appareil permet de transformer la lumière du Soleil en électricité ?|Un panneau photovoltaïque|Une éolienne|Une dynamo|Un radiateur|
+1691|Sciences|C|Quelle glande située à la base du cerveau est souvent appelée la « glande maîtresse » ?|L'hypophyse|L'épiphyse|Le thymus|La surrénale|Elle contrôle l'activité de plusieurs autres glandes.
+1692|Sciences|C|Quel physicien français a donné son nom à l'unité de la charge électrique ?|Coulomb|Ampère|Fresnel|Arago|Le coulomb se note C.
+1693|Sciences|C|Quel est le numéro atomique de l'oxygène ?|8 protons|6 protons|10 protons|16 protons|C'est ce nombre qui définit l'élément.
+1694|Sciences|C|Quel mathématicien grec a écrit les « Éléments », base de la géométrie ?|Euclide|Thalès|Diophante|Apollonios|Il travaillait à Alexandrie vers 300 avant J.-C.
+1695|Sciences|C|Quel chimiste britannique a découvert le sodium et le potassium par électrolyse en 1807 ?|Humphry Davy|Michael Faraday|John Dalton|Joseph Priestley|Il a aussi inventé une lampe de sûreté pour les mineurs.
+1696|Sciences|C|Comment s'appelle la couche de l'atmosphère située juste au-dessus de la troposphère ?|La stratosphère|La mésosphère|La thermosphère|L'exosphère|Elle abrite la couche d'ozone.
+1697|Sciences|C|Comment s'appelle la limite autour d'un trou noir au-delà de laquelle rien ne peut s'échapper ?|L'horizon des événements|La ceinture de Kuiper|La limite de Roche|L'héliopause|Même la lumière ne peut pas en ressortir.
+1698|Sciences|C|Quel chercheur a découvert le vaccin contre la poliomyélite à virus inactivé dans les années 1950 ?|Jonas Salk|Albert Sabin|John Enders|Albert Calmette|Son vaccin a été déclaré efficace en 1955.
+1699|Sciences|C|Quel physicien français a démontré la rotation de la Terre avec un pendule en 1851 ?|Léon Foucault|Hippolyte Fizeau|Augustin Fresnel|François Arago|L'expérience la plus célèbre eut lieu au Panthéon.
+1700|Sciences|C|Quel astronome a donné son nom à une comète qu'il avait prédit voir revenir en 1758 ?|Edmond Halley|Charles Messier|William Herschel|Giovanni Cassini|Il mourut avant d'avoir pu constater ce retour.
 
 # ==================== NATURE ====================
 # ---------- NATURE (lot 1) ----------
@@ -980,6 +1073,37 @@
 1518|Nature|C|Comment appelle-t-on la couche de sol gelée en permanence dans les régions arctiques ?|Le pergélisol|La toundra|La moraine|Le lœss|On l'appelle aussi permafrost.
 1519|Nature|C|Quel est le nom du vent chaud et sec qui descend le versant nord des Alpes ?|Le foehn|La bora|Le sirocco|La tramontane|Il peut faire fondre la neige très vite.
 1520|Nature|C|Comment appelle-t-on les plantes qui vivent sur d'autres plantes sans les parasiter ?|Des épiphytes|Des saprophytes|Des halophytes|Des xérophytes|De nombreuses orchidées sont dans ce cas.
+# ---------- NATURE (lot 8) ----------
+1701|Nature|N|Comment appelle-t-on l'abri creusé sous terre par le lapin ?|Un terrier|Une bauge|Une tanière de branches|Une aire|
+1702|Nature|N|Comment appelle-t-on les plaques osseuses ou cornées qui recouvrent le corps des poissons et des reptiles ?|Les écailles|Les plumes|Les élytres|Les coquilles|
+1703|Nature|N|Comment appelle-t-on le petit du cheval ?|Le poulain|L'ânon|Le veau|Le chiot|
+1704|Nature|N|Quel petit animal des jardins creuse des galeries et aère le sol en avalant la terre ?|Le ver de terre|Le cloporte|La limace|Le perce-oreille|On l'appelle aussi lombric.
+1705|Nature|N|Quel fruit donne le palmier-dattier ?|La datte|La figue|La noix de coco|La mangue|Seuls les palmiers femelles en produisent.
+1706|Nature|N|Comment appelle-t-on le cri du loup ?|Le hurlement|Le glapissement|Le brame|Le barrissement|
+1707|Nature|N|Quel lémurien de Madagascar, réputé pour son chant puissant, n'a presque pas de queue ?|L'indri|Le maki catta|L'aye-aye|Le microcèbe|
+1708|Nature|N|Quel oiseau incapable de voler est un emblème de la Nouvelle-Zélande ?|Le kiwi|L'émeu|Le casoar|Le nandou|Cet oiseau pond un œuf très gros pour sa taille.
+1709|Nature|N|Comment appelle-t-on un arbre qui garde ses feuilles toute l'année ?|Un arbre persistant|Un arbre fruitier|Un arbre fossile|Un arbre nain|
+1710|Nature|N|Comment appelle-t-on les longues dents recourbées de l'éléphant ?|Les défenses|Les crocs|Les fanons|Les andouillers|Ce sont des incisives très développées.
+1711|Nature|N|Quel arachnide porte des pinces et un dard au bout de la queue ?|Le scorpion|La tique|Le faucheux|La mygale|
+1712|Nature|N|De quoi les abeilles fabriquent-elles les alvéoles de leur ruche ?|De cire|De résine|De soie|De boue|La cire est sécrétée par leur abdomen.
+1713|Nature|N|Comment appelle-t-on la poudre produite par les fleurs et transportée par les insectes ?|Le pollen|La sève|La résine|Le terreau|Il permet la reproduction des plantes à fleurs.
+1714|Nature|N|Quel gros félin des montagnes d'Asie est surnommé le « fantôme des montagnes » ?|La panthère des neiges|Le lynx boréal|Le puma|La panthère nébuleuse|Sa longue queue l'aide à garder l'équilibre.
+1715|Nature|N|Quel oiseau peut imiter le vol stationnaire pour guetter ses proies au-dessus des champs, souvent le long des routes ?|Le faucon crécerelle|La pie bavarde|Le pigeon ramier|La corneille|On dit qu'il « fait le Saint-Esprit ».
+1716|Nature|N|Comment s'appelle une étendue de sable entassé par le vent ?|Une dune|Une falaise|Un delta|Une moraine|
+1717|Nature|N|Quel animal est le symbole de la sagesse dans la Grèce antique, associé à Athéna ?|La chouette|L'aigle|Le serpent|Le renard|Elle figurait sur les monnaies d'Athènes.
+1718|Nature|N|Quel oiseau est réputé transporter les bébés dans les contes et niche souvent en Alsace ?|La cigogne|Le héron|La grue|L'ibis|
+1719|Nature|N|Comment appelle-t-on un animal qui ne mange que de la viande ?|Un carnivore|Un frugivore|Un insectivore|Un granivore|
+1720|Nature|N|Quel arbre produit la faîne ?|Le hêtre|Le frêne|Le charme|Le tilleul|La faîne est un petit fruit à trois faces.
+1721|Nature|C|Comment appelle-t-on les animaux dont la température du corps varie avec celle du milieu ?|Les poïkilothermes|Les homéothermes|Les endothermes|Les euryhalins|Les lézards en sont un bon exemple.
+1722|Nature|C|Comment appelle-t-on l'étude des champignons vénéneux et des poisons en général ?|La toxicologie|La pédologie|La dendrologie|L'éthologie|Elle étudie les effets des substances nocives sur le vivant.
+1723|Nature|C|Quel est le nom de l'ordre de mammifères auquel appartiennent les chauves-souris ?|Les chiroptères|Les dermoptères|Les insectivores|Les lagomorphes|Ce nom vient du grec et signifie « mains ailées ».
+1724|Nature|C|Comment appelle-t-on les animaux actifs surtout à l'aube et au crépuscule ?|Des animaux crépusculaires|Des animaux nocturnes|Des animaux diurnes|Des animaux hibernants|Le lapin en est un exemple.
+1725|Nature|C|Quel est le nom du supercontinent situé au sud après la division de la Pangée ?|Le Gondwana|La Laurasie|La Rodinia|La Pannotia|Il réunissait notamment l'Afrique et l'Amérique du Sud.
+1726|Nature|C|Comment appelle-t-on la science qui étudie le comportement des animaux ?|L'éthologie|L'écologie|La zoologie|La taxonomie|Konrad Lorenz en est l'un des pionniers.
+1727|Nature|C|Quel arbre fournit l'écorce dont on extrait la quinine ?|Le quinquina|Le saule|L'if|Le camphrier|La quinine a longtemps servi à soigner le paludisme.
+1728|Nature|C|Quel pigeon migrateur d'Amérique du Nord s'est éteint en 1914 avec la mort de Martha ?|La tourte voyageuse|Le dodo|Le grand pingouin|La perruche de Caroline|Elle volait autrefois par millions.
+1729|Nature|C|Quelle échelle classe les ouragans de la catégorie 1 à la catégorie 5 ?|L'échelle de Saffir-Simpson|L'échelle de Fujita|L'échelle de Douglas|L'échelle de Mercalli|Elle se fonde sur la vitesse des vents.
+1730|Nature|C|Quelle plante à fleurs marine forme de vastes herbiers protégés en Méditerranée ?|La posidonie|La laminaire|La sargasse|L'ulve|Ce n'est pas une algue.
 
 # ==================== HISTOIRE ====================
 # ---------- HISTOIRE (lot 1) ----------
@@ -1223,6 +1347,37 @@
 1548|Histoire|C|Quel explorateur portugais a le premier doublé le cap de Bonne-Espérance, en 1488 ?|Bartolomeu Dias|Pedro Cabral|Henri le Navigateur|Afonso de Albuquerque|Le cap fut d'abord appelé cap des Tempêtes.
 1549|Histoire|C|Quelle bataille de 1415 a vu une lourde défaite de la chevalerie française face aux archers anglais ?|Azincourt|Crécy|Castillon|Patay|La boue a gêné les chevaliers français.
 1550|Histoire|C|Qui a présidé le Conseil national de la Résistance après l'arrestation de Jean Moulin ?|Georges Bidault|Pierre Brossolette|Henri Frenay|Emmanuel d'Astier|Il fut ensuite chef du gouvernement.
+# ---------- HISTOIRE (lot 8) ----------
+1731|Histoire|N|Quel peuple avait pour capitale Tenochtitlan, sur le site de l'actuelle Mexico ?|Les Aztèques|Les Mayas|Les Incas|Les Toltèques|La ville était bâtie sur un lac.
+1732|Histoire|N|Quel peuple antique a fondé Marseille vers 600 avant J.-C. ?|Les Grecs|Les Romains|Les Étrusques|Les Carthaginois|Des marins venus de Phocée, en Asie Mineure.
+1733|Histoire|N|Quel explorateur norvégien viking est réputé avoir atteint l'Amérique vers l'an 1000 ?|Leif Erikson|Erik le Rouge|Ragnar Lodbrok|Harald Hardrada|Il était le fils d'Erik le Rouge.
+1734|Histoire|N|Quel animal était Laïka, envoyée en orbite par les Soviétiques en 1957 ?|Une chienne|Une guenon|Une chatte|Une souris|Elle fut le premier animal placé en orbite autour de la Terre.
+1735|Histoire|N|Quelle guerrière et reine des Icènes s'est soulevée contre les Romains en Bretagne ?|Boadicée|Zénobie|Didon|Frédégonde|
+1736|Histoire|N|Quel dirigeant soviétique a succédé à Staline et dénoncé ses crimes en 1956 ?|Nikita Khrouchtchev|Léonid Brejnev|Iouri Andropov|Léon Trotski|
+1737|Histoire|N|Quel scientifique italien fut condamné par l'Église pour avoir soutenu que la Terre tourne ?|Galilée|Giordano Bruno|Torricelli|Volta|
+1738|Histoire|N|Comment appelle-t-on la période de répression menée en France sous la Convention en 1793 et 1794 ?|La Terreur|La Fronde|La Commune|La Restauration|
+1739|Histoire|N|Quel explorateur britannique a dirigé l'expédition en Antarctique à bord de l'Endurance ?|Ernest Shackleton|Robert Scott|David Livingstone|George Mallory|Tout son équipage a survécu.
+1740|Histoire|N|Comment appelle-t-on les soulèvements paysans du Moyen Âge en France ?|Les jacqueries|Les croisades|Les frondes|Les gabelles|
+1741|Histoire|N|Quelle cité antique est célèbre pour ses légendaires jardins suspendus ?|Babylone|Pétra|Alexandrie|Samarcande|L'existence de ces jardins reste débattue.
+1742|Histoire|N|Quel mouvement de femmes réclamait le droit de vote au Royaume-Uni au début du XXe siècle ?|Les suffragettes|Les précieuses|Les pétroleuses|Les midinettes|
+1743|Histoire|N|En quelle année a été votée la première loi Aubry sur les 35 heures ?|1998|1982|1992|2005|La seconde loi Aubry date de 2000.
+1744|Histoire|N|Quelle impératrice fut la première épouse de Napoléon Ier ?|Joséphine|Marie-Louise|Eugénie|Hortense|
+1745|Histoire|N|Quel président américain a été contraint de démissionner à la suite du Watergate ?|Richard Nixon|Gerald Ford|Lyndon Johnson|Jimmy Carter|C'était en 1974.
+1746|Histoire|N|Quelle guerre opposa le Nord et le Sud des États-Unis de 1861 à 1865 ?|La guerre de Sécession|La guerre d'Indépendance|La guerre de 1812|La guerre de Corée|
+1747|Histoire|N|Quel cardinal italien gouverna la France pendant la jeunesse de Louis XIV ?|Mazarin|Fleury|Dubois|Retz|Il a succédé à Richelieu comme principal ministre.
+1748|Histoire|N|Quelle épidémie mondiale a fait des dizaines de millions de morts à partir de 1918 ?|La grippe espagnole|Le choléra|La variole|Le typhus|L'Espagne, neutre, en parlait librement, d'où son nom.
+1749|Histoire|N|Comment appelle-t-on les seigneurs guerriers du Japon féodal au service d'un maître ?|Les samouraïs|Les ninjas|Les mandarins|Les janissaires|Leur code de conduite est appelé bushido.
+1750|Histoire|N|Quelle reine de France, épouse d'Henri IV, a assuré la régence pour Louis XIII ?|Marie de Médicis|Blanche de Castille|Anne de Bretagne|Louise de Savoie|Elle a fait construire le palais du Luxembourg.
+1751|Histoire|C|En quelle année Napoléon a-t-il lancé la désastreuse campagne de Russie ?|1812|1809|1813|1815|La retraite de Russie fut un désastre pour la Grande Armée.
+1752|Histoire|C|Quel traité de 1659 mit fin à la guerre entre la France et l'Espagne ?|Le traité des Pyrénées|Le traité de Nimègue|Le traité de Ryswick|Le traité de Cateau-Cambrésis|Il prévoyait le mariage de Louis XIV avec Marie-Thérèse.
+1753|Histoire|C|En quelle année Saint Louis est-il mort devant Tunis ?|1270|1214|1250|1291|Il mourut lors de la huitième croisade.
+1754|Histoire|C|Quel duc de Bourgogne, grand rival de Louis XI, mourut devant Nancy en 1477 ?|Charles le Téméraire|Philippe le Bon|Jean sans Peur|Philippe le Hardi|Sa mort mit fin aux ambitions de l'État bourguignon.
+1755|Histoire|C|Quel pharaon a tenté d'imposer le culte du seul disque solaire Aton ?|Akhénaton|Ramsès II|Thoutmôsis III|Séthi Ier|Il fut l'époux de Néfertiti.
+1756|Histoire|C|En quelle année a été proclamée la IIe République française ?|1848|1830|1852|1870|Louis-Napoléon Bonaparte en fut le président.
+1757|Histoire|C|Quel général carthaginois, père d'Hannibal, combattit en Sicile et en Espagne ?|Hamilcar Barca|Hasdrubal le Beau|Magon|Hannon|Il a combattu lors de la première guerre punique.
+1758|Histoire|C|Quel roi anglais fut surnommé Cœur de Lion ?|Richard Ier|Henri II|Édouard Ier|Guillaume II|Il a participé à la troisième croisade.
+1759|Histoire|C|Quel ministre des Finances de Louis XVI fut renvoyé quelques jours avant la prise de la Bastille ?|Necker|Turgot|Calonne|Brienne|Son renvoi a provoqué la colère des Parisiens.
+1760|Histoire|C|Quel auteur romain a péri lors de l'éruption du Vésuve en 79 ?|Pline l'Ancien|Sénèque|Tacite|Tite-Live|Son neveu, Pline le Jeune, a raconté l'événement.
 
 # ==================== GÉOGRAPHIE ====================
 # ---------- GÉOGRAPHIE (lot 1) ----------
@@ -1466,6 +1621,37 @@
 1578|Géographie|C|Quel fleuve sépare la ville de Porto de Vila Nova de Gaia ?|Le Douro|Le Tage|Le Minho|Le Guadiana|Les chais de porto sont sur la rive de Gaia.
 1579|Géographie|C|Dans quel pays se trouve le mont Ararat ?|La Turquie|L'Arménie|L'Iran|La Géorgie|Il est pourtant un symbole national arménien.
 1580|Géographie|C|Quelle rivière passe sous le pont du Gard ?|Le Gardon|La Cèze|L'Hérault|Le Vidourle|Ses crues peuvent être très violentes.
+# ---------- GÉOGRAPHIE (lot 8) ----------
+1761|Géographie|N|Dans quelle ville se trouve le palais de Schönbrunn ?|À Vienne|À Salzbourg|À Munich|À Innsbruck|C'était la résidence d'été des Habsbourg.
+1762|Géographie|N|Sur quel continent se trouve l'Argentine ?|L'Amérique du Sud|L'Amérique centrale|L'Afrique|L'Europe|
+1763|Géographie|N|Quel pays a pour drapeau une feuille d'érable rouge ?|Le Canada|Le Liban|La Suisse|Le Pérou|
+1764|Géographie|N|Quelle ville de Provence est célèbre pour son festival d'art lyrique et son cours Mirabeau ?|Aix-en-Provence|Arles|Nîmes|Orange|
+1765|Géographie|N|Quel est le plus grand État des États-Unis après l'Alaska ?|Le Texas|La Californie|Le Montana|L'Arizona|Sa capitale est Austin.
+1766|Géographie|N|Quel océan borde la côte ouest des États-Unis ?|Le Pacifique|L'Atlantique|L'Indien|L'Arctique|
+1767|Géographie|N|Dans quelle ville se trouve le pont du Golden Gate ?|San Francisco|Los Angeles|Seattle|Boston|Il a été inauguré en 1937.
+1768|Géographie|N|Dans quelle ville indienne se trouve le Taj Mahal ?|Agra|Delhi|Jaipur|Bombay|Le monument fut bâti au XVIIe siècle.
+1769|Géographie|N|Quel petit État princier, enclavé dans les Alpes entre la Suisse et l'Autriche, a pour capitale Vaduz ?|Le Liechtenstein|Le Luxembourg|Monaco|Andorre|On y parle allemand.
+1770|Géographie|N|Quelle île française des Antilles a pour chef-lieu Fort-de-France ?|La Martinique|La Guadeloupe|Saint-Martin|Marie-Galante|La montagne Pelée domine le nord de l'île.
+1771|Géographie|N|Dans quelle ville se trouve la porte de Brandebourg ?|À Berlin|À Munich|À Vienne|À Hambourg|Elle fut un symbole de la ville divisée.
+1772|Géographie|N|Dans quelle ville italienne se déroule l'histoire de Roméo et Juliette ?|À Vérone|À Padoue|À Mantoue|À Sienne|Les visiteurs y voient le célèbre balcon dit de Juliette.
+1773|Géographie|N|Quelle ville est le chef-lieu du département du Doubs ?|Besançon|Montbéliard|Lons-le-Saunier|Belfort|Victor Hugo y est né.
+1774|Géographie|N|Dans quel pays se trouve la ville de Porto ?|Le Portugal|L'Espagne|L'Italie|La Croatie|
+1775|Géographie|N|Dans quelle ville se trouve le Manneken-Pis ?|À Bruxelles|À Anvers|À Bruges|À Liège|Cette petite statue reçoit régulièrement des costumes.
+1776|Géographie|N|Quelle grande île charentaise, près de Marennes, est reliée au continent par un pont ?|L'île d'Oléron|Belle-Île|L'île d'Yeu|L'île de Groix|
+1777|Géographie|N|Quelle mer sépare la Grande-Bretagne de l'Irlande ?|La mer d'Irlande|La mer du Nord|La mer Celtique|La mer des Hébrides|L'île de Man se trouve au milieu.
+1778|Géographie|N|Dans quel pays se trouve le mont Rushmore et ses visages de présidents ?|Les États-Unis|Le Canada|Le Mexique|L'Australie|
+1779|Géographie|N|Comment s'appelle le célèbre monolithe rouge situé au cœur de l'Australie ?|Uluru|Le mont Augustus|Le Wave Rock|Les Olgas|On l'appelle aussi Ayers Rock.
+1780|Géographie|N|Quelle chaîne de montagnes sépare l'Italie de la Suisse ?|Les Alpes|Les Apennins|Les Carpates|Les Balkans|
+1781|Géographie|C|Quelle est la capitale du Malawi ?|Lilongwe|Blantyre|Lusaka|Harare|Blantyre est le grand centre économique du pays.
+1782|Géographie|C|Quelle est la capitale de la Slovaquie ?|Bratislava|Košice|Brno|Maribor|La ville est traversée par le Danube.
+1783|Géographie|C|Quel fleuve traverse Florence ?|L'Arno|Le Pô|L'Adige|La Piave|Le Ponte Vecchio l'enjambe.
+1784|Géographie|C|Quelle est la capitale de l'Azerbaïdjan ?|Bakou|Erevan|Tbilissi|Achgabat|La ville borde la mer Caspienne.
+1785|Géographie|C|Quel est le chef-lieu du département de la Corrèze ?|Tulle|Brive-la-Gaillarde|Ussel|Aurillac|La ville a donné son nom à un tissu léger.
+1786|Géographie|C|Quel détroit sépare la Tasmanie du continent australien ?|Le détroit de Bass|Le détroit de Torres|Le détroit de Cook|Le détroit de Magellan|Il mesure environ 240 km dans sa partie la plus étroite.
+1787|Géographie|C|Quelle est la capitale du Kirghizistan ?|Bichkek|Douchanbé|Achgabat|Almaty|La ville s'appelait Frounzé à l'époque soviétique.
+1788|Géographie|C|Quel est le point culminant du Japon ?|Le mont Fuji|Le mont Kita|Le mont Aso|Le mont Ontake|Il culmine à 3 776 mètres.
+1789|Géographie|C|Quelle est la capitale du Honduras ?|Tegucigalpa|Managua|San Salvador|San José|San Pedro Sula est l'autre grande ville du pays.
+1790|Géographie|C|Quel lac, partagé entre la Tanzanie, le Congo, le Burundi et la Zambie, est le plus profond d'Afrique ?|Le lac Tanganyika|Le lac Malawi|Le lac Turkana|Le lac Albert|Sa profondeur dépasse 1 400 mètres.
 
 # ==================== CULTURE GEEK ====================
 # ---------- CULTURE GEEK (lot 1) ----------
@@ -1709,3 +1895,34 @@
 1608|Culture geek|C|Quel système traduit les noms de domaine en adresses IP ?|Le DNS|Le DHCP|Le FTP|Le VPN|C'est une sorte d'annuaire d'Internet.
 1609|Culture geek|C|Quel écrivain a signé « Ubik » et « Le Maître du Haut Château » ?|Philip K. Dick|Arthur C. Clarke|Robert Heinlein|Clifford Simak|Plusieurs de ses récits ont été adaptés au cinéma.
 1610|Culture geek|C|Qui a imaginé la souris d'ordinateur dans les années 1960 ?|Douglas Engelbart|Alan Kay|Ivan Sutherland|Vannevar Bush|Son premier prototype était en bois.
+# ---------- CULTURE GEEK (lot 8) ----------
+1791|Culture geek|N|Dans quel jeu construit-on des lignes avec des jetons jaunes et rouges dans une grille verticale ?|Puissance 4|Othello|Le morpion|Mastermind|Il faut aligner quatre jetons pour gagner.
+1792|Culture geek|N|Quel super-héros est surnommé « le bolide écarlate » chez DC Comics ?|Flash|Green Lantern|Aquaman|Cyborg|Il court à une vitesse surhumaine.
+1793|Culture geek|N|Dans « Astérix », quel est le nom du druide qui prépare la potion magique ?|Panoramix|Assurancetourix|Abraracourcix|Cétautomatix|Il cueille le gui avec une serpe d'or.
+1794|Culture geek|N|Quel personnage de Nintendo, moustachu et vêtu de jaune et violet, est le rival avide de Mario ?|Wario|Waluigi|Toad|Bowser Jr.|Son nom joue sur le mot japonais « warui », qui veut dire mauvais.
+1795|Culture geek|N|Comment s'appelle le réseau mondial qui relie les ordinateurs entre eux ?|Internet|Intranet|Bluetooth|Ethernet|
+1796|Culture geek|N|Dans quel jeu vidéo de football avec des voitures marque-t-on des buts en propulsant un ballon géant ?|Rocket League|Mario Strikers|Destruction Derby|FIFA Street|Le jeu est sorti en 2015.
+1797|Culture geek|N|Quel héros sans membres apparents, créé par Michel Ancel, est la mascotte d'Ubisoft ?|Rayman|Globox|Ratchet|Banjo|Le premier jeu est sorti en 1995.
+1798|Culture geek|N|Dans « Le Seigneur des Anneaux », quelle créature répète « mon précieux » ?|Gollum|Saroumane|Sauron|Le Balrog|Il s'appelait autrefois Sméagol.
+1799|Culture geek|N|Quel est le nom de la princesse jedi, sœur jumelle de Luke Skywalker ?|Leia|Padmé|Rey|Ahsoka|Carrie Fisher l'a incarnée au cinéma.
+1800|Culture geek|N|Dans « Dragon Ball », combien de boules de cristal faut-il réunir pour invoquer Shenron ?|Sept|Cinq|Neuf|Douze|Une fois le vœu exaucé, elles se dispersent.
+1801|Culture geek|N|Quel jeu de société consiste à faire deviner un mot sans prononcer certains termes interdits ?|Taboo|Dixit|Code Names|Boggle|Les adversaires veillent au respect des interdits.
+1802|Culture geek|N|Quel accessoire porte-t-on sur la tête pour jouer en réalité virtuelle ?|Un casque VR|Une webcam|Un joystick|Un pédalier|
+1803|Culture geek|N|Dans quel jeu de cartes à collectionner capture-t-on des créatures avec des cartes d'énergie ?|Pokémon|Yu-Gi-Oh !|Lorcana|Digimon|
+1804|Culture geek|N|Dans « Astérix », comment s'appelle le barde dont le chant exaspère le village ?|Assurancetourix|Ordralfabétix|Agecanonix|Cétautomatix|
+1805|Culture geek|N|Comment appelle-t-on le programme malveillant qui chiffre les fichiers et réclame une rançon ?|Un rançongiciel|Un publiciel|Un espiogiciel|Un pare-feu|
+1806|Culture geek|N|Dans « Stranger Things », comment s'appelle la dimension parallèle inquiétante ?|Le Monde à l'envers|La Zone fantôme|Le Néant|La Matrice|
+1807|Culture geek|N|Dans « Les Schtroumpfs », comment s'appelle le sorcier qui veut les capturer ?|Gargamel|Azraël|Merlin|Raspoutine|Son chat s'appelle Azraël.
+1808|Culture geek|N|Dans « One Piece », quel est le métier que Sanji exerce à bord ?|Cuisinier|Navigateur|Médecin|Charpentier|Il se bat uniquement avec les jambes pour protéger ses mains.
+1809|Culture geek|N|Comment appelle-t-on une personne qui diffuse ses parties de jeu en direct sur internet ?|Un streameur|Un modérateur|Un testeur|Un développeur|
+1810|Culture geek|N|Dans « Harry Potter », quel professeur de potions porte une longue robe noire ?|Severus Rogue|Remus Lupin|Horace Flitwick|Gilderoy Lockhart|
+1811|Culture geek|C|Quelle autrice a écrit le cycle de fantasy « L'Assassin royal » ?|Robin Hobb|Ursula Le Guin|Anne McCaffrey|Marion Zimmer Bradley|C'est un nom de plume de Margaret Ogden.
+1812|Culture geek|C|Quel auteur a créé le Disque-monde, porté par quatre éléphants sur une tortue ?|Terry Pratchett|Neil Gaiman|Douglas Adams|Michael Moorcock|La série compte une quarantaine de romans.
+1813|Culture geek|C|Quel petit studio australien a créé le jeu « Hollow Knight » ?|Team Cherry|Moon Studios|Thatgamecompany|Supergiant Games|Le jeu est sorti en 2017.
+1814|Culture geek|C|En quelle année Nintendo a-t-il lancé la console Wii ?|2006|2004|2008|2010|Ses manettes détectaient les mouvements.
+1815|Culture geek|C|Dans la série de jeux « Portal », comment s'appelle l'intelligence artificielle qui tourmente l'héroïne ?|GLaDOS|SHODAN|Cortana|Skynet|Elle promet du gâteau à l'héroïne.
+1816|Culture geek|C|Quel studio finlandais a créé le jeu mobile Clash of Clans ?|Supercell|Rovio|Remedy|King|Le studio est basé à Helsinki.
+1817|Culture geek|C|Qui a dessiné le manga « Akira » ?|Katsuhiro Otomo|Masamune Shirow|Leiji Matsumoto|Go Nagai|Il a aussi réalisé le film d'animation tiré du manga.
+1818|Culture geek|C|Comment s'appelle le système d'exploitation mobile d'Apple ?|iOS|macOS|watchOS|tvOS|Il équipe l'iPhone depuis 2007.
+1819|Culture geek|C|Quel développeur suédois, surnommé « Notch », a créé Minecraft ?|Markus Persson|Jens Bergensten|Daniel Ek|Niklas Zennström|Il a vendu son studio à Microsoft en 2014.
+1820|Culture geek|C|Comment s'appelle le personnage principal de la série de jeux « Half-Life » ?|Gordon Freeman|Master Chief|Duke Nukem|Isaac Clarke|C'est un physicien armé d'un célèbre pied-de-biche.
