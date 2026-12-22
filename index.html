@@ -517,7 +517,7 @@ function showHome(){
   var pc=playableCats();
   var warn = (BAD_LINES? '<p class="err">'+BAD_LINES+(BAD_LINES>1?' lignes':' ligne')+' de '+QUESTIONS_FILE+(BAD_LINES>1?' ignorées':' ignorée')+' (format incorrect).</p>':'')+
              (pc.length<CATS.length?'<p class="err">'+(CATS.length-pc.length>1?'Thèmes':'Thème')+' sans question : '+CATS.filter(function(c){return pc.indexOf(c)<0;}).map(function(c){return c.label;}).join(', ')+'.</p>':'');
-  screen.innerHTML='<h1>🧀 QuiQueQuoi</h1><p class="sub">Le jeu de culture générale pour la route</p>'+
+  screen.innerHTML='<h1><span id="secret" style="display:inline-block;touch-action:manipulation;user-select:none;-webkit-user-select:none">🧀</span> QuiQueQuoi</h1><p class="sub">Le jeu de culture générale pour la route</p>'+
     '<div class="card">'+btns+
     '<h2 style="margin-top:'+(btns?'18px':'0')+'">Équipes</h2>'+
     '<div class="stepper"><button type="button" id="minus" aria-label="Une équipe de moins">−</button>'+
@@ -747,6 +747,20 @@ renderSnd();
 resetBtn.addEventListener('click',function(){
   if(G && !G.over && !confirm('Abandonner la partie en cours ?')) return;
   clearSave(); G=null; renderBoard(); showHome();
+});
+
+/* ===== Fonction cachée : 5 appuis de suite sur le 🧀 de l'accueil effacent les données du jeu ===== */
+var appuis=0, dernierAppui=0;
+document.addEventListener('click',function(e){
+  if(e.target.id!=='secret'){ appuis=0; return; }
+  var t=Date.now();
+  appuis = t-dernierAppui<1000 ? appuis+1 : 1;   // plus d'1 s entre deux appuis : on recommence
+  dernierAppui=t;
+  if(appuis<5) return;
+  appuis=0;
+  [SAVE_KEY,SND_KEY,ASKED_KEY].forEach(function(k){try{localStorage.removeItem(k);}catch(err){}});
+  G=null; posees={}; soundOn=true; renderSnd(); showHome();
+  alert('🧀 Données du jeu effacées !');
 });
 
 /* ===== Démarrage ===== */
