@@ -2,7 +2,7 @@
 # NUMÉRO | THÈME | NIVEAU | Question | Bonne réponse | Mauvaise 1 | Mauvaise 2 | Mauvaise 3 | Explication (facultative)
 # NUMÉRO : unique, à ne pas réutiliser ni renuméroter. Nouvelle question = plus grand numéro + 1.
 #
-# THÈME : Sport, Cinéma, Sciences, Nature, Histoire, Géographie, Culture geek ou Mythologie et religion
+# THÈME : Sport, Cinéma, Sciences, Nature, Histoire, Géographie, Culture geek ou Croyances
 # NIVEAU : N = question normale (les 2 premières du tour), C = question camembert (la 3e)
 # Ne pas utiliser le caractère | dans le texte. Les lignes qui commencent par # sont ignorées.
 # Le jeu mélange l'ordre des réponses : la bonne réponse se met toujours en premier ici.
@@ -2794,383 +2794,383 @@
 2658|Culture geek|C|Quel programme de DeepMind prédit la forme en 3D des protéines ?|AlphaFold|AlphaZero|AlphaStar|AlphaCode|Il a valu un Nobel de chimie en 2024.
 2659|Culture geek|C|Qui est le directeur général d'OpenAI associé au lancement de ChatGPT ?|Sam Altman|Dario Amodei|Sundar Pichai|Satya Nadella|Il a brièvement été écarté de son poste en 2023.
 2660|Culture geek|C|Quel fondeur de Taïwan fabrique une grande part des puces les plus avancées ?|TSMC|Foxconn|MediaTek|ASUS|Ses usines principales sont à Taïwan.
-2661|Mythologie et religion|N|Qui est le dieu grec de la mer ?|Poséidon|Hadès|Arès|Apollon|
-2662|Mythologie et religion|N|Qui règne sur les Enfers chez les Grecs ?|Hadès|Poséidon|Hermès|Cronos|
-2663|Mythologie et religion|N|Quelle déesse grecque incarne la sagesse et protège une grande cité à son nom ?|Athéna|Héra|Artémis|Déméter|
-2664|Mythologie et religion|N|Quelle est l'épouse de Zeus ?|Héra|Athéna|Aphrodite|Hestia|
-2665|Mythologie et religion|N|Quelle est la déesse grecque de l'amour et de la beauté ?|Aphrodite|Artémis|Athéna|Perséphone|
-2666|Mythologie et religion|N|Quel est le dieu grec de la guerre brutale ?|Arès|Apollon|Héphaïstos|Dionysos|
-2667|Mythologie et religion|N|Quel dieu grec forge les armes des dieux ?|Héphaïstos|Arès|Hermès|Éole|
-2668|Mythologie et religion|N|Quel est le dieu grec du vin ?|Dionysos|Apollon|Pan|Morphée|
-2669|Mythologie et religion|N|Quelle déesse grecque de la chasse est la sœur jumelle d'Apollon ?|Artémis|Athéna|Déméter|Niké|
-2670|Mythologie et religion|N|Quel messager des dieux grecs porte des sandales ailées ?|Hermès|Apollon|Éros|Arès|
-2671|Mythologie et religion|N|Quelle déesse grecque veille sur les moissons ?|Déméter|Hestia|Héra|Rhéa|
-2672|Mythologie et religion|N|Comment s'appelle la montagne où résident les dieux grecs ?|L'Olympe|Le Parnasse|L'Etna|L'Ida|
-2673|Mythologie et religion|N|Quel héros grec a accompli douze travaux ?|Héraclès|Thésée|Persée|Jason|
-2674|Mythologie et religion|N|Quel héros grec a tué le Minotaure ?|Thésée|Persée|Achille|Ulysse|
-2675|Mythologie et religion|N|Quel héros a tranché la tête de Méduse ?|Persée|Héraclès|Bellérophon|Orphée|
-2676|Mythologie et religion|N|Quel était le seul point faible d'Achille ?|Son talon|Son épaule|Son œil|Son genou|
-2677|Mythologie et religion|N|Comment s'appelle le monstre à corps d'homme et tête de taureau ?|Le Minotaure|Le Centaure|Le Cyclope|Le Satyre|
-2678|Mythologie et religion|N|Quel cheval ailé est né du sang de Méduse ?|Pégase|Bucéphale|Sleipnir|Arion|
-2679|Mythologie et religion|N|Comment appelle-t-on les créatures mi-homme, mi-cheval ?|Les centaures|Les satyres|Les tritons|Les harpies|
-2680|Mythologie et religion|N|Comment appelle-t-on les géants qui n'ont qu'un œil ?|Les cyclopes|Les titans|Les ogres|Les géants aux cent bras|
-2681|Mythologie et religion|N|Qui ouvre la boîte qui libère les maux sur le monde ?|Pandore|Hélène|Médée|Circé|
-2682|Mythologie et religion|N|Qui a volé le feu aux dieux pour le donner aux hommes ?|Prométhée|Atlas|Sisyphe|Tantale|
-2683|Mythologie et religion|N|Quel personnage est condamné à pousser un rocher sans fin ?|Sisyphe|Tantale|Ixion|Atlas|
-2684|Mythologie et religion|N|Quel titan porte la voûte du ciel sur ses épaules ?|Atlas|Cronos|Hypérion|Prométhée|
-2685|Mythologie et religion|N|Qui tombe dans la mer après avoir volé trop près du Soleil ?|Icare|Dédale|Phaéton|Persée|
-2686|Mythologie et religion|N|Qui a construit le Labyrinthe de Crète ?|Dédale|Minos|Icare|Héphaïstos|
-2687|Mythologie et religion|N|Quel roi changeait en or tout ce qu'il touchait ?|Midas|Crésus|Minos|Priam|
-2688|Mythologie et religion|N|Quel jeune homme est tombé amoureux de son propre reflet ?|Narcisse|Adonis|Pâris|Hyacinthe|
-2689|Mythologie et religion|N|Quel chien à trois têtes garde les Enfers ?|Cerbère|Orthros|Argos|Fenrir|
-2690|Mythologie et religion|N|Qui fait traverser le fleuve des morts aux âmes dans sa barque ?|Charon|Hermès|Minos|Thanatos|
-2691|Mythologie et religion|N|Quel héros met dix ans à rentrer à Ithaque ?|Ulysse|Énée|Ajax|Ménélas|
-2692|Mythologie et religion|N|Qui attend fidèlement Ulysse en tissant et en défaisant sa toile ?|Pénélope|Calypso|Nausicaa|Andromaque|
-2693|Mythologie et religion|N|Quel prince troyen enlève Hélène ?|Pâris|Hector|Énée|Priam|
-2694|Mythologie et religion|N|Quel héros est parti chercher la Toison d'or ?|Jason|Persée|Thésée|Orphée|
-2695|Mythologie et religion|N|Comment s'appelle le navire des compagnons de Jason ?|L'Argo|La Pinta|Le Nautilus|L'Arche|
-2696|Mythologie et religion|N|Quel musicien descend aux Enfers chercher Eurydice ?|Orphée|Apollon|Pan|Amphion|
-2697|Mythologie et religion|N|Quel monstre à plusieurs têtes repoussantes Héraclès affronte-t-il à Lerne ?|L'Hydre|La Chimère|Le Python|La Gorgone|
-2698|Mythologie et religion|N|Quelles créatures mi-femmes attirent les marins par leur chant ?|Les sirènes|Les Érinyes|Les Grées|Les Parques|
-2699|Mythologie et religion|N|Quel être mythique posait des énigmes aux voyageurs devant Thèbes ?|Le Sphinx|La Chimère|Le Griffon|La Gorgone|
-2700|Mythologie et religion|N|Quel est le nom romain de Zeus ?|Jupiter|Saturne|Mars|Vulcain|
-2701|Mythologie et religion|N|Quel est le nom romain de Poséidon ?|Neptune|Pluton|Mercure|Janus|
-2702|Mythologie et religion|N|Quelle est l'équivalente romaine d'Aphrodite ?|Vénus|Junon|Minerve|Diane|
-2703|Mythologie et religion|N|Quelle est l'équivalente romaine d'Athéna ?|Minerve|Vesta|Cérès|Junon|
-2704|Mythologie et religion|N|Quelle est l'équivalente romaine d'Artémis ?|Diane|Vénus|Flore|Minerve|
-2705|Mythologie et religion|N|Quel dieu romain à deux visages a donné son nom au mois de janvier ?|Janus|Mars|Saturne|Faunus|
-2706|Mythologie et religion|N|Quels jumeaux auraient été allaités par une louve ?|Romulus et Rémus|Castor et Pollux|Apollon et Artémis|Étéocle et Polynice|
-2707|Mythologie et religion|N|Quel dieu romain de l'amour est représenté avec un arc ?|Cupidon|Bacchus|Vulcain|Mercure|
-2708|Mythologie et religion|N|Comment appelle-t-on les prêtresses romaines qui gardaient le feu sacré ?|Les vestales|Les pythies|Les sibylles|Les ménades|
-2709|Mythologie et religion|N|Quel dieu égyptien du Soleil porte un disque solaire et traverse le ciel en barque ?|Rê|Geb|Thot|Sobek|
-2710|Mythologie et religion|N|Quel dieu égyptien à tête de chacal est lié à l'embaumement ?|Anubis|Horus|Seth|Khnoum|
-2711|Mythologie et religion|N|Quel dieu égyptien est représenté avec une tête de faucon ?|Horus|Anubis|Thot|Ptah|
-2712|Mythologie et religion|N|Quelle déesse égyptienne est l'épouse d'Osiris ?|Isis|Hathor|Bastet|Nout|
-2713|Mythologie et religion|N|Quel dieu égyptien règne sur le monde des morts ?|Osiris|Amon|Shou|Geb|
-2714|Mythologie et religion|N|Quelle déesse égyptienne est représentée avec une tête de chat ?|Bastet|Maât|Isis|Nephtys|
-2715|Mythologie et religion|N|Quel dieu égyptien assassine son frère Osiris ?|Seth|Horus|Anubis|Thot|
-2716|Mythologie et religion|N|Quel dieu égyptien à tête d'ibis est lié à l'écriture ?|Thot|Sobek|Khépri|Min|
-2717|Mythologie et religion|N|Quel insecte était un symbole de renaissance en Égypte antique ?|Le scarabée|La libellule|La fourmi|La mouche|
-2718|Mythologie et religion|N|Comment s'appelle la croix à boucle symbole de vie en Égypte ?|L'ankh|Le djed|L'ouas|Le triskèle|
-2719|Mythologie et religion|N|Qui est le père des dieux et le chef d'Asgard dans la mythologie nordique ?|Odin|Loki|Baldr|Heimdall|
-2720|Mythologie et religion|N|Quelle arme manie le dieu Thor ?|Un marteau|Une lance|Une hache|Un trident|
-2721|Mythologie et religion|N|Comment s'appelle l'arbre qui relie les mondes chez les Nordiques ?|Yggdrasil|Bifrost|Midgard|Gjallarhorn|
-2722|Mythologie et religion|N|Comment s'appelle le grand hall des guerriers morts au combat chez les Nordiques ?|Le Valhalla|Helheim|Le Niflheim|Vanaheim|
-2723|Mythologie et religion|N|Comment appelle-t-on les guerrières qui choisissent les morts au combat ?|Les Valkyries|Les Nornes|Les Amazones|Les banshees|
-2724|Mythologie et religion|N|Quel loup géant est le fils de Loki ?|Fenrir|Sköll|Garm|Geri|
-2725|Mythologie et religion|N|Comment s'appelle la fin du monde dans la mythologie nordique ?|Le Ragnarök|L'Edda|Le Jötunheim|Le Mimir|
-2726|Mythologie et religion|N|Quel pont arc-en-ciel mène à Asgard ?|Bifrost|Gjöll|Yggdrasil|Glitnir|
-2727|Mythologie et religion|N|Quel est le livre sacré de l'islam ?|Le Coran|La Torah|Les Védas|La Bible|
-2728|Mythologie et religion|N|Quel est le texte fondamental du judaïsme, qui réunit cinq livres ?|La Torah|Le Coran|L'Avesta|Le Tripitaka|
-2729|Mythologie et religion|N|Comment s'appelle le lieu de culte musulman ?|La mosquée|La synagogue|La pagode|La cathédrale|
-2730|Mythologie et religion|N|Comment s'appelle le lieu de culte juif ?|La synagogue|La mosquée|Le gurdwara|La basilique|
-2731|Mythologie et religion|N|Comment appelle-t-on le responsable religieux d'une communauté juive ?|Le rabbin|L'imam|Le pasteur|Le lama|
-2732|Mythologie et religion|N|Qui dirige la prière dans une mosquée ?|L'imam|Le muezzin|Le calife|Le rabbin|
-2733|Mythologie et religion|N|Qui lance l'appel à la prière dans l'islam ?|Le muezzin|Le mufti|Le cadi|Le vizir|
-2734|Mythologie et religion|N|Quelle tour d'une mosquée sert traditionnellement à l'appel à la prière ?|Le minaret|Le mihrab|Le minbar|Le clocher|
-2735|Mythologie et religion|N|Comment s'appelle le mois de jeûne des musulmans ?|Le ramadan|Le mouharram|Le chaoual|Le hajj|
-2736|Mythologie et religion|N|Vers quelle ville les musulmans se tournent-ils pour prier ?|La Mecque|Médine|Jérusalem|Le Caire|
-2737|Mythologie et religion|N|Comment s'appelle le pèlerinage à La Mecque ?|Le hajj|La zakat|La salat|La chahada|
-2738|Mythologie et religion|N|Quel édifice cubique se trouve au centre de la grande mosquée de La Mecque ?|La Kaaba|Le Dôme du Rocher|L'Alhambra|Le mihrab|
-2739|Mythologie et religion|N|Dans la tradition musulmane, quel prophète a reçu la révélation du Coran ?|Mahomet|Moïse|Abraham|Jésus|
-2740|Mythologie et religion|N|Combien de piliers compte l'islam sunnite ?|Cinq|Trois|Sept|Dix|
-2741|Mythologie et religion|N|Quelle fête marque la fin du ramadan ?|L'Aïd el-Fitr|L'Aïd el-Adha|L'Achoura|Le Mawlid|
-2742|Mythologie et religion|N|Comment s'appelle le repos hebdomadaire du judaïsme ?|Le shabbat|Le kippour|Le seder|Le pourim|
-2743|Mythologie et religion|N|Quelle calotte portent de nombreux hommes juifs ?|La kippa|Le talit|Le turban|La chéchia|
-2744|Mythologie et religion|N|Quel chandelier à sept branches est un symbole du judaïsme ?|La menorah|La mezouza|Le shofar|Le talit|
-2745|Mythologie et religion|N|Quelle fête juive des Lumières dure huit jours ?|Hanoucca|Pessah|Souccot|Pourim|
-2746|Mythologie et religion|N|Quelle fête juive commémore la sortie d'Égypte ?|Pessah|Hanoucca|Roch Hachana|Chavouot|
-2747|Mythologie et religion|N|Comment s'appelle le jour du Grand Pardon dans le judaïsme ?|Yom Kippour|Roch Hachana|Pourim|Souccot|
-2748|Mythologie et religion|N|Que célèbrent les chrétiens à Noël ?|La naissance de Jésus|La résurrection de Jésus|Le baptême de Jésus|La venue des rois mages|
-2749|Mythologie et religion|N|Quelle fête chrétienne célèbre la résurrection de Jésus ?|Pâques|La Pentecôte|L'Ascension|La Toussaint|
-2750|Mythologie et religion|N|Dans quelle ville Jésus est-il né selon les Évangiles ?|Bethléem|Nazareth|Jérusalem|Capharnaüm|
-2751|Mythologie et religion|N|Comment s'appelle la mère de Jésus ?|Marie|Marthe|Élisabeth|Anne|
-2752|Mythologie et religion|N|Qui trahit Jésus pour trente pièces d'argent dans les Évangiles ?|Judas|Pierre|Thomas|Barabbas|
-2753|Mythologie et religion|N|Combien d'apôtres Jésus choisit-il selon les Évangiles ?|12|7|10|14|
-2754|Mythologie et religion|N|Quel repas Jésus partage-t-il avec ses apôtres avant son arrestation ?|La Cène|Les noces de Cana|La Pâque de Béthanie|L'agape|
-2755|Mythologie et religion|N|Qui est le chef de l'Église catholique ?|Le pape|Le patriarche|L'archevêque de Paris|Le doyen|
-2756|Mythologie et religion|N|Dans quel petit État réside le pape ?|Le Vatican|Saint-Marin|Monaco|Malte|
-2757|Mythologie et religion|N|Comment s'appelle l'assemblée des cardinaux qui élit un pape ?|Le conclave|Le synode|Le concile|Le chapitre|
-2758|Mythologie et religion|N|De quelle couleur est la fumée qui annonce l'élection d'un pape ?|Blanche|Noire|Rouge|Jaune|
-2759|Mythologie et religion|N|Quel récipient sert à verser l'eau lors d'un baptême catholique ?|Les fonts baptismaux|Le ciboire|L'encensoir|Le tabernacle|
-2760|Mythologie et religion|N|Selon la Genèse, qui est le premier homme ?|Adam|Noé|Abel|Seth|
-2761|Mythologie et religion|N|Selon la Genèse, qui est la première femme ?|Ève|Sara|Rébecca|Rachel|
-2762|Mythologie et religion|N|Comment s'appelle le jardin où vivent Adam et Ève ?|L'Éden|Gethsémani|Canaan|Babel|
-2763|Mythologie et religion|N|Dans la Bible, qui construit une arche avant le Déluge ?|Noé|Moïse|Abraham|Jonas|
-2764|Mythologie et religion|N|Quel oiseau revient vers l'arche avec un rameau d'olivier ?|La colombe|Le corbeau|L'aigle|La cigogne|
-2765|Mythologie et religion|N|Dans la Bible, qui reçoit les Dix Commandements ?|Moïse|Aaron|David|Salomon|
-2766|Mythologie et religion|N|Dans la Bible, qui affronte le géant Goliath ?|David|Samson|Saül|Josué|
-2767|Mythologie et religion|N|Quel personnage biblique tire sa force de sa chevelure ?|Samson|Absalom|Gédéon|Élie|
-2768|Mythologie et religion|N|Quel prophète est avalé par un grand poisson dans la Bible ?|Jonas|Daniel|Élisée|Isaïe|
-2769|Mythologie et religion|N|Quel roi biblique est réputé pour sa sagesse ?|Salomon|Saül|Hérode|Achab|
-2770|Mythologie et religion|N|Comment s'appellent les deux fils d'Adam dont l'un tue l'autre ?|Caïn et Abel|Ésaü et Jacob|Isaac et Ismaël|Sem et Cham|
-2771|Mythologie et religion|N|Quelle tour inachevée explique la diversité des langues dans la Bible ?|La tour de Babel|La tour de David|La tour de Siloé|La tour d'ivoire|
-2772|Mythologie et religion|N|Quel fondateur du bouddhisme est appelé « l'Éveillé » ?|Siddhartha Gautama|Confucius|Lao-tseu|Mahavira|
-2773|Mythologie et religion|N|Sous quel arbre le Bouddha aurait-il atteint l'Éveil ?|Un figuier|Un cèdre|Un olivier|Un bambou|
-2774|Mythologie et religion|N|Comment appelle-t-on l'état de libération visé par le bouddhisme ?|Le nirvana|Le karma|Le mantra|Le yoga|
-2775|Mythologie et religion|N|Quel chef spirituel tibétain vit en exil en Inde depuis 1959 ?|Le dalaï-lama|Le panchen-lama|Le karmapa|Le mikado|
-2776|Mythologie et religion|N|Quel dieu hindou a une tête d'éléphant ?|Ganesh|Hanuman|Vishnou|Indra|
-2777|Mythologie et religion|N|Quel dieu hindou est appelé le destructeur dans la Trimurti ?|Shiva|Brahma|Vishnou|Agni|
-2778|Mythologie et religion|N|Quel dieu hindou est le créateur dans la Trimurti ?|Brahma|Shiva|Krishna|Ganesh|
-2779|Mythologie et religion|N|Quel dieu hindou est le préservateur du monde ?|Vishnou|Shiva|Brahma|Varuna|
-2780|Mythologie et religion|N|Quel fleuve est particulièrement sacré pour les hindous ?|Le Gange|L'Indus|Le Mékong|Le Brahmapoutre|
-2781|Mythologie et religion|N|Comment s'appelle la fête hindoue des lumières ?|Diwali|Holi|Navaratri|Pongal|
-2782|Mythologie et religion|N|Lors de quelle fête hindoue se jette-t-on des poudres colorées ?|Holi|Diwali|Dussehra|Onam|
-2783|Mythologie et religion|N|Quel animal est particulièrement respecté dans l'hindouisme ?|La vache|Le cheval|Le chameau|Le chien|
-2784|Mythologie et religion|N|Comment appelle-t-on la loi des actes et de leurs conséquences dans les religions indiennes ?|Le karma|Le dharma|Le moksha|Le samsara|
-2785|Mythologie et religion|N|Dans quelle religion porte-t-on traditionnellement le turban et le bracelet de fer ?|Le sikhisme|Le shintoïsme|Le taoïsme|Le zoroastrisme|
-2786|Mythologie et religion|N|Quelle religion traditionnelle du Japon honore les kami ?|Le shintoïsme|Le taoïsme|Le jaïnisme|Le confucianisme|
-2787|Mythologie et religion|N|Quel portail marque l'entrée d'un sanctuaire shinto ?|Le torii|La pagode|Le stupa|Le paifang|
-2788|Mythologie et religion|N|Quel symbole représente le Yin et le Yang dans la pensée chinoise ?|Le taijitu|Le mandala|Le triskèle|Le mon|
-2789|Mythologie et religion|N|Quel titan est le père de Zeus ?|Cronos|Ouranos|Éole|Océan|
-2790|Mythologie et religion|N|Quel dieu grec du vent donne des outres à Ulysse ?|Éole|Borée|Zéphyr|Hélios|
-2791|Mythologie et religion|N|Quel est le dieu grec de l'amour, souvent représenté enfant ?|Éros|Hypnos|Thanatos|Hermès|
-2792|Mythologie et religion|N|Quel dieu grec des bergers a des pattes de bouc et joue de la flûte ?|Pan|Apollon|Arès|Hélios|
-2793|Mythologie et religion|N|Combien de Muses compte la mythologie grecque ?|9|3|7|12|
-2794|Mythologie et religion|N|Comment s'appellent les trois divinités grecques qui filent le destin ?|Les Moires|Les Muses|Les Grâces|Les Érinyes|
-2795|Mythologie et religion|N|Quel fruit Perséphone mange-t-elle aux Enfers ?|La grenade|La pomme|La figue|Le coing|
-2796|Mythologie et religion|N|Quel oiseau est associé à la déesse Héra ?|Le paon|L'aigle|La chouette|La colombe|
-2797|Mythologie et religion|N|Quel arbre Athéna offre-t-elle à la cité d'Athènes ?|L'olivier|Le laurier|Le chêne|Le figuier|
-2798|Mythologie et religion|N|Quelle arme à trois pointes tient Poséidon ?|Le trident|Le foudre|La faux|Le caducée|
-2799|Mythologie et religion|N|Quelle arme Zeus lance-t-il du ciel ?|La foudre|Le trident|La lance|La massue|
-2800|Mythologie et religion|N|Quel instrument à cordes est associé à Apollon ?|La lyre|La flûte de Pan|Le tambourin|La trompette|
-2801|Mythologie et religion|N|Quel héros dompte Pégase pour combattre la Chimère ?|Bellérophon|Persée|Héraclès|Thésée|
-2802|Mythologie et religion|N|Quelle femme donne à Thésée le fil pour sortir du Labyrinthe ?|Ariane|Phèdre|Médée|Pénélope|
-2803|Mythologie et religion|N|Quelle magicienne change les compagnons d'Ulysse en porcs ?|Circé|Calypso|Médée|Hécate|
-2804|Mythologie et religion|N|Comment s'appelle le cyclope aveuglé par Ulysse ?|Polyphème|Argos|Brontès|Antée|
-2805|Mythologie et religion|N|Quel héros troyen est le fils aîné du roi Priam ?|Hector|Pâris|Énée|Patrocle|
-2806|Mythologie et religion|N|Quel guerrier grec est le grand ami d'Achille ?|Patrocle|Ajax|Diomède|Nestor|
-2807|Mythologie et religion|N|Qui est le héros de l'Énéide, parti de Troie vers l'Italie ?|Énée|Hector|Romulus|Ulysse|
-2808|Mythologie et religion|N|Quel héros tue son père et épouse sa mère sans le savoir ?|Œdipe|Oreste|Jason|Créon|
-2809|Mythologie et religion|N|Quelle princesse Persée sauve-t-il d'un monstre marin ?|Andromède|Cassandre|Iphigénie|Europe|
-2810|Mythologie et religion|N|En quel animal Zeus se change-t-il pour enlever Europe ?|Un taureau|Un cygne|Un aigle|Un cheval|
-2811|Mythologie et religion|N|Quelle prophétesse troyenne n'est jamais crue ?|Cassandre|Hécube|Andromaque|Hélène|
-2812|Mythologie et religion|N|Quel est le nom romain d'Arès ?|Mars|Vulcain|Mercure|Saturne|
-2813|Mythologie et religion|N|Quel est le nom romain d'Hermès ?|Mercure|Apollon|Bacchus|Janus|
-2814|Mythologie et religion|N|Quel est le nom romain de Dionysos ?|Bacchus|Faunus|Silvain|Vulcain|
-2815|Mythologie et religion|N|Quel est le nom romain d'Héphaïstos ?|Vulcain|Mars|Saturne|Pluton|
-2816|Mythologie et religion|N|Quel est le nom romain de Déméter ?|Cérès|Flore|Vesta|Pomone|
-2817|Mythologie et religion|N|Quel est le nom romain d'Héra ?|Junon|Minerve|Diane|Vesta|
-2818|Mythologie et religion|N|Quel est le nom romain d'Héraclès ?|Hercule|Ajax|Mars|Atlas|
-2819|Mythologie et religion|N|Quelle déesse nordique est liée à l'amour et roule dans un char tiré par des chats ?|Freyja|Hel|Sif|Idunn|
-2820|Mythologie et religion|N|Quelle est l'épouse d'Odin ?|Frigg|Freyja|Sif|Skadi|
-2821|Mythologie et religion|N|Combien de pattes a Sleipnir, le cheval d'Odin ?|8|4|6|12|
-2822|Mythologie et religion|N|Quels oiseaux informent Odin de ce qui se passe dans le monde ?|Deux corbeaux|Deux aigles|Deux cygnes|Deux faucons|
-2823|Mythologie et religion|N|Quel organe Odin sacrifie-t-il pour obtenir la sagesse ?|Un œil|Une main|Une oreille|La langue|
-2824|Mythologie et religion|N|Comment s'appelle la lance d'Odin ?|Gungnir|Mjöllnir|Excalibur|Tyrfing|
-2825|Mythologie et religion|N|Comment s'appelle le monde des hommes chez les Nordiques ?|Midgard|Asgard|Jötunheim|Alfheim|
-2826|Mythologie et religion|N|Quelle légendaire épée le roi Arthur porte-t-il ?|Excalibur|Durandal|Joyeuse|Gram|
-2827|Mythologie et religion|N|Quel magicien conseille le roi Arthur ?|Merlin|Mordred|Perceval|Uther|
-2828|Mythologie et religion|N|Autour de quel meuble se réunissent les chevaliers du roi Arthur ?|Une table ronde|Un trône d'or|Un autel de pierre|Un coffre sacré|
-2829|Mythologie et religion|N|Quel objet sacré les chevaliers de la légende arthurienne recherchent-ils ?|Le Graal|La Toison d'or|L'Arche d'alliance|La pierre philosophale|
-2830|Mythologie et religion|N|Quelle est l'épouse du roi Arthur ?|Guenièvre|Iseult|Morgane|Viviane|
-2831|Mythologie et religion|N|Quel chevalier aime la reine Guenièvre ?|Lancelot|Gauvain|Tristan|Keu|
-2832|Mythologie et religion|N|Quelle fée est la demi-sœur d'Arthur ?|Morgane|Viviane|Mélusine|Carabosse|
-2833|Mythologie et religion|N|Qui est l'amant d'Iseult ?|Tristan|Lancelot|Roland|Yvain|
-2834|Mythologie et religion|N|Comment appelait-on les prêtres des Gaulois ?|Les druides|Les bardes|Les augures|Les chamanes|
-2835|Mythologie et religion|N|Quelle plante les druides cueillaient-ils sur les chênes, selon Pline ?|Le gui|Le houx|Le lierre|La verveine|
-2836|Mythologie et religion|N|Quel oiseau légendaire renaît de ses cendres ?|Le phénix|Le griffon|Le rokh|Le basilic|
-2837|Mythologie et religion|N|Quel animal fabuleux porte une corne unique au front ?|La licorne|La chimère|Le griffon|La manticore|
-2838|Mythologie et religion|N|Quelle créature associe un corps de lion à une tête d'aigle ?|Le griffon|Le sphinx|La chimère|L'hippogriffe|
-2839|Mythologie et religion|N|Quelle créature nordique géante vit dans la mer et entoure les navires de ses bras ?|Le kraken|Le léviathan|Le basilic|La tarasque|
-2840|Mythologie et religion|N|Comment s'appelle le géant d'argile de la tradition juive ?|Le golem|Le djinn|Le troll|Le titan|
-2841|Mythologie et religion|N|Comment appelle-t-on les esprits nés du feu dans les traditions arabes et l'islam ?|Les djinns|Les elfes|Les kappas|Les lutins|
-2842|Mythologie et religion|N|Quel dieu aztèque est représenté en serpent à plumes ?|Quetzalcoatl|Tlaloc|Huitzilopochtli|Xipe Totec|
-2843|Mythologie et religion|N|Quel dieu aztèque est celui de la pluie ?|Tlaloc|Quetzalcoatl|Tezcatlipoca|Mictlantecuhtli|
-2844|Mythologie et religion|N|Qui est le dieu du Soleil chez les Incas ?|Inti|Viracocha|Supay|Illapa|
-2845|Mythologie et religion|N|Quelle déesse japonaise du Soleil est honorée à Ise ?|Amaterasu|Izanami|Benzaiten|Inari|
-2846|Mythologie et religion|N|Quelle épopée de Mésopotamie raconte un roi d'Uruk en quête d'immortalité ?|L'épopée de Gilgamesh|Le Mahabharata|Le Kalevala|Le Popol Vuh|
-2847|Mythologie et religion|N|Comment s'appelle le singe divin compagnon de Rama ?|Hanuman|Sugriva|Ganesh|Garuda|
-2848|Mythologie et religion|N|Comment s'appelle la monture de Vishnou, mi-homme mi-oiseau ?|Garuda|Nandi|Airavata|Makara|
-2849|Mythologie et religion|N|Quelle partie de la Bible contient les quatre Évangiles ?|Le Nouveau Testament|L'Ancien Testament|Le Talmud|Le Zohar|
-2850|Mythologie et religion|N|Lequel de ces noms est celui d'un évangéliste ?|Luc|Paul|Pierre|Étienne|
-2851|Mythologie et religion|N|À qui Jésus confie-t-il les clés selon les Évangiles ?|Pierre|Jean|André|Matthieu|
-2852|Mythologie et religion|N|Quel apôtre doute de la résurrection avant de voir Jésus ?|Thomas|Philippe|Jacques|Barthélemy|
-2853|Mythologie et religion|N|Qui baptise Jésus dans le Jourdain ?|Jean le Baptiste|Pierre|Joseph|Siméon|
-2854|Mythologie et religion|N|Quel gouverneur romain juge Jésus ?|Ponce Pilate|Hérode|Caïphe|Tibère|
-2855|Mythologie et religion|N|Combien de rois mages la tradition compte-t-elle ?|3|2|4|7|
-2856|Mythologie et religion|N|Quel jour les chrétiens commémorent-ils la crucifixion ?|Le Vendredi saint|Le Jeudi saint|Le lundi de Pâques|Le mercredi des Cendres|
-2857|Mythologie et religion|N|Quelle période de quarante jours précède Pâques ?|Le carême|L'avent|La Pentecôte|L'octave|
-2858|Mythologie et religion|N|Quelle période précède Noël dans le calendrier chrétien ?|L'avent|Le carême|L'Épiphanie|La Chandeleur|
-2859|Mythologie et religion|N|Quelle fête chrétienne célèbre la venue des mages ?|L'Épiphanie|La Toussaint|L'Assomption|La Pentecôte|
-2860|Mythologie et religion|N|Quelle fête catholique est célébrée le 15 août ?|L'Assomption|L'Ascension|La Toussaint|L'Annonciation|
-2861|Mythologie et religion|N|Quelle fête chrétienne tombe le 1er novembre ?|La Toussaint|La Chandeleur|L'Assomption|La Trinité|
-2862|Mythologie et religion|N|Comment appelle-t-on le ministre du culte protestant ?|Le pasteur|Le curé|Le pope|Le diacre|
-2863|Mythologie et religion|N|Comment s'appelle la grande église siège d'un évêque ?|La cathédrale|La chapelle|L'abbatiale|La collégiale|
-2864|Mythologie et religion|N|Comment appelle-t-on le lieu où vivent des moines ?|Un monastère|Un presbytère|Un baptistère|Un oratoire|
-2865|Mythologie et religion|N|Quel saint est associé aux animaux et à la ville d'Assise ?|Saint François|Saint Antoine|Saint Dominique|Saint Benoît|
-2866|Mythologie et religion|N|Quel saint aurait partagé son manteau avec un pauvre ?|Saint Martin|Saint Georges|Saint Nicolas|Saint Éloi|
-2867|Mythologie et religion|N|Quel saint est représenté terrassant un dragon ?|Saint Georges|Saint Martin|Saint Christophe|Saint Roch|
-2868|Mythologie et religion|N|Quel saint fête-t-on le 6 décembre et distribue des friandises aux enfants ?|Saint Nicolas|Saint Valentin|Saint Sylvestre|Saint Jean|
-2869|Mythologie et religion|N|Quel est le saint patron de l'Irlande ?|Saint Patrick|Saint André|Saint David|Saint Colomban|
-2870|Mythologie et religion|N|Dans quelle ville des Hautes-Pyrénées se trouve un célèbre sanctuaire marial ?|Lourdes|Tarbes|Rocamadour|Lisieux|
-2871|Mythologie et religion|N|Quelle ville espagnole est le but des chemins de Compostelle ?|Saint-Jacques-de-Compostelle|Tolède|Burgos|Saragosse|
-2872|Mythologie et religion|N|Quelle ville est sainte pour le judaïsme, le christianisme et l'islam ?|Jérusalem|Bethléem|Médine|Damas|
-2873|Mythologie et religion|N|Comment s'appelle le vestige du Temple où prient les Juifs à Jérusalem ?|Le Mur occidental|Le Saint-Sépulcre|Le Dôme du Rocher|La tour de David|
-2874|Mythologie et religion|N|Vers quelle ville Mahomet émigre-t-il lors de l'Hégire ?|Médine|La Mecque|Jérusalem|Damas|
-2875|Mythologie et religion|N|Comment appelle-t-on les chapitres du Coran ?|Les sourates|Les psaumes|Les parashot|Les sutras|
-2876|Mythologie et religion|N|Comment appelle-t-on l'aumône obligatoire dans l'islam ?|La zakat|La chahada|La salat|La oumra|
-2877|Mythologie et religion|N|Combien de prières quotidiennes compte l'islam sunnite ?|5|3|4|7|
-2878|Mythologie et religion|N|Quelle fête musulmane est aussi appelée fête du sacrifice ?|L'Aïd el-Adha|L'Aïd el-Fitr|L'Achoura|Le Mouloud|
-2879|Mythologie et religion|N|Comment appelle-t-on la nourriture conforme aux règles du judaïsme ?|Casher|Halal|Végétalienne|Consacrée|
-2880|Mythologie et religion|N|Quelle cérémonie juive marque la majorité religieuse d'un garçon ?|La bar-mitsvah|La brit milah|Le seder|La houppa|
-2881|Mythologie et religion|N|Quel instrument en corne est sonné à Roch Hachana ?|Le shofar|Le kinnor|La menorah|Le talit|
-2882|Mythologie et religion|N|Comment appelle-t-on une personne ordonnée vivant en communauté bouddhiste ?|Un moine|Un imam|Un brahmane|Un pasteur|
-2883|Mythologie et religion|N|Quel monument bouddhiste en forme de dôme abrite des reliques ?|Le stupa|Le torii|Le minaret|Le mihrab|
-2884|Mythologie et religion|N|Quelle fleur est un symbole de pureté dans le bouddhisme ?|Le lotus|Le lys|Le chrysanthème|L'orchidée|
-2885|Mythologie et religion|N|Dans la légende de Troie, qui est réputée la plus belle femme du monde ?|Hélène|Andromaque|Briséis|Hécube|
-2886|Mythologie et religion|N|Quel objet Pâris remet-il à la déesse qu'il juge la plus belle ?|Une pomme d'or|Une couronne|Un collier|Une rose|
-2887|Mythologie et religion|N|Comment appelle-t-on le lieu de supplice le plus profond des Enfers grecs ?|Le Tartare|Les champs Élysées|L'Érèbe|Le Parnasse|
-2888|Mythologie et religion|N|Quel fleuve des Enfers sert aux dieux pour prêter serment ?|Le Styx|Le Léthé|Le Scamandre|L'Alphée|
-2889|Mythologie et religion|N|Quel fleuve des Enfers grecs apporte l'oubli ?|Le Léthé|L'Achéron|Le Cocyte|Le Styx|
-2890|Mythologie et religion|N|Quelle créature grecque a des serpents en guise de cheveux ?|La Gorgone|La Harpie|La Sirène|La Sphinge|
-2891|Mythologie et religion|N|Quel héros étrangle des serpents dès le berceau ?|Héraclès|Achille|Persée|Thésée|
-2892|Mythologie et religion|N|Quel animal à la peau invulnérable Héraclès affronte-t-il à Némée ?|Un lion|Un sanglier|Un taureau|Un ours|
-2893|Mythologie et religion|N|Quel est le dieu grec de la médecine ?|Asclépios|Morphée|Plutus|Hymen|
-2894|Mythologie et religion|N|Quel dieu grec des songes a donné son nom à un antidouleur ?|Morphée|Hypnos|Thanatos|Éole|
-2895|Mythologie et religion|N|Quelle déesse grecque personnifie la victoire ?|Niké|Némésis|Iris|Tyché|
-2896|Mythologie et religion|N|Quelle déesse grecque du foyer est la sœur de Zeus ?|Hestia|Athéna|Artémis|Perséphone|
-2897|Mythologie et religion|N|Quelle île est le berceau du mythe du Minotaure ?|La Crète|Chypre|Rhodes|Délos|
-2898|Mythologie et religion|N|Comment s'appelle la mère d'Achille, une nymphe marine ?|Thétis|Léda|Danaé|Sémélé|
-2899|Mythologie et religion|N|Quel roi de Mycènes commande les Grecs devant Troie ?|Agamemnon|Ménélas|Priam|Nestor|
-2900|Mythologie et religion|N|Quel animal Artémis fait-elle souvent son compagnon ?|La biche|Le cheval|Le dauphin|Le serpent|
-2901|Mythologie et religion|N|Quel dieu égyptien à tête de crocodile est lié au Nil ?|Sobek|Anubis|Horus|Thot|
-2902|Mythologie et religion|N|Comment appelle-t-on le récit d'un peuple sur l'origine du monde ?|Un mythe de création|Une fable|Une parabole|Une épopée|
-2903|Mythologie et religion|N|Comment appelle-t-on le fait de croire en plusieurs dieux ?|Le polythéisme|Le monothéisme|L'athéisme|L'agnosticisme|
-2904|Mythologie et religion|N|Comment appelle-t-on la croyance en un seul dieu ?|Le monothéisme|Le polythéisme|L'animisme|Le panthéisme|
-2905|Mythologie et religion|N|Comment nomme-t-on une personne qui ne croit en aucun dieu ?|Un athée|Un déiste|Un païen|Un hérétique|
-2906|Mythologie et religion|N|Comment s'appelle le voyage vers un lieu saint ?|Un pèlerinage|Une procession|Une retraite|Une croisade|
-2907|Mythologie et religion|N|Quel petit objet à grains sert aux catholiques pour prier ?|Le chapelet|L'encensoir|Le calice|L'étole|
-2908|Mythologie et religion|N|Comment appelle-t-on les courts récits imagés racontés par Jésus ?|Les paraboles|Les psaumes|Les proverbes|Les oracles|
-2909|Mythologie et religion|N|Dans la Bible, qui est vendu par ses frères et devient puissant en Égypte ?|Joseph|Benjamin|Moïse|Daniel|
-2910|Mythologie et religion|N|Quelle mer s'ouvre devant Moïse dans le récit de l'Exode ?|La mer Rouge|La mer Morte|La mer Méditerranée|La mer de Galilée|
-2911|Mythologie et religion|N|Sur quelle montagne Moïse reçoit-il les Tables de la Loi ?|Le Sinaï|Le mont Nébo|Le Carmel|L'Ararat|
-2912|Mythologie et religion|N|Quel patriarche est prêt à sacrifier son fils sur l'ordre de Dieu ?|Abraham|Jacob|Noé|Lot|
-2913|Mythologie et religion|N|Quel prophète est jeté dans la fosse aux lions ?|Daniel|Jonas|Jérémie|Ézéchiel|
-2914|Mythologie et religion|C|Qui est la mère des titans, personnification de la Terre ?|Gaïa|Rhéa|Thémis|Léto|
-2915|Mythologie et religion|C|Quelle divinité primordiale personnifie le ciel chez Hésiode ?|Ouranos|Éther|Érèbe|Pontos|
-2916|Mythologie et religion|C|Qui est la mère d'Apollon et d'Artémis ?|Léto|Maïa|Sémélé|Métis|
-2917|Mythologie et religion|C|Qui est la mère d'Hermès ?|Maïa|Léto|Danaé|Dioné|
-2918|Mythologie et religion|C|Quelle mortelle est la mère de Dionysos ?|Sémélé|Alcmène|Léda|Io|
-2919|Mythologie et religion|C|Qui est la mère d'Héraclès ?|Alcmène|Danaé|Léda|Sémélé|
-2920|Mythologie et religion|C|Qui est la mère de Persée ?|Danaé|Alcmène|Europe|Antiope|
-2921|Mythologie et religion|C|Quelle muse préside à l'histoire ?|Clio|Calliope|Érato|Thalie|
-2922|Mythologie et religion|C|Quelle muse préside à la poésie épique ?|Calliope|Clio|Melpomène|Uranie|
-2923|Mythologie et religion|C|Quelle muse préside à la tragédie ?|Melpomène|Thalie|Érato|Euterpe|
-2924|Mythologie et religion|C|Quelle déesse grecque incarne la vengeance divine contre la démesure ?|Némésis|Thémis|Hécate|Éris|
-2925|Mythologie et religion|C|Quelle déesse de la discorde lance la pomme d'or ?|Éris|Némésis|Até|Enyo|
-2926|Mythologie et religion|C|Quelle déesse grecque est la messagère liée à l'arc-en-ciel ?|Iris|Hébé|Niké|Éos|
-2927|Mythologie et religion|C|Quelle déesse grecque incarne l'aurore ?|Éos|Séléné|Iris|Nyx|
-2928|Mythologie et religion|C|Quelle déesse grecque personnifie la Lune ?|Séléné|Éos|Hestia|Thémis|
-2929|Mythologie et religion|C|Quel monstre aux cent yeux Héra charge-t-elle de surveiller Io ?|Argos|Typhon|Ladon|Géryon|
-2930|Mythologie et religion|C|Quel serpent monstrueux Apollon tue-t-il à Delphes ?|Python|Ladon|Typhon|Échidna|
-2931|Mythologie et religion|C|Comment appelle-t-on la prêtresse qui rend les oracles à Delphes ?|La Pythie|La Sibylle|La Vestale|La Ménade|
-2932|Mythologie et religion|C|Quel devin aveugle de Thèbes est célèbre dans la mythologie grecque ?|Tirésias|Calchas|Laocoon|Phinée|
-2933|Mythologie et religion|C|Quel prêtre troyen met en garde contre le cheval de bois ?|Laocoon|Calchas|Chrysès|Hélénos|
-2934|Mythologie et religion|C|Quel roi est condamné à la faim et à la soif éternelles devant l'eau et les fruits ?|Tantale|Sisyphe|Ixion|Phlégyas|
-2935|Mythologie et religion|C|Quelle jeune femme est changée en laurier pour échapper à Apollon ?|Daphné|Syrinx|Écho|Callisto|
-2936|Mythologie et religion|C|Quelle tisseuse est changée en araignée par Athéna ?|Arachné|Niobé|Philomèle|Méduse|
-2937|Mythologie et religion|C|Quelle nymphe ne peut que répéter les derniers mots entendus ?|Écho|Daphné|Syrinx|Calypso|
-2938|Mythologie et religion|C|Quel sculpteur tombe amoureux de la statue qu'il a façonnée ?|Pygmalion|Dédale|Phidias|Narcisse|
-2939|Mythologie et religion|C|Quelle mortelle épouse Éros après de longues épreuves ?|Psyché|Ariane|Daphné|Hébé|
-2940|Mythologie et religion|C|Quelle nymphe retient Ulysse sept ans sur son île ?|Calypso|Circé|Nausicaa|Scylla|
-2941|Mythologie et religion|C|Quel monstre marin fait face à Charybde ?|Scylla|Méduse|Céto|Échidna|
-2942|Mythologie et religion|C|Comment s'appelle le fils d'Ulysse et de Pénélope ?|Télémaque|Néoptolème|Astyanax|Oreste|
-2943|Mythologie et religion|C|Comment s'appelle la magicienne de Colchide qui aide Jason ?|Médée|Circé|Ariane|Hécate|
-2944|Mythologie et religion|C|Quelle chasseresse grecque est battue à la course grâce à des pommes d'or ?|Atalante|Camille|Penthésilée|Callisto|
-2945|Mythologie et religion|C|Quelle reine des Amazones possède une ceinture convoitée par Héraclès ?|Hippolyte|Penthésilée|Antiope|Mélanippe|
-2946|Mythologie et religion|C|Quel géant reprend des forces chaque fois qu'il touche la terre ?|Antée|Géryon|Cacus|Talos|
-2947|Mythologie et religion|C|Quel géant de bronze garde la Crète ?|Talos|Antée|Orion|Argos|
-2948|Mythologie et religion|C|Qui est le père d'Icare ?|Dédale|Minos|Égée|Daphnis|
-2949|Mythologie et religion|C|Quel roi d'Athènes se jette à la mer en voyant des voiles noires ?|Égée|Cécrops|Érechthée|Pandion|
-2950|Mythologie et religion|C|Qui est la fille d'Œdipe qui brave un interdit pour enterrer son frère ?|Antigone|Ismène|Électre|Iphigénie|
-2951|Mythologie et religion|C|Quel est le nom romain de Cronos ?|Saturne|Janus|Faunus|Quirinus|
-2952|Mythologie et religion|C|Quel est le nom romain de Perséphone ?|Proserpine|Pomone|Flore|Fortuna|
-2953|Mythologie et religion|C|Quel est le nom romain d'Hestia ?|Vesta|Junon|Cérès|Diane|
-2954|Mythologie et religion|C|Quelle déesse romaine préside à la floraison du printemps ?|Flore|Pomone|Cérès|Fortuna|
-2955|Mythologie et religion|C|Quelle déesse romaine veille sur les fruits et les vergers ?|Pomone|Flore|Vesta|Bellone|
-2956|Mythologie et religion|C|Comment appelle-t-on les divinités romaines qui protègent le foyer ?|Les Lares|Les Mânes|Les Parques|Les Faunes|
-2957|Mythologie et religion|C|Comment appelait-on à Rome les prêtres qui interprétaient le vol des oiseaux ?|Les augures|Les flamines|Les saliens|Les haruspices|
-2958|Mythologie et religion|C|Quel poète latin a écrit « Les Métamorphoses » ?|Ovide|Virgile|Horace|Lucrèce|
-2959|Mythologie et religion|C|Comment s'appelle le recueil islandais en prose attribué à Snorri Sturluson ?|L'Edda|Le Kalevala|La saga de Njáll|Beowulf|
-2960|Mythologie et religion|C|Quel dieu nordique garde le pont Bifrost ?|Heimdall|Tyr|Vidar|Höd|
-2961|Mythologie et religion|C|Quel dieu nordique perd une main dans la gueule de Fenrir ?|Tyr|Odin|Freyr|Bragi|
-2962|Mythologie et religion|C|Quel dieu nordique, fils d'Odin, meurt à cause d'une pousse de gui ?|Baldr|Höd|Vidar|Vali|
-2963|Mythologie et religion|C|Qui règne sur le monde des morts chez les Nordiques ?|Hel|Skadi|Frigg|Sif|
-2964|Mythologie et religion|C|Quel serpent géant entoure le monde des hommes ?|Jörmungandr|Nidhögg|Fafnir|Sköll|
-2965|Mythologie et religion|C|Quelle déesse nordique garde les pommes de jouvence ?|Idunn|Sif|Nanna|Gefjun|
-2966|Mythologie et religion|C|Quel géant primordial est tué pour créer le monde nordique ?|Ymir|Surt|Thrym|Mimir|
-2967|Mythologie et religion|C|Comment s'appellent les trois femmes qui tissent le destin chez les Nordiques ?|Les Nornes|Les Valkyries|Les Dises|Les Trolls|
-2968|Mythologie et religion|C|Quel héros nordique tue le dragon Fafnir ?|Sigurd|Beowulf|Ragnar|Gunnar|
-2969|Mythologie et religion|C|Quel est le frère de la déesse Freyja ?|Freyr|Baldr|Vali|Ull|
-2970|Mythologie et religion|C|Quelle épopée finlandaise a été compilée par Elias Lönnrot ?|Le Kalevala|L'Edda|Le Popol Vuh|Le Shâhnâmeh|
-2971|Mythologie et religion|C|Comment s'appelle le père des dieux irlandais, maître d'un grand chaudron ?|Le Dagda|Lug|Nuada|Ogme|
-2972|Mythologie et religion|C|Quel héros irlandais est surnommé le « chien de Culann » ?|Cúchulainn|Finn|Conchobar|Oisín|
-2973|Mythologie et religion|C|Quel dieu gaulois est représenté avec des bois de cerf ?|Cernunnos|Taranis|Toutatis|Ésus|
-2974|Mythologie et religion|C|Quel dieu gaulois est lié au tonnerre ?|Taranis|Cernunnos|Bélénos|Sucellus|
-2975|Mythologie et religion|C|Comment s'appelle la fée à queue de serpent liée aux Lusignan ?|Mélusine|Viviane|Morgane|La Vouivre|
-2976|Mythologie et religion|C|Comment s'appelle l'épée de Roland ?|Durandal|Joyeuse|Excalibur|Hauteclaire|
-2977|Mythologie et religion|C|Quelle déesse égyptienne incarne la vérité et l'équilibre du monde ?|Maât|Sekhmet|Tefnout|Mout|
-2978|Mythologie et religion|C|Quelle déesse égyptienne à tête de lionne est liée à la guerre ?|Sekhmet|Hathor|Selkis|Neith|
-2979|Mythologie et religion|C|Quelle déesse égyptienne du ciel étend son corps au-dessus de la Terre ?|Nout|Isis|Tefnout|Maât|
-2980|Mythologie et religion|C|Quel est le dieu égyptien de la Terre ?|Geb|Shou|Atoum|Hâpy|
-2981|Mythologie et religion|C|Quel dieu égyptien à tête de bélier façonne les hommes sur un tour de potier ?|Khnoum|Min|Montou|Sobek|
-2982|Mythologie et religion|C|Quel dieu égyptien est le protecteur de Memphis et des artisans ?|Ptah|Amon|Khonsou|Atoum|
-2983|Mythologie et religion|C|Quelle créature égyptienne dévore le cœur des morts jugés indignes ?|Ammout|Apophis|Bénou|Taouret|
-2984|Mythologie et religion|C|Quel serpent menace chaque nuit la barque du Soleil en Égypte ?|Apophis|Ouadjet|Ammout|Mehen|
-2985|Mythologie et religion|C|Dans la mythologie mésopotamienne, qui est la déesse de l'amour et de la guerre ?|Ishtar|Tiamat|Ereshkigal|Ninhursag|
-2986|Mythologie et religion|C|Quel est le compagnon de Gilgamesh ?|Enkidu|Humbaba|Utnapishtim|Marduk|
-2987|Mythologie et religion|C|Quel dieu principal de Babylone triomphe de Tiamat ?|Marduk|Enlil|Ea|Shamash|
-2988|Mythologie et religion|C|Comment s'appelle le principe du bien dans le zoroastrisme ?|Ahura Mazda|Ahriman|Mithra|Anahita|
-2989|Mythologie et religion|C|Quel est le recueil de textes sacrés du zoroastrisme ?|L'Avesta|Les Védas|Le Talmud|Le Tanakh|
-2990|Mythologie et religion|C|Quel dieu aztèque du Soleil et de la guerre protège Tenochtitlan ?|Huitzilopochtli|Tlaloc|Quetzalcoatl|Xiuhtecuhtli|
-2991|Mythologie et religion|C|Comment s'appelle le livre qui rapporte les mythes des Mayas quichés ?|Le Popol Vuh|Le Chilam Balam|Le codex Borgia|Le Kalevala|
-2992|Mythologie et religion|C|Quel est le dieu créateur chez les Incas ?|Viracocha|Inti|Pachacamac|Supay|
-2993|Mythologie et religion|C|Quel est le dieu yoruba du tonnerre ?|Shango|Ogun|Eshu|Obatala|
-2994|Mythologie et religion|C|Quel personnage araignée est un héros rusé des contes d'Afrique de l'Ouest ?|Anansi|Eshu|Leuk|Legba|
-2995|Mythologie et religion|C|Quel dieu japonais des tempêtes est le frère d'Amaterasu ?|Susanoo|Tsukuyomi|Raijin|Izanagi|
-2996|Mythologie et religion|C|Quel renard japonais est le messager de la divinité Inari ?|Le kitsune|Le tanuki|Le kappa|Le tengu|
-2997|Mythologie et religion|C|Comment s'appelle le premier livre de la Bible ?|La Genèse|L'Exode|Le Lévitique|Les Nombres|
-2998|Mythologie et religion|C|Quel est le dernier livre du Nouveau Testament ?|L'Apocalypse|Les Actes des Apôtres|L'Épître de Jude|L'Évangile de Jean|
-2999|Mythologie et religion|C|Dans la Bible, quel est l'homme présenté comme ayant vécu le plus vieux ?|Mathusalem|Noé|Adam|Hénoch|
-3000|Mythologie et religion|C|Sur quel massif l'arche de Noé se pose-t-elle selon la Genèse ?|L'Ararat|Le Sinaï|Le Liban|Le Carmel|
-3001|Mythologie et religion|C|Quelles villes sont détruites par le feu du ciel dans la Genèse ?|Sodome et Gomorrhe|Tyr et Sidon|Ninive et Babylone|Jéricho et Aï|
-3002|Mythologie et religion|C|Qui fait tomber les murailles de Jéricho au son des trompettes ?|Josué|Gédéon|Saül|Caleb|
-3003|Mythologie et religion|C|Quelle femme coupe les cheveux de Samson ?|Dalila|Judith|Jézabel|Esther|
-3004|Mythologie et religion|C|Quelle reine sauve son peuple auprès du roi Assuérus ?|Esther|Ruth|Judith|Débora|
-3005|Mythologie et religion|C|Comment s'appelle le frère aîné de Moïse ?|Aaron|Josué|Hur|Caleb|
-3006|Mythologie et religion|C|Quel apôtre est le collecteur d'impôts ?|Matthieu|André|Simon|Jacques|
-3007|Mythologie et religion|C|Qui est converti sur le chemin de Damas ?|Paul|Pierre|Étienne|Barnabé|
-3008|Mythologie et religion|C|Comment appelle-t-on le recueil d'enseignements rabbiniques formé de la Mishna et de la Guemara ?|Le Talmud|Le Tanakh|Le Zohar|Le Siddour|
-3009|Mythologie et religion|C|Quel petit étui contenant un texte est fixé au montant des portes juives ?|La mezouza|La menorah|Le téfiline|Le talit|
-3010|Mythologie et religion|C|Quelle fête juive rappelle l'histoire d'Esther ?|Pourim|Hanoucca|Souccot|Chavouot|
-3011|Mythologie et religion|C|Pendant quelle fête juive construit-on des cabanes ?|Souccot|Pessah|Pourim|Chavouot|
-3012|Mythologie et religion|C|Comment s'appelle le nouvel an juif ?|Roch Hachana|Yom Kippour|Pessah|Tou Bichvat|
-3013|Mythologie et religion|C|Comment appelle-t-on la niche d'une mosquée qui indique la direction de la prière ?|Le mihrab|Le minbar|Le minaret|L'iwan|
-3014|Mythologie et religion|C|Comment appelle-t-on la chaire d'où l'imam prononce le sermon ?|Le minbar|Le mihrab|La médersa|Le riwaq|
-3015|Mythologie et religion|C|Qui fut le premier calife après la mort de Mahomet ?|Abou Bakr|Omar|Othman|Ali|
-3016|Mythologie et religion|C|Comment s'appelle la première épouse de Mahomet ?|Khadija|Aïcha|Fatima|Hafsa|
-3017|Mythologie et religion|C|Dans la tradition musulmane, quel ange transmet la révélation ?|Jibril|Mikaïl|Israfil|Azraël|
-3018|Mythologie et religion|C|Comment s'appelle la profession de foi musulmane ?|La chahada|La zakat|La salat|La charia|
-3019|Mythologie et religion|C|Quel concile de 325 adopte un credo chrétien fondateur ?|Nicée|Trente|Chalcédoine|Éphèse|
-3020|Mythologie et religion|C|Quel concile catholique s'ouvre en 1962 ?|Vatican II|Vatican I|Trente|Latran IV|
-3021|Mythologie et religion|C|Quel théologien installé à Genève est une grande figure de la Réforme ?|Jean Calvin|Martin Luther|Ulrich Zwingli|John Knox|
-3022|Mythologie et religion|C|Quel roi d'Angleterre rompt avec Rome et fonde l'Église anglicane ?|Henri VIII|Édouard VI|Richard III|Jacques Ier|
-3023|Mythologie et religion|C|Quelle année marque le schisme entre les Églises d'Orient et d'Occident ?|1054|800|1204|1453|
-3024|Mythologie et religion|C|Comment s'appelle la basilique construite sur le tombeau supposé de saint Pierre ?|La basilique Saint-Pierre|Saint-Jean-de-Latran|Sainte-Marie-Majeure|Saint-Paul-hors-les-Murs|
-3025|Mythologie et religion|C|Quel saint est le patron des voyageurs ?|Saint Christophe|Saint Éloi|Saint Hubert|Saint Vincent|
-3026|Mythologie et religion|C|Quel saint est le patron des chasseurs ?|Saint Hubert|Saint Fiacre|Saint Crépin|Saint Yves|
-3027|Mythologie et religion|C|Quelle sainte est la patronne des musiciens ?|Sainte Cécile|Sainte Barbe|Sainte Catherine|Sainte Agathe|
-3028|Mythologie et religion|C|Quelle sainte est la patronne des pompiers ?|Sainte Barbe|Sainte Cécile|Sainte Lucie|Sainte Anne|
-3029|Mythologie et religion|C|Quel saint fondateur a rédigé une règle monastique et établi le Mont-Cassin ?|Saint Benoît|Saint Bernard|Saint Bruno|Saint Dominique|
-3030|Mythologie et religion|C|Sur quoi portent les quatre nobles vérités du bouddhisme ?|La souffrance et sa fin|La création du monde|La hiérarchie des dieux|Le cycle des saisons|
-3031|Mythologie et religion|C|Comment appelle-t-on le cycle des renaissances dans les religions indiennes ?|Le samsara|Le nirvana|Le karma|Le dharma|
-3032|Mythologie et religion|C|Dans quelle ville indienne du Gange les hindous viennent-ils se baigner et incinérer leurs morts ?|Varanasi|Agra|Jaipur|Mysore|
-3033|Mythologie et religion|C|Quelle grande épopée indienne contient la Bhagavad-Gita ?|Le Mahabharata|Le Ramayana|Les Puranas|Les Upanishads|
-3034|Mythologie et religion|C|Quelle épopée indienne raconte la quête de Rama pour retrouver Sita ?|Le Ramayana|Le Mahabharata|Le Rig-Véda|Le Pancatantra|
-3035|Mythologie et religion|C|Quelle déesse hindoue est liée au savoir et aux arts ?|Sarasvati|Lakshmi|Parvati|Kali|
-3036|Mythologie et religion|C|Quelle déesse hindoue est liée à la prospérité ?|Lakshmi|Sarasvati|Durga|Kali|
-3037|Mythologie et religion|C|Comment s'appelle le taureau, monture de Shiva ?|Nandi|Garuda|Airavata|Makara|
-3038|Mythologie et religion|C|Qui est le fondateur du sikhisme ?|Guru Nanak|Guru Gobind Singh|Mahavira|Kabir|
-3039|Mythologie et religion|C|Dans quelle ville se trouve le Temple d'or des sikhs ?|Amritsar|Delhi|Lahore|Chandigarh|
-3040|Mythologie et religion|C|Quelle religion indienne prône une non-violence stricte envers tout être vivant, avec Mahavira pour grande figure ?|Le jaïnisme|Le sikhisme|Le zoroastrisme|Le shintoïsme|
+2661|Croyances|N|Qui est le dieu grec de la mer ?|Poséidon|Hadès|Arès|Apollon|
+2662|Croyances|N|Qui règne sur les Enfers chez les Grecs ?|Hadès|Poséidon|Hermès|Cronos|
+2663|Croyances|N|Quelle déesse grecque incarne la sagesse et protège une grande cité à son nom ?|Athéna|Héra|Artémis|Déméter|
+2664|Croyances|N|Quelle est l'épouse de Zeus ?|Héra|Athéna|Aphrodite|Hestia|
+2665|Croyances|N|Quelle est la déesse grecque de l'amour et de la beauté ?|Aphrodite|Artémis|Athéna|Perséphone|
+2666|Croyances|N|Quel est le dieu grec de la guerre brutale ?|Arès|Apollon|Héphaïstos|Dionysos|
+2667|Croyances|N|Quel dieu grec forge les armes des dieux ?|Héphaïstos|Arès|Hermès|Éole|
+2668|Croyances|N|Quel est le dieu grec du vin ?|Dionysos|Apollon|Pan|Morphée|
+2669|Croyances|N|Quelle déesse grecque de la chasse est la sœur jumelle d'Apollon ?|Artémis|Athéna|Déméter|Niké|
+2670|Croyances|N|Quel messager des dieux grecs porte des sandales ailées ?|Hermès|Apollon|Éros|Arès|
+2671|Croyances|N|Quelle déesse grecque veille sur les moissons ?|Déméter|Hestia|Héra|Rhéa|
+2672|Croyances|N|Comment s'appelle la montagne où résident les dieux grecs ?|L'Olympe|Le Parnasse|L'Etna|L'Ida|
+2673|Croyances|N|Quel héros grec a accompli douze travaux ?|Héraclès|Thésée|Persée|Jason|
+2674|Croyances|N|Quel héros grec a tué le Minotaure ?|Thésée|Persée|Achille|Ulysse|
+2675|Croyances|N|Quel héros a tranché la tête de Méduse ?|Persée|Héraclès|Bellérophon|Orphée|
+2676|Croyances|N|Quel était le seul point faible d'Achille ?|Son talon|Son épaule|Son œil|Son genou|
+2677|Croyances|N|Comment s'appelle le monstre à corps d'homme et tête de taureau ?|Le Minotaure|Le Centaure|Le Cyclope|Le Satyre|
+2678|Croyances|N|Quel cheval ailé est né du sang de Méduse ?|Pégase|Bucéphale|Sleipnir|Arion|
+2679|Croyances|N|Comment appelle-t-on les créatures mi-homme, mi-cheval ?|Les centaures|Les satyres|Les tritons|Les harpies|
+2680|Croyances|N|Comment appelle-t-on les géants qui n'ont qu'un œil ?|Les cyclopes|Les titans|Les ogres|Les géants aux cent bras|
+2681|Croyances|N|Qui ouvre la boîte qui libère les maux sur le monde ?|Pandore|Hélène|Médée|Circé|
+2682|Croyances|N|Qui a volé le feu aux dieux pour le donner aux hommes ?|Prométhée|Atlas|Sisyphe|Tantale|
+2683|Croyances|N|Quel personnage est condamné à pousser un rocher sans fin ?|Sisyphe|Tantale|Ixion|Atlas|
+2684|Croyances|N|Quel titan porte la voûte du ciel sur ses épaules ?|Atlas|Cronos|Hypérion|Prométhée|
+2685|Croyances|N|Qui tombe dans la mer après avoir volé trop près du Soleil ?|Icare|Dédale|Phaéton|Persée|
+2686|Croyances|N|Qui a construit le Labyrinthe de Crète ?|Dédale|Minos|Icare|Héphaïstos|
+2687|Croyances|N|Quel roi changeait en or tout ce qu'il touchait ?|Midas|Crésus|Minos|Priam|
+2688|Croyances|N|Quel jeune homme est tombé amoureux de son propre reflet ?|Narcisse|Adonis|Pâris|Hyacinthe|
+2689|Croyances|N|Quel chien à trois têtes garde les Enfers ?|Cerbère|Orthros|Argos|Fenrir|
+2690|Croyances|N|Qui fait traverser le fleuve des morts aux âmes dans sa barque ?|Charon|Hermès|Minos|Thanatos|
+2691|Croyances|N|Quel héros met dix ans à rentrer à Ithaque ?|Ulysse|Énée|Ajax|Ménélas|
+2692|Croyances|N|Qui attend fidèlement Ulysse en tissant et en défaisant sa toile ?|Pénélope|Calypso|Nausicaa|Andromaque|
+2693|Croyances|N|Quel prince troyen enlève Hélène ?|Pâris|Hector|Énée|Priam|
+2694|Croyances|N|Quel héros est parti chercher la Toison d'or ?|Jason|Persée|Thésée|Orphée|
+2695|Croyances|N|Comment s'appelle le navire des compagnons de Jason ?|L'Argo|La Pinta|Le Nautilus|L'Arche|
+2696|Croyances|N|Quel musicien descend aux Enfers chercher Eurydice ?|Orphée|Apollon|Pan|Amphion|
+2697|Croyances|N|Quel monstre à plusieurs têtes repoussantes Héraclès affronte-t-il à Lerne ?|L'Hydre|La Chimère|Le Python|La Gorgone|
+2698|Croyances|N|Quelles créatures mi-femmes attirent les marins par leur chant ?|Les sirènes|Les Érinyes|Les Grées|Les Parques|
+2699|Croyances|N|Quel être mythique posait des énigmes aux voyageurs devant Thèbes ?|Le Sphinx|La Chimère|Le Griffon|La Gorgone|
+2700|Croyances|N|Quel est le nom romain de Zeus ?|Jupiter|Saturne|Mars|Vulcain|
+2701|Croyances|N|Quel est le nom romain de Poséidon ?|Neptune|Pluton|Mercure|Janus|
+2702|Croyances|N|Quelle est l'équivalente romaine d'Aphrodite ?|Vénus|Junon|Minerve|Diane|
+2703|Croyances|N|Quelle est l'équivalente romaine d'Athéna ?|Minerve|Vesta|Cérès|Junon|
+2704|Croyances|N|Quelle est l'équivalente romaine d'Artémis ?|Diane|Vénus|Flore|Minerve|
+2705|Croyances|N|Quel dieu romain à deux visages a donné son nom au mois de janvier ?|Janus|Mars|Saturne|Faunus|
+2706|Croyances|N|Quels jumeaux auraient été allaités par une louve ?|Romulus et Rémus|Castor et Pollux|Apollon et Artémis|Étéocle et Polynice|
+2707|Croyances|N|Quel dieu romain de l'amour est représenté avec un arc ?|Cupidon|Bacchus|Vulcain|Mercure|
+2708|Croyances|N|Comment appelle-t-on les prêtresses romaines qui gardaient le feu sacré ?|Les vestales|Les pythies|Les sibylles|Les ménades|
+2709|Croyances|N|Quel dieu égyptien du Soleil porte un disque solaire et traverse le ciel en barque ?|Rê|Geb|Thot|Sobek|
+2710|Croyances|N|Quel dieu égyptien à tête de chacal est lié à l'embaumement ?|Anubis|Horus|Seth|Khnoum|
+2711|Croyances|N|Quel dieu égyptien est représenté avec une tête de faucon ?|Horus|Anubis|Thot|Ptah|
+2712|Croyances|N|Quelle déesse égyptienne est l'épouse d'Osiris ?|Isis|Hathor|Bastet|Nout|
+2713|Croyances|N|Quel dieu égyptien règne sur le monde des morts ?|Osiris|Amon|Shou|Geb|
+2714|Croyances|N|Quelle déesse égyptienne est représentée avec une tête de chat ?|Bastet|Maât|Isis|Nephtys|
+2715|Croyances|N|Quel dieu égyptien assassine son frère Osiris ?|Seth|Horus|Anubis|Thot|
+2716|Croyances|N|Quel dieu égyptien à tête d'ibis est lié à l'écriture ?|Thot|Sobek|Khépri|Min|
+2717|Croyances|N|Quel insecte était un symbole de renaissance en Égypte antique ?|Le scarabée|La libellule|La fourmi|La mouche|
+2718|Croyances|N|Comment s'appelle la croix à boucle symbole de vie en Égypte ?|L'ankh|Le djed|L'ouas|Le triskèle|
+2719|Croyances|N|Qui est le père des dieux et le chef d'Asgard dans la mythologie nordique ?|Odin|Loki|Baldr|Heimdall|
+2720|Croyances|N|Quelle arme manie le dieu Thor ?|Un marteau|Une lance|Une hache|Un trident|
+2721|Croyances|N|Comment s'appelle l'arbre qui relie les mondes chez les Nordiques ?|Yggdrasil|Bifrost|Midgard|Gjallarhorn|
+2722|Croyances|N|Comment s'appelle le grand hall des guerriers morts au combat chez les Nordiques ?|Le Valhalla|Helheim|Le Niflheim|Vanaheim|
+2723|Croyances|N|Comment appelle-t-on les guerrières qui choisissent les morts au combat ?|Les Valkyries|Les Nornes|Les Amazones|Les banshees|
+2724|Croyances|N|Quel loup géant est le fils de Loki ?|Fenrir|Sköll|Garm|Geri|
+2725|Croyances|N|Comment s'appelle la fin du monde dans la mythologie nordique ?|Le Ragnarök|L'Edda|Le Jötunheim|Le Mimir|
+2726|Croyances|N|Quel pont arc-en-ciel mène à Asgard ?|Bifrost|Gjöll|Yggdrasil|Glitnir|
+2727|Croyances|N|Quel est le livre sacré de l'islam ?|Le Coran|La Torah|Les Védas|La Bible|
+2728|Croyances|N|Quel est le texte fondamental du judaïsme, qui réunit cinq livres ?|La Torah|Le Coran|L'Avesta|Le Tripitaka|
+2729|Croyances|N|Comment s'appelle le lieu de culte musulman ?|La mosquée|La synagogue|La pagode|La cathédrale|
+2730|Croyances|N|Comment s'appelle le lieu de culte juif ?|La synagogue|La mosquée|Le gurdwara|La basilique|
+2731|Croyances|N|Comment appelle-t-on le responsable religieux d'une communauté juive ?|Le rabbin|L'imam|Le pasteur|Le lama|
+2732|Croyances|N|Qui dirige la prière dans une mosquée ?|L'imam|Le muezzin|Le calife|Le rabbin|
+2733|Croyances|N|Qui lance l'appel à la prière dans l'islam ?|Le muezzin|Le mufti|Le cadi|Le vizir|
+2734|Croyances|N|Quelle tour d'une mosquée sert traditionnellement à l'appel à la prière ?|Le minaret|Le mihrab|Le minbar|Le clocher|
+2735|Croyances|N|Comment s'appelle le mois de jeûne des musulmans ?|Le ramadan|Le mouharram|Le chaoual|Le hajj|
+2736|Croyances|N|Vers quelle ville les musulmans se tournent-ils pour prier ?|La Mecque|Médine|Jérusalem|Le Caire|
+2737|Croyances|N|Comment s'appelle le pèlerinage à La Mecque ?|Le hajj|La zakat|La salat|La chahada|
+2738|Croyances|N|Quel édifice cubique se trouve au centre de la grande mosquée de La Mecque ?|La Kaaba|Le Dôme du Rocher|L'Alhambra|Le mihrab|
+2739|Croyances|N|Dans la tradition musulmane, quel prophète a reçu la révélation du Coran ?|Mahomet|Moïse|Abraham|Jésus|
+2740|Croyances|N|Combien de piliers compte l'islam sunnite ?|Cinq|Trois|Sept|Dix|
+2741|Croyances|N|Quelle fête marque la fin du ramadan ?|L'Aïd el-Fitr|L'Aïd el-Adha|L'Achoura|Le Mawlid|
+2742|Croyances|N|Comment s'appelle le repos hebdomadaire du judaïsme ?|Le shabbat|Le kippour|Le seder|Le pourim|
+2743|Croyances|N|Quelle calotte portent de nombreux hommes juifs ?|La kippa|Le talit|Le turban|La chéchia|
+2744|Croyances|N|Quel chandelier à sept branches est un symbole du judaïsme ?|La menorah|La mezouza|Le shofar|Le talit|
+2745|Croyances|N|Quelle fête juive des Lumières dure huit jours ?|Hanoucca|Pessah|Souccot|Pourim|
+2746|Croyances|N|Quelle fête juive commémore la sortie d'Égypte ?|Pessah|Hanoucca|Roch Hachana|Chavouot|
+2747|Croyances|N|Comment s'appelle le jour du Grand Pardon dans le judaïsme ?|Yom Kippour|Roch Hachana|Pourim|Souccot|
+2748|Croyances|N|Que célèbrent les chrétiens à Noël ?|La naissance de Jésus|La résurrection de Jésus|Le baptême de Jésus|La venue des rois mages|
+2749|Croyances|N|Quelle fête chrétienne célèbre la résurrection de Jésus ?|Pâques|La Pentecôte|L'Ascension|La Toussaint|
+2750|Croyances|N|Dans quelle ville Jésus est-il né selon les Évangiles ?|Bethléem|Nazareth|Jérusalem|Capharnaüm|
+2751|Croyances|N|Comment s'appelle la mère de Jésus ?|Marie|Marthe|Élisabeth|Anne|
+2752|Croyances|N|Qui trahit Jésus pour trente pièces d'argent dans les Évangiles ?|Judas|Pierre|Thomas|Barabbas|
+2753|Croyances|N|Combien d'apôtres Jésus choisit-il selon les Évangiles ?|12|7|10|14|
+2754|Croyances|N|Quel repas Jésus partage-t-il avec ses apôtres avant son arrestation ?|La Cène|Les noces de Cana|La Pâque de Béthanie|L'agape|
+2755|Croyances|N|Qui est le chef de l'Église catholique ?|Le pape|Le patriarche|L'archevêque de Paris|Le doyen|
+2756|Croyances|N|Dans quel petit État réside le pape ?|Le Vatican|Saint-Marin|Monaco|Malte|
+2757|Croyances|N|Comment s'appelle l'assemblée des cardinaux qui élit un pape ?|Le conclave|Le synode|Le concile|Le chapitre|
+2758|Croyances|N|De quelle couleur est la fumée qui annonce l'élection d'un pape ?|Blanche|Noire|Rouge|Jaune|
+2759|Croyances|N|Quel récipient sert à verser l'eau lors d'un baptême catholique ?|Les fonts baptismaux|Le ciboire|L'encensoir|Le tabernacle|
+2760|Croyances|N|Selon la Genèse, qui est le premier homme ?|Adam|Noé|Abel|Seth|
+2761|Croyances|N|Selon la Genèse, qui est la première femme ?|Ève|Sara|Rébecca|Rachel|
+2762|Croyances|N|Comment s'appelle le jardin où vivent Adam et Ève ?|L'Éden|Gethsémani|Canaan|Babel|
+2763|Croyances|N|Dans la Bible, qui construit une arche avant le Déluge ?|Noé|Moïse|Abraham|Jonas|
+2764|Croyances|N|Quel oiseau revient vers l'arche avec un rameau d'olivier ?|La colombe|Le corbeau|L'aigle|La cigogne|
+2765|Croyances|N|Dans la Bible, qui reçoit les Dix Commandements ?|Moïse|Aaron|David|Salomon|
+2766|Croyances|N|Dans la Bible, qui affronte le géant Goliath ?|David|Samson|Saül|Josué|
+2767|Croyances|N|Quel personnage biblique tire sa force de sa chevelure ?|Samson|Absalom|Gédéon|Élie|
+2768|Croyances|N|Quel prophète est avalé par un grand poisson dans la Bible ?|Jonas|Daniel|Élisée|Isaïe|
+2769|Croyances|N|Quel roi biblique est réputé pour sa sagesse ?|Salomon|Saül|Hérode|Achab|
+2770|Croyances|N|Comment s'appellent les deux fils d'Adam dont l'un tue l'autre ?|Caïn et Abel|Ésaü et Jacob|Isaac et Ismaël|Sem et Cham|
+2771|Croyances|N|Quelle tour inachevée explique la diversité des langues dans la Bible ?|La tour de Babel|La tour de David|La tour de Siloé|La tour d'ivoire|
+2772|Croyances|N|Quel fondateur du bouddhisme est appelé « l'Éveillé » ?|Siddhartha Gautama|Confucius|Lao-tseu|Mahavira|
+2773|Croyances|N|Sous quel arbre le Bouddha aurait-il atteint l'Éveil ?|Un figuier|Un cèdre|Un olivier|Un bambou|
+2774|Croyances|N|Comment appelle-t-on l'état de libération visé par le bouddhisme ?|Le nirvana|Le karma|Le mantra|Le yoga|
+2775|Croyances|N|Quel chef spirituel tibétain vit en exil en Inde depuis 1959 ?|Le dalaï-lama|Le panchen-lama|Le karmapa|Le mikado|
+2776|Croyances|N|Quel dieu hindou a une tête d'éléphant ?|Ganesh|Hanuman|Vishnou|Indra|
+2777|Croyances|N|Quel dieu hindou est appelé le destructeur dans la Trimurti ?|Shiva|Brahma|Vishnou|Agni|
+2778|Croyances|N|Quel dieu hindou est le créateur dans la Trimurti ?|Brahma|Shiva|Krishna|Ganesh|
+2779|Croyances|N|Quel dieu hindou est le préservateur du monde ?|Vishnou|Shiva|Brahma|Varuna|
+2780|Croyances|N|Quel fleuve est particulièrement sacré pour les hindous ?|Le Gange|L'Indus|Le Mékong|Le Brahmapoutre|
+2781|Croyances|N|Comment s'appelle la fête hindoue des lumières ?|Diwali|Holi|Navaratri|Pongal|
+2782|Croyances|N|Lors de quelle fête hindoue se jette-t-on des poudres colorées ?|Holi|Diwali|Dussehra|Onam|
+2783|Croyances|N|Quel animal est particulièrement respecté dans l'hindouisme ?|La vache|Le cheval|Le chameau|Le chien|
+2784|Croyances|N|Comment appelle-t-on la loi des actes et de leurs conséquences dans les religions indiennes ?|Le karma|Le dharma|Le moksha|Le samsara|
+2785|Croyances|N|Dans quelle religion porte-t-on traditionnellement le turban et le bracelet de fer ?|Le sikhisme|Le shintoïsme|Le taoïsme|Le zoroastrisme|
+2786|Croyances|N|Quelle religion traditionnelle du Japon honore les kami ?|Le shintoïsme|Le taoïsme|Le jaïnisme|Le confucianisme|
+2787|Croyances|N|Quel portail marque l'entrée d'un sanctuaire shinto ?|Le torii|La pagode|Le stupa|Le paifang|
+2788|Croyances|N|Quel symbole représente le Yin et le Yang dans la pensée chinoise ?|Le taijitu|Le mandala|Le triskèle|Le mon|
+2789|Croyances|N|Quel titan est le père de Zeus ?|Cronos|Ouranos|Éole|Océan|
+2790|Croyances|N|Quel dieu grec du vent donne des outres à Ulysse ?|Éole|Borée|Zéphyr|Hélios|
+2791|Croyances|N|Quel est le dieu grec de l'amour, souvent représenté enfant ?|Éros|Hypnos|Thanatos|Hermès|
+2792|Croyances|N|Quel dieu grec des bergers a des pattes de bouc et joue de la flûte ?|Pan|Apollon|Arès|Hélios|
+2793|Croyances|N|Combien de Muses compte la mythologie grecque ?|9|3|7|12|
+2794|Croyances|N|Comment s'appellent les trois divinités grecques qui filent le destin ?|Les Moires|Les Muses|Les Grâces|Les Érinyes|
+2795|Croyances|N|Quel fruit Perséphone mange-t-elle aux Enfers ?|La grenade|La pomme|La figue|Le coing|
+2796|Croyances|N|Quel oiseau est associé à la déesse Héra ?|Le paon|L'aigle|La chouette|La colombe|
+2797|Croyances|N|Quel arbre Athéna offre-t-elle à la cité d'Athènes ?|L'olivier|Le laurier|Le chêne|Le figuier|
+2798|Croyances|N|Quelle arme à trois pointes tient Poséidon ?|Le trident|Le foudre|La faux|Le caducée|
+2799|Croyances|N|Quelle arme Zeus lance-t-il du ciel ?|La foudre|Le trident|La lance|La massue|
+2800|Croyances|N|Quel instrument à cordes est associé à Apollon ?|La lyre|La flûte de Pan|Le tambourin|La trompette|
+2801|Croyances|N|Quel héros dompte Pégase pour combattre la Chimère ?|Bellérophon|Persée|Héraclès|Thésée|
+2802|Croyances|N|Quelle femme donne à Thésée le fil pour sortir du Labyrinthe ?|Ariane|Phèdre|Médée|Pénélope|
+2803|Croyances|N|Quelle magicienne change les compagnons d'Ulysse en porcs ?|Circé|Calypso|Médée|Hécate|
+2804|Croyances|N|Comment s'appelle le cyclope aveuglé par Ulysse ?|Polyphème|Argos|Brontès|Antée|
+2805|Croyances|N|Quel héros troyen est le fils aîné du roi Priam ?|Hector|Pâris|Énée|Patrocle|
+2806|Croyances|N|Quel guerrier grec est le grand ami d'Achille ?|Patrocle|Ajax|Diomède|Nestor|
+2807|Croyances|N|Qui est le héros de l'Énéide, parti de Troie vers l'Italie ?|Énée|Hector|Romulus|Ulysse|
+2808|Croyances|N|Quel héros tue son père et épouse sa mère sans le savoir ?|Œdipe|Oreste|Jason|Créon|
+2809|Croyances|N|Quelle princesse Persée sauve-t-il d'un monstre marin ?|Andromède|Cassandre|Iphigénie|Europe|
+2810|Croyances|N|En quel animal Zeus se change-t-il pour enlever Europe ?|Un taureau|Un cygne|Un aigle|Un cheval|
+2811|Croyances|N|Quelle prophétesse troyenne n'est jamais crue ?|Cassandre|Hécube|Andromaque|Hélène|
+2812|Croyances|N|Quel est le nom romain d'Arès ?|Mars|Vulcain|Mercure|Saturne|
+2813|Croyances|N|Quel est le nom romain d'Hermès ?|Mercure|Apollon|Bacchus|Janus|
+2814|Croyances|N|Quel est le nom romain de Dionysos ?|Bacchus|Faunus|Silvain|Vulcain|
+2815|Croyances|N|Quel est le nom romain d'Héphaïstos ?|Vulcain|Mars|Saturne|Pluton|
+2816|Croyances|N|Quel est le nom romain de Déméter ?|Cérès|Flore|Vesta|Pomone|
+2817|Croyances|N|Quel est le nom romain d'Héra ?|Junon|Minerve|Diane|Vesta|
+2818|Croyances|N|Quel est le nom romain d'Héraclès ?|Hercule|Ajax|Mars|Atlas|
+2819|Croyances|N|Quelle déesse nordique est liée à l'amour et roule dans un char tiré par des chats ?|Freyja|Hel|Sif|Idunn|
+2820|Croyances|N|Quelle est l'épouse d'Odin ?|Frigg|Freyja|Sif|Skadi|
+2821|Croyances|N|Combien de pattes a Sleipnir, le cheval d'Odin ?|8|4|6|12|
+2822|Croyances|N|Quels oiseaux informent Odin de ce qui se passe dans le monde ?|Deux corbeaux|Deux aigles|Deux cygnes|Deux faucons|
+2823|Croyances|N|Quel organe Odin sacrifie-t-il pour obtenir la sagesse ?|Un œil|Une main|Une oreille|La langue|
+2824|Croyances|N|Comment s'appelle la lance d'Odin ?|Gungnir|Mjöllnir|Excalibur|Tyrfing|
+2825|Croyances|N|Comment s'appelle le monde des hommes chez les Nordiques ?|Midgard|Asgard|Jötunheim|Alfheim|
+2826|Croyances|N|Quelle légendaire épée le roi Arthur porte-t-il ?|Excalibur|Durandal|Joyeuse|Gram|
+2827|Croyances|N|Quel magicien conseille le roi Arthur ?|Merlin|Mordred|Perceval|Uther|
+2828|Croyances|N|Autour de quel meuble se réunissent les chevaliers du roi Arthur ?|Une table ronde|Un trône d'or|Un autel de pierre|Un coffre sacré|
+2829|Croyances|N|Quel objet sacré les chevaliers de la légende arthurienne recherchent-ils ?|Le Graal|La Toison d'or|L'Arche d'alliance|La pierre philosophale|
+2830|Croyances|N|Quelle est l'épouse du roi Arthur ?|Guenièvre|Iseult|Morgane|Viviane|
+2831|Croyances|N|Quel chevalier aime la reine Guenièvre ?|Lancelot|Gauvain|Tristan|Keu|
+2832|Croyances|N|Quelle fée est la demi-sœur d'Arthur ?|Morgane|Viviane|Mélusine|Carabosse|
+2833|Croyances|N|Qui est l'amant d'Iseult ?|Tristan|Lancelot|Roland|Yvain|
+2834|Croyances|N|Comment appelait-on les prêtres des Gaulois ?|Les druides|Les bardes|Les augures|Les chamanes|
+2835|Croyances|N|Quelle plante les druides cueillaient-ils sur les chênes, selon Pline ?|Le gui|Le houx|Le lierre|La verveine|
+2836|Croyances|N|Quel oiseau légendaire renaît de ses cendres ?|Le phénix|Le griffon|Le rokh|Le basilic|
+2837|Croyances|N|Quel animal fabuleux porte une corne unique au front ?|La licorne|La chimère|Le griffon|La manticore|
+2838|Croyances|N|Quelle créature associe un corps de lion à une tête d'aigle ?|Le griffon|Le sphinx|La chimère|L'hippogriffe|
+2839|Croyances|N|Quelle créature nordique géante vit dans la mer et entoure les navires de ses bras ?|Le kraken|Le léviathan|Le basilic|La tarasque|
+2840|Croyances|N|Comment s'appelle le géant d'argile de la tradition juive ?|Le golem|Le djinn|Le troll|Le titan|
+2841|Croyances|N|Comment appelle-t-on les esprits nés du feu dans les traditions arabes et l'islam ?|Les djinns|Les elfes|Les kappas|Les lutins|
+2842|Croyances|N|Quel dieu aztèque est représenté en serpent à plumes ?|Quetzalcoatl|Tlaloc|Huitzilopochtli|Xipe Totec|
+2843|Croyances|N|Quel dieu aztèque est celui de la pluie ?|Tlaloc|Quetzalcoatl|Tezcatlipoca|Mictlantecuhtli|
+2844|Croyances|N|Qui est le dieu du Soleil chez les Incas ?|Inti|Viracocha|Supay|Illapa|
+2845|Croyances|N|Quelle déesse japonaise du Soleil est honorée à Ise ?|Amaterasu|Izanami|Benzaiten|Inari|
+2846|Croyances|N|Quelle épopée de Mésopotamie raconte un roi d'Uruk en quête d'immortalité ?|L'épopée de Gilgamesh|Le Mahabharata|Le Kalevala|Le Popol Vuh|
+2847|Croyances|N|Comment s'appelle le singe divin compagnon de Rama ?|Hanuman|Sugriva|Ganesh|Garuda|
+2848|Croyances|N|Comment s'appelle la monture de Vishnou, mi-homme mi-oiseau ?|Garuda|Nandi|Airavata|Makara|
+2849|Croyances|N|Quelle partie de la Bible contient les quatre Évangiles ?|Le Nouveau Testament|L'Ancien Testament|Le Talmud|Le Zohar|
+2850|Croyances|N|Lequel de ces noms est celui d'un évangéliste ?|Luc|Paul|Pierre|Étienne|
+2851|Croyances|N|À qui Jésus confie-t-il les clés selon les Évangiles ?|Pierre|Jean|André|Matthieu|
+2852|Croyances|N|Quel apôtre doute de la résurrection avant de voir Jésus ?|Thomas|Philippe|Jacques|Barthélemy|
+2853|Croyances|N|Qui baptise Jésus dans le Jourdain ?|Jean le Baptiste|Pierre|Joseph|Siméon|
+2854|Croyances|N|Quel gouverneur romain juge Jésus ?|Ponce Pilate|Hérode|Caïphe|Tibère|
+2855|Croyances|N|Combien de rois mages la tradition compte-t-elle ?|3|2|4|7|
+2856|Croyances|N|Quel jour les chrétiens commémorent-ils la crucifixion ?|Le Vendredi saint|Le Jeudi saint|Le lundi de Pâques|Le mercredi des Cendres|
+2857|Croyances|N|Quelle période de quarante jours précède Pâques ?|Le carême|L'avent|La Pentecôte|L'octave|
+2858|Croyances|N|Quelle période précède Noël dans le calendrier chrétien ?|L'avent|Le carême|L'Épiphanie|La Chandeleur|
+2859|Croyances|N|Quelle fête chrétienne célèbre la venue des mages ?|L'Épiphanie|La Toussaint|L'Assomption|La Pentecôte|
+2860|Croyances|N|Quelle fête catholique est célébrée le 15 août ?|L'Assomption|L'Ascension|La Toussaint|L'Annonciation|
+2861|Croyances|N|Quelle fête chrétienne tombe le 1er novembre ?|La Toussaint|La Chandeleur|L'Assomption|La Trinité|
+2862|Croyances|N|Comment appelle-t-on le ministre du culte protestant ?|Le pasteur|Le curé|Le pope|Le diacre|
+2863|Croyances|N|Comment s'appelle la grande église siège d'un évêque ?|La cathédrale|La chapelle|L'abbatiale|La collégiale|
+2864|Croyances|N|Comment appelle-t-on le lieu où vivent des moines ?|Un monastère|Un presbytère|Un baptistère|Un oratoire|
+2865|Croyances|N|Quel saint est associé aux animaux et à la ville d'Assise ?|Saint François|Saint Antoine|Saint Dominique|Saint Benoît|
+2866|Croyances|N|Quel saint aurait partagé son manteau avec un pauvre ?|Saint Martin|Saint Georges|Saint Nicolas|Saint Éloi|
+2867|Croyances|N|Quel saint est représenté terrassant un dragon ?|Saint Georges|Saint Martin|Saint Christophe|Saint Roch|
+2868|Croyances|N|Quel saint fête-t-on le 6 décembre et distribue des friandises aux enfants ?|Saint Nicolas|Saint Valentin|Saint Sylvestre|Saint Jean|
+2869|Croyances|N|Quel est le saint patron de l'Irlande ?|Saint Patrick|Saint André|Saint David|Saint Colomban|
+2870|Croyances|N|Dans quelle ville des Hautes-Pyrénées se trouve un célèbre sanctuaire marial ?|Lourdes|Tarbes|Rocamadour|Lisieux|
+2871|Croyances|N|Quelle ville espagnole est le but des chemins de Compostelle ?|Saint-Jacques-de-Compostelle|Tolède|Burgos|Saragosse|
+2872|Croyances|N|Quelle ville est sainte pour le judaïsme, le christianisme et l'islam ?|Jérusalem|Bethléem|Médine|Damas|
+2873|Croyances|N|Comment s'appelle le vestige du Temple où prient les Juifs à Jérusalem ?|Le Mur occidental|Le Saint-Sépulcre|Le Dôme du Rocher|La tour de David|
+2874|Croyances|N|Vers quelle ville Mahomet émigre-t-il lors de l'Hégire ?|Médine|La Mecque|Jérusalem|Damas|
+2875|Croyances|N|Comment appelle-t-on les chapitres du Coran ?|Les sourates|Les psaumes|Les parashot|Les sutras|
+2876|Croyances|N|Comment appelle-t-on l'aumône obligatoire dans l'islam ?|La zakat|La chahada|La salat|La oumra|
+2877|Croyances|N|Combien de prières quotidiennes compte l'islam sunnite ?|5|3|4|7|
+2878|Croyances|N|Quelle fête musulmane est aussi appelée fête du sacrifice ?|L'Aïd el-Adha|L'Aïd el-Fitr|L'Achoura|Le Mouloud|
+2879|Croyances|N|Comment appelle-t-on la nourriture conforme aux règles du judaïsme ?|Casher|Halal|Végétalienne|Consacrée|
+2880|Croyances|N|Quelle cérémonie juive marque la majorité religieuse d'un garçon ?|La bar-mitsvah|La brit milah|Le seder|La houppa|
+2881|Croyances|N|Quel instrument en corne est sonné à Roch Hachana ?|Le shofar|Le kinnor|La menorah|Le talit|
+2882|Croyances|N|Comment appelle-t-on une personne ordonnée vivant en communauté bouddhiste ?|Un moine|Un imam|Un brahmane|Un pasteur|
+2883|Croyances|N|Quel monument bouddhiste en forme de dôme abrite des reliques ?|Le stupa|Le torii|Le minaret|Le mihrab|
+2884|Croyances|N|Quelle fleur est un symbole de pureté dans le bouddhisme ?|Le lotus|Le lys|Le chrysanthème|L'orchidée|
+2885|Croyances|N|Dans la légende de Troie, qui est réputée la plus belle femme du monde ?|Hélène|Andromaque|Briséis|Hécube|
+2886|Croyances|N|Quel objet Pâris remet-il à la déesse qu'il juge la plus belle ?|Une pomme d'or|Une couronne|Un collier|Une rose|
+2887|Croyances|N|Comment appelle-t-on le lieu de supplice le plus profond des Enfers grecs ?|Le Tartare|Les champs Élysées|L'Érèbe|Le Parnasse|
+2888|Croyances|N|Quel fleuve des Enfers sert aux dieux pour prêter serment ?|Le Styx|Le Léthé|Le Scamandre|L'Alphée|
+2889|Croyances|N|Quel fleuve des Enfers grecs apporte l'oubli ?|Le Léthé|L'Achéron|Le Cocyte|Le Styx|
+2890|Croyances|N|Quelle créature grecque a des serpents en guise de cheveux ?|La Gorgone|La Harpie|La Sirène|La Sphinge|
+2891|Croyances|N|Quel héros étrangle des serpents dès le berceau ?|Héraclès|Achille|Persée|Thésée|
+2892|Croyances|N|Quel animal à la peau invulnérable Héraclès affronte-t-il à Némée ?|Un lion|Un sanglier|Un taureau|Un ours|
+2893|Croyances|N|Quel est le dieu grec de la médecine ?|Asclépios|Morphée|Plutus|Hymen|
+2894|Croyances|N|Quel dieu grec des songes a donné son nom à un antidouleur ?|Morphée|Hypnos|Thanatos|Éole|
+2895|Croyances|N|Quelle déesse grecque personnifie la victoire ?|Niké|Némésis|Iris|Tyché|
+2896|Croyances|N|Quelle déesse grecque du foyer est la sœur de Zeus ?|Hestia|Athéna|Artémis|Perséphone|
+2897|Croyances|N|Quelle île est le berceau du mythe du Minotaure ?|La Crète|Chypre|Rhodes|Délos|
+2898|Croyances|N|Comment s'appelle la mère d'Achille, une nymphe marine ?|Thétis|Léda|Danaé|Sémélé|
+2899|Croyances|N|Quel roi de Mycènes commande les Grecs devant Troie ?|Agamemnon|Ménélas|Priam|Nestor|
+2900|Croyances|N|Quel animal Artémis fait-elle souvent son compagnon ?|La biche|Le cheval|Le dauphin|Le serpent|
+2901|Croyances|N|Quel dieu égyptien à tête de crocodile est lié au Nil ?|Sobek|Anubis|Horus|Thot|
+2902|Croyances|N|Comment appelle-t-on le récit d'un peuple sur l'origine du monde ?|Un mythe de création|Une fable|Une parabole|Une épopée|
+2903|Croyances|N|Comment appelle-t-on le fait de croire en plusieurs dieux ?|Le polythéisme|Le monothéisme|L'athéisme|L'agnosticisme|
+2904|Croyances|N|Comment appelle-t-on la croyance en un seul dieu ?|Le monothéisme|Le polythéisme|L'animisme|Le panthéisme|
+2905|Croyances|N|Comment nomme-t-on une personne qui ne croit en aucun dieu ?|Un athée|Un déiste|Un païen|Un hérétique|
+2906|Croyances|N|Comment s'appelle le voyage vers un lieu saint ?|Un pèlerinage|Une procession|Une retraite|Une croisade|
+2907|Croyances|N|Quel petit objet à grains sert aux catholiques pour prier ?|Le chapelet|L'encensoir|Le calice|L'étole|
+2908|Croyances|N|Comment appelle-t-on les courts récits imagés racontés par Jésus ?|Les paraboles|Les psaumes|Les proverbes|Les oracles|
+2909|Croyances|N|Dans la Bible, qui est vendu par ses frères et devient puissant en Égypte ?|Joseph|Benjamin|Moïse|Daniel|
+2910|Croyances|N|Quelle mer s'ouvre devant Moïse dans le récit de l'Exode ?|La mer Rouge|La mer Morte|La mer Méditerranée|La mer de Galilée|
+2911|Croyances|N|Sur quelle montagne Moïse reçoit-il les Tables de la Loi ?|Le Sinaï|Le mont Nébo|Le Carmel|L'Ararat|
+2912|Croyances|N|Quel patriarche est prêt à sacrifier son fils sur l'ordre de Dieu ?|Abraham|Jacob|Noé|Lot|
+2913|Croyances|N|Quel prophète est jeté dans la fosse aux lions ?|Daniel|Jonas|Jérémie|Ézéchiel|
+2914|Croyances|C|Qui est la mère des titans, personnification de la Terre ?|Gaïa|Rhéa|Thémis|Léto|
+2915|Croyances|C|Quelle divinité primordiale personnifie le ciel chez Hésiode ?|Ouranos|Éther|Érèbe|Pontos|
+2916|Croyances|C|Qui est la mère d'Apollon et d'Artémis ?|Léto|Maïa|Sémélé|Métis|
+2917|Croyances|C|Qui est la mère d'Hermès ?|Maïa|Léto|Danaé|Dioné|
+2918|Croyances|C|Quelle mortelle est la mère de Dionysos ?|Sémélé|Alcmène|Léda|Io|
+2919|Croyances|C|Qui est la mère d'Héraclès ?|Alcmène|Danaé|Léda|Sémélé|
+2920|Croyances|C|Qui est la mère de Persée ?|Danaé|Alcmène|Europe|Antiope|
+2921|Croyances|C|Quelle muse préside à l'histoire ?|Clio|Calliope|Érato|Thalie|
+2922|Croyances|C|Quelle muse préside à la poésie épique ?|Calliope|Clio|Melpomène|Uranie|
+2923|Croyances|C|Quelle muse préside à la tragédie ?|Melpomène|Thalie|Érato|Euterpe|
+2924|Croyances|C|Quelle déesse grecque incarne la vengeance divine contre la démesure ?|Némésis|Thémis|Hécate|Éris|
+2925|Croyances|C|Quelle déesse de la discorde lance la pomme d'or ?|Éris|Némésis|Até|Enyo|
+2926|Croyances|C|Quelle déesse grecque est la messagère liée à l'arc-en-ciel ?|Iris|Hébé|Niké|Éos|
+2927|Croyances|C|Quelle déesse grecque incarne l'aurore ?|Éos|Séléné|Iris|Nyx|
+2928|Croyances|C|Quelle déesse grecque personnifie la Lune ?|Séléné|Éos|Hestia|Thémis|
+2929|Croyances|C|Quel monstre aux cent yeux Héra charge-t-elle de surveiller Io ?|Argos|Typhon|Ladon|Géryon|
+2930|Croyances|C|Quel serpent monstrueux Apollon tue-t-il à Delphes ?|Python|Ladon|Typhon|Échidna|
+2931|Croyances|C|Comment appelle-t-on la prêtresse qui rend les oracles à Delphes ?|La Pythie|La Sibylle|La Vestale|La Ménade|
+2932|Croyances|C|Quel devin aveugle de Thèbes est célèbre dans la mythologie grecque ?|Tirésias|Calchas|Laocoon|Phinée|
+2933|Croyances|C|Quel prêtre troyen met en garde contre le cheval de bois ?|Laocoon|Calchas|Chrysès|Hélénos|
+2934|Croyances|C|Quel roi est condamné à la faim et à la soif éternelles devant l'eau et les fruits ?|Tantale|Sisyphe|Ixion|Phlégyas|
+2935|Croyances|C|Quelle jeune femme est changée en laurier pour échapper à Apollon ?|Daphné|Syrinx|Écho|Callisto|
+2936|Croyances|C|Quelle tisseuse est changée en araignée par Athéna ?|Arachné|Niobé|Philomèle|Méduse|
+2937|Croyances|C|Quelle nymphe ne peut que répéter les derniers mots entendus ?|Écho|Daphné|Syrinx|Calypso|
+2938|Croyances|C|Quel sculpteur tombe amoureux de la statue qu'il a façonnée ?|Pygmalion|Dédale|Phidias|Narcisse|
+2939|Croyances|C|Quelle mortelle épouse Éros après de longues épreuves ?|Psyché|Ariane|Daphné|Hébé|
+2940|Croyances|C|Quelle nymphe retient Ulysse sept ans sur son île ?|Calypso|Circé|Nausicaa|Scylla|
+2941|Croyances|C|Quel monstre marin fait face à Charybde ?|Scylla|Méduse|Céto|Échidna|
+2942|Croyances|C|Comment s'appelle le fils d'Ulysse et de Pénélope ?|Télémaque|Néoptolème|Astyanax|Oreste|
+2943|Croyances|C|Comment s'appelle la magicienne de Colchide qui aide Jason ?|Médée|Circé|Ariane|Hécate|
+2944|Croyances|C|Quelle chasseresse grecque est battue à la course grâce à des pommes d'or ?|Atalante|Camille|Penthésilée|Callisto|
+2945|Croyances|C|Quelle reine des Amazones possède une ceinture convoitée par Héraclès ?|Hippolyte|Penthésilée|Antiope|Mélanippe|
+2946|Croyances|C|Quel géant reprend des forces chaque fois qu'il touche la terre ?|Antée|Géryon|Cacus|Talos|
+2947|Croyances|C|Quel géant de bronze garde la Crète ?|Talos|Antée|Orion|Argos|
+2948|Croyances|C|Qui est le père d'Icare ?|Dédale|Minos|Égée|Daphnis|
+2949|Croyances|C|Quel roi d'Athènes se jette à la mer en voyant des voiles noires ?|Égée|Cécrops|Érechthée|Pandion|
+2950|Croyances|C|Qui est la fille d'Œdipe qui brave un interdit pour enterrer son frère ?|Antigone|Ismène|Électre|Iphigénie|
+2951|Croyances|C|Quel est le nom romain de Cronos ?|Saturne|Janus|Faunus|Quirinus|
+2952|Croyances|C|Quel est le nom romain de Perséphone ?|Proserpine|Pomone|Flore|Fortuna|
+2953|Croyances|C|Quel est le nom romain d'Hestia ?|Vesta|Junon|Cérès|Diane|
+2954|Croyances|C|Quelle déesse romaine préside à la floraison du printemps ?|Flore|Pomone|Cérès|Fortuna|
+2955|Croyances|C|Quelle déesse romaine veille sur les fruits et les vergers ?|Pomone|Flore|Vesta|Bellone|
+2956|Croyances|C|Comment appelle-t-on les divinités romaines qui protègent le foyer ?|Les Lares|Les Mânes|Les Parques|Les Faunes|
+2957|Croyances|C|Comment appelait-on à Rome les prêtres qui interprétaient le vol des oiseaux ?|Les augures|Les flamines|Les saliens|Les haruspices|
+2958|Croyances|C|Quel poète latin a écrit « Les Métamorphoses » ?|Ovide|Virgile|Horace|Lucrèce|
+2959|Croyances|C|Comment s'appelle le recueil islandais en prose attribué à Snorri Sturluson ?|L'Edda|Le Kalevala|La saga de Njáll|Beowulf|
+2960|Croyances|C|Quel dieu nordique garde le pont Bifrost ?|Heimdall|Tyr|Vidar|Höd|
+2961|Croyances|C|Quel dieu nordique perd une main dans la gueule de Fenrir ?|Tyr|Odin|Freyr|Bragi|
+2962|Croyances|C|Quel dieu nordique, fils d'Odin, meurt à cause d'une pousse de gui ?|Baldr|Höd|Vidar|Vali|
+2963|Croyances|C|Qui règne sur le monde des morts chez les Nordiques ?|Hel|Skadi|Frigg|Sif|
+2964|Croyances|C|Quel serpent géant entoure le monde des hommes ?|Jörmungandr|Nidhögg|Fafnir|Sköll|
+2965|Croyances|C|Quelle déesse nordique garde les pommes de jouvence ?|Idunn|Sif|Nanna|Gefjun|
+2966|Croyances|C|Quel géant primordial est tué pour créer le monde nordique ?|Ymir|Surt|Thrym|Mimir|
+2967|Croyances|C|Comment s'appellent les trois femmes qui tissent le destin chez les Nordiques ?|Les Nornes|Les Valkyries|Les Dises|Les Trolls|
+2968|Croyances|C|Quel héros nordique tue le dragon Fafnir ?|Sigurd|Beowulf|Ragnar|Gunnar|
+2969|Croyances|C|Quel est le frère de la déesse Freyja ?|Freyr|Baldr|Vali|Ull|
+2970|Croyances|C|Quelle épopée finlandaise a été compilée par Elias Lönnrot ?|Le Kalevala|L'Edda|Le Popol Vuh|Le Shâhnâmeh|
+2971|Croyances|C|Comment s'appelle le père des dieux irlandais, maître d'un grand chaudron ?|Le Dagda|Lug|Nuada|Ogme|
+2972|Croyances|C|Quel héros irlandais est surnommé le « chien de Culann » ?|Cúchulainn|Finn|Conchobar|Oisín|
+2973|Croyances|C|Quel dieu gaulois est représenté avec des bois de cerf ?|Cernunnos|Taranis|Toutatis|Ésus|
+2974|Croyances|C|Quel dieu gaulois est lié au tonnerre ?|Taranis|Cernunnos|Bélénos|Sucellus|
+2975|Croyances|C|Comment s'appelle la fée à queue de serpent liée aux Lusignan ?|Mélusine|Viviane|Morgane|La Vouivre|
+2976|Croyances|C|Comment s'appelle l'épée de Roland ?|Durandal|Joyeuse|Excalibur|Hauteclaire|
+2977|Croyances|C|Quelle déesse égyptienne incarne la vérité et l'équilibre du monde ?|Maât|Sekhmet|Tefnout|Mout|
+2978|Croyances|C|Quelle déesse égyptienne à tête de lionne est liée à la guerre ?|Sekhmet|Hathor|Selkis|Neith|
+2979|Croyances|C|Quelle déesse égyptienne du ciel étend son corps au-dessus de la Terre ?|Nout|Isis|Tefnout|Maât|
+2980|Croyances|C|Quel est le dieu égyptien de la Terre ?|Geb|Shou|Atoum|Hâpy|
+2981|Croyances|C|Quel dieu égyptien à tête de bélier façonne les hommes sur un tour de potier ?|Khnoum|Min|Montou|Sobek|
+2982|Croyances|C|Quel dieu égyptien est le protecteur de Memphis et des artisans ?|Ptah|Amon|Khonsou|Atoum|
+2983|Croyances|C|Quelle créature égyptienne dévore le cœur des morts jugés indignes ?|Ammout|Apophis|Bénou|Taouret|
+2984|Croyances|C|Quel serpent menace chaque nuit la barque du Soleil en Égypte ?|Apophis|Ouadjet|Ammout|Mehen|
+2985|Croyances|C|Dans la mythologie mésopotamienne, qui est la déesse de l'amour et de la guerre ?|Ishtar|Tiamat|Ereshkigal|Ninhursag|
+2986|Croyances|C|Quel est le compagnon de Gilgamesh ?|Enkidu|Humbaba|Utnapishtim|Marduk|
+2987|Croyances|C|Quel dieu principal de Babylone triomphe de Tiamat ?|Marduk|Enlil|Ea|Shamash|
+2988|Croyances|C|Comment s'appelle le principe du bien dans le zoroastrisme ?|Ahura Mazda|Ahriman|Mithra|Anahita|
+2989|Croyances|C|Quel est le recueil de textes sacrés du zoroastrisme ?|L'Avesta|Les Védas|Le Talmud|Le Tanakh|
+2990|Croyances|C|Quel dieu aztèque du Soleil et de la guerre protège Tenochtitlan ?|Huitzilopochtli|Tlaloc|Quetzalcoatl|Xiuhtecuhtli|
+2991|Croyances|C|Comment s'appelle le livre qui rapporte les mythes des Mayas quichés ?|Le Popol Vuh|Le Chilam Balam|Le codex Borgia|Le Kalevala|
+2992|Croyances|C|Quel est le dieu créateur chez les Incas ?|Viracocha|Inti|Pachacamac|Supay|
+2993|Croyances|C|Quel est le dieu yoruba du tonnerre ?|Shango|Ogun|Eshu|Obatala|
+2994|Croyances|C|Quel personnage araignée est un héros rusé des contes d'Afrique de l'Ouest ?|Anansi|Eshu|Leuk|Legba|
+2995|Croyances|C|Quel dieu japonais des tempêtes est le frère d'Amaterasu ?|Susanoo|Tsukuyomi|Raijin|Izanagi|
+2996|Croyances|C|Quel renard japonais est le messager de la divinité Inari ?|Le kitsune|Le tanuki|Le kappa|Le tengu|
+2997|Croyances|C|Comment s'appelle le premier livre de la Bible ?|La Genèse|L'Exode|Le Lévitique|Les Nombres|
+2998|Croyances|C|Quel est le dernier livre du Nouveau Testament ?|L'Apocalypse|Les Actes des Apôtres|L'Épître de Jude|L'Évangile de Jean|
+2999|Croyances|C|Dans la Bible, quel est l'homme présenté comme ayant vécu le plus vieux ?|Mathusalem|Noé|Adam|Hénoch|
+3000|Croyances|C|Sur quel massif l'arche de Noé se pose-t-elle selon la Genèse ?|L'Ararat|Le Sinaï|Le Liban|Le Carmel|
+3001|Croyances|C|Quelles villes sont détruites par le feu du ciel dans la Genèse ?|Sodome et Gomorrhe|Tyr et Sidon|Ninive et Babylone|Jéricho et Aï|
+3002|Croyances|C|Qui fait tomber les murailles de Jéricho au son des trompettes ?|Josué|Gédéon|Saül|Caleb|
+3003|Croyances|C|Quelle femme coupe les cheveux de Samson ?|Dalila|Judith|Jézabel|Esther|
+3004|Croyances|C|Quelle reine sauve son peuple auprès du roi Assuérus ?|Esther|Ruth|Judith|Débora|
+3005|Croyances|C|Comment s'appelle le frère aîné de Moïse ?|Aaron|Josué|Hur|Caleb|
+3006|Croyances|C|Quel apôtre est le collecteur d'impôts ?|Matthieu|André|Simon|Jacques|
+3007|Croyances|C|Qui est converti sur le chemin de Damas ?|Paul|Pierre|Étienne|Barnabé|
+3008|Croyances|C|Comment appelle-t-on le recueil d'enseignements rabbiniques formé de la Mishna et de la Guemara ?|Le Talmud|Le Tanakh|Le Zohar|Le Siddour|
+3009|Croyances|C|Quel petit étui contenant un texte est fixé au montant des portes juives ?|La mezouza|La menorah|Le téfiline|Le talit|
+3010|Croyances|C|Quelle fête juive rappelle l'histoire d'Esther ?|Pourim|Hanoucca|Souccot|Chavouot|
+3011|Croyances|C|Pendant quelle fête juive construit-on des cabanes ?|Souccot|Pessah|Pourim|Chavouot|
+3012|Croyances|C|Comment s'appelle le nouvel an juif ?|Roch Hachana|Yom Kippour|Pessah|Tou Bichvat|
+3013|Croyances|C|Comment appelle-t-on la niche d'une mosquée qui indique la direction de la prière ?|Le mihrab|Le minbar|Le minaret|L'iwan|
+3014|Croyances|C|Comment appelle-t-on la chaire d'où l'imam prononce le sermon ?|Le minbar|Le mihrab|La médersa|Le riwaq|
+3015|Croyances|C|Qui fut le premier calife après la mort de Mahomet ?|Abou Bakr|Omar|Othman|Ali|
+3016|Croyances|C|Comment s'appelle la première épouse de Mahomet ?|Khadija|Aïcha|Fatima|Hafsa|
+3017|Croyances|C|Dans la tradition musulmane, quel ange transmet la révélation ?|Jibril|Mikaïl|Israfil|Azraël|
+3018|Croyances|C|Comment s'appelle la profession de foi musulmane ?|La chahada|La zakat|La salat|La charia|
+3019|Croyances|C|Quel concile de 325 adopte un credo chrétien fondateur ?|Nicée|Trente|Chalcédoine|Éphèse|
+3020|Croyances|C|Quel concile catholique s'ouvre en 1962 ?|Vatican II|Vatican I|Trente|Latran IV|
+3021|Croyances|C|Quel théologien installé à Genève est une grande figure de la Réforme ?|Jean Calvin|Martin Luther|Ulrich Zwingli|John Knox|
+3022|Croyances|C|Quel roi d'Angleterre rompt avec Rome et fonde l'Église anglicane ?|Henri VIII|Édouard VI|Richard III|Jacques Ier|
+3023|Croyances|C|Quelle année marque le schisme entre les Églises d'Orient et d'Occident ?|1054|800|1204|1453|
+3024|Croyances|C|Comment s'appelle la basilique construite sur le tombeau supposé de saint Pierre ?|La basilique Saint-Pierre|Saint-Jean-de-Latran|Sainte-Marie-Majeure|Saint-Paul-hors-les-Murs|
+3025|Croyances|C|Quel saint est le patron des voyageurs ?|Saint Christophe|Saint Éloi|Saint Hubert|Saint Vincent|
+3026|Croyances|C|Quel saint est le patron des chasseurs ?|Saint Hubert|Saint Fiacre|Saint Crépin|Saint Yves|
+3027|Croyances|C|Quelle sainte est la patronne des musiciens ?|Sainte Cécile|Sainte Barbe|Sainte Catherine|Sainte Agathe|
+3028|Croyances|C|Quelle sainte est la patronne des pompiers ?|Sainte Barbe|Sainte Cécile|Sainte Lucie|Sainte Anne|
+3029|Croyances|C|Quel saint fondateur a rédigé une règle monastique et établi le Mont-Cassin ?|Saint Benoît|Saint Bernard|Saint Bruno|Saint Dominique|
+3030|Croyances|C|Sur quoi portent les quatre nobles vérités du bouddhisme ?|La souffrance et sa fin|La création du monde|La hiérarchie des dieux|Le cycle des saisons|
+3031|Croyances|C|Comment appelle-t-on le cycle des renaissances dans les religions indiennes ?|Le samsara|Le nirvana|Le karma|Le dharma|
+3032|Croyances|C|Dans quelle ville indienne du Gange les hindous viennent-ils se baigner et incinérer leurs morts ?|Varanasi|Agra|Jaipur|Mysore|
+3033|Croyances|C|Quelle grande épopée indienne contient la Bhagavad-Gita ?|Le Mahabharata|Le Ramayana|Les Puranas|Les Upanishads|
+3034|Croyances|C|Quelle épopée indienne raconte la quête de Rama pour retrouver Sita ?|Le Ramayana|Le Mahabharata|Le Rig-Véda|Le Pancatantra|
+3035|Croyances|C|Quelle déesse hindoue est liée au savoir et aux arts ?|Sarasvati|Lakshmi|Parvati|Kali|
+3036|Croyances|C|Quelle déesse hindoue est liée à la prospérité ?|Lakshmi|Sarasvati|Durga|Kali|
+3037|Croyances|C|Comment s'appelle le taureau, monture de Shiva ?|Nandi|Garuda|Airavata|Makara|
+3038|Croyances|C|Qui est le fondateur du sikhisme ?|Guru Nanak|Guru Gobind Singh|Mahavira|Kabir|
+3039|Croyances|C|Dans quelle ville se trouve le Temple d'or des sikhs ?|Amritsar|Delhi|Lahore|Chandigarh|
+3040|Croyances|C|Quelle religion indienne prône une non-violence stricte envers tout être vivant, avec Mahavira pour grande figure ?|Le jaïnisme|Le sikhisme|Le zoroastrisme|Le shintoïsme|
