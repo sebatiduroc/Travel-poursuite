@@ -6,8 +6,8 @@
 # NIVEAU : N = question normale (les 2 premières du tour), C = question camembert (la 3e)
 # Ne pas utiliser le caractère | dans le texte. Les lignes qui commencent par # sont ignorées.
 # Le jeu mélange l'ordre des réponses : la bonne réponse se met toujours en premier ici.
-# Contenu : 350 questions par thème (233 N + 117 C), soit 2450 questions.
-# Organisation : un bloc par thème, puis les lots 1 à 3 d'origine et les lots 4 à 11 (nouvelles questions).
+# Contenu : 380 questions par thème (253 N + 127 C), soit 2660 questions.
+# Organisation : un bloc par thème, puis les lots 1 à 3 d'origine et les lots 4 à 12 (nouvelles questions).
 
 # ==================== SPORT ====================
 # ---------- SPORT (lot 1) ----------
@@ -375,6 +375,37 @@
 2268|Sport|C|Quel stade d'Édimbourg accueille l'équipe d'Écosse de rugby ?|Murrayfield|Hampden Park|Twickenham|Celtic Park|Il a été inauguré dans les années 1920.
 2269|Sport|C|Quel stade de Cardiff est l'antre du rugby gallois ?|Le Millennium Stadium|Murrayfield|Aviva Stadium|Twickenham|Il possède un toit rétractable.
 2270|Sport|C|Quel stade de Rio accueillit les finales des Coupes du monde 1950 et 2014 ?|Le Maracanã|Le Morumbi|Le Mineirão|La Bombonera|La défaite du Brésil en 1950 y est restée célèbre.
+# ---------- SPORT (lot 12) ----------
+2451|Sport|N|Quel sport de combat se pratique avec un sabre de bambou et une armure au Japon ?|Le kendo|Le karaté|L'aïkido|Le sumo|Le sabre en bambou s'appelle un shinaï.
+2452|Sport|N|Comment appelle-t-on la tenue blanche des judokas ?|Le judogi|Le kimono de soie|Le hakama|Le dobok|Il se ferme avec une ceinture de couleur.
+2453|Sport|N|Quel sport se pratique sur un anneau de glace avec de longs patins et un chronomètre ?|Le patinage de vitesse|Le curling|Le bobsleigh|Le hockey|
+2454|Sport|N|Comment appelle-t-on l'arrivée massive de coureurs au coude à coude à la fin d'une étape ?|Un sprint massif|Une échappée|Un contre-la-montre|Une bordure|
+2455|Sport|N|Quel nom porte la voiture qui ferme la course et recueille les abandons du Tour ?|La voiture-balai|La voiture-pilote|La caravane|La voiture-bélier|Elle roule derrière le dernier coureur.
+2456|Sport|N|Quel sport de combat oppose deux adversaires sans coups, au sol et debout, et figure depuis l'Antiquité ?|La lutte|La boxe|Le kendo|La savate|La lutte gréco-romaine interdit les prises sur les jambes.
+2457|Sport|N|Au billard, comment s'appelle le bâton qui frappe la bille ?|La queue|La canne|La crosse|Le maillet|Son extrémité est enduite de craie.
+2458|Sport|N|Quel équipement un cycliste doit-il porter sur la tête en compétition ?|Un casque|Une casquette|Un bandeau|Un bonnet|Il est obligatoire chez les professionnels depuis 2003.
+2459|Sport|N|Comment appelle-t-on l'échauffement ou la récupération faits en tirant doucement sur les muscles ?|Les étirements|Les pompes|Les abdominaux|Les sprints|Ils entretiennent la souplesse.
+2460|Sport|N|Quel métal précieux récompense le vainqueur d'une épreuve olympique ?|L'or|L'argent|Le bronze|Le platine|
+2461|Sport|N|Comment appelle-t-on la marche où montent les trois premiers ?|Le podium|L'estrade|Le plongeoir|Le perchoir|Le vainqueur occupe la marche centrale.
+2462|Sport|N|Quelle ligne sépare les deux moitiés d'un terrain de football ?|La ligne médiane|La ligne de touche|La ligne de but|La ligne de fond|Le coup d'envoi est donné en son centre.
+2463|Sport|N|Comment appelle-t-on le temps ajouté à la fin d'une mi-temps de football ?|Le temps additionnel|La prolongation|Le temps mort|Le tie-break|Il compense les arrêts de jeu.
+2464|Sport|N|Au basket ou au handball, comment appelle-t-on l'interruption demandée par l'entraîneur ?|Un temps mort|Un arrêt de jeu|Une mi-temps|Un break|L'entraîneur en profite pour revoir la tactique.
+2465|Sport|N|Quel nom porte le banc des joueurs qui ne sont pas sur le terrain au début du match ?|Le banc des remplaçants|La tribune|Le vestiaire|La surface technique|
+2466|Sport|N|Comment appelle-t-on la personne qui commente un match à la radio ou à la télévision ?|Un commentateur|Un speaker du stade|Un délégué|Un arbitre vidéo|
+2467|Sport|N|Comment appelle-t-on l'aide des images pour corriger les décisions d'arbitrage au football ?|La VAR|La GPS|La HD|La DTN|Elle est apparue à la Coupe du monde en 2018.
+2468|Sport|N|Quel insigne porte au bras le chef d'une équipe de football ?|Le brassard de capitaine|La médaille|Le fanion|Le dossard|
+2469|Sport|N|Comment appelle-t-on la barre transversale et les deux montants visés au rugby, en forme de lettre ?|Les poteaux en H|Les buts en U|L'arche en T|Le portique en A|
+2470|Sport|N|En natation, comment appelle-t-on le couloir délimité par des flotteurs ?|La ligne d'eau|La piste|La travée|Le chenal|Les nageurs les plus rapides occupent souvent les couloirs centraux.
+2471|Sport|C|Quelle est la devise olympique d'origine, avec « plus vite » et « plus haut » ?|Plus fort|Plus loin|Plus beau|Plus grand|En 2021, le mot « ensemble » a été ajouté à la devise.
+2472|Sport|C|Quel joueur réunionnais aux cheveux longs fut la vedette des « Barjots » du handball ?|Jackson Richardson|Frédéric Volle|Stéphane Stoecklin|Denis Lathoud|Il jouait souvent en pointe de la défense.
+2473|Sport|C|Quel rugbyman néo-zélandais a marqué les esprits au Mondial 1995 par sa puissance ?|Jonah Lomu|Christian Cullen|Sean Fitzpatrick|Andrew Mehrtens|Cet ailier mesurait près de 1,96 m.
+2474|Sport|C|Quel plongeur américain s'est cogné la tête aux Jeux de 1988 avant de gagner l'or ?|Greg Louganis|Mark Lenzi|Klaus Dibiasi|David Boudia|Il a remporté quatre titres olympiques au total.
+2475|Sport|C|Quel coureur kényan a passé sous les deux heures au marathon lors d'un défi non homologué à Vienne en 2019 ?|Eliud Kipchoge|Kenenisa Bekele|Wilson Kipsang|Dennis Kimetto|Il a réalisé 1 h 59 min 40 s.
+2476|Sport|C|Quelle perchiste russe a porté le record féminin à 5,06 m en 2009 ?|Yelena Isinbayeva|Jennifer Suhr|Anzhelika Sidorova|Stacy Dragila|Elle a battu de nombreux records du monde.
+2477|Sport|C|Quelle skieuse américaine a dépassé les cent victoires en Coupe du monde en 2025 ?|Mikaela Shiffrin|Lindsey Vonn|Marlies Schild|Petra Vlhová|Elle excelle surtout en slalom.
+2478|Sport|C|Quel skieur italien surnommé « la Bomba » a brillé aux Jeux de 1988 et 1992 ?|Alberto Tomba|Marc Girardelli|Pirmin Zurbriggen|Piero Gros|Il a gagné le slalom géant en 1988 et en 1992.
+2479|Sport|C|Quelle discipline cycliste sur piste, née au Japon, voit des coureurs lancés par un meneur motorisé ?|Le keirin|L'omnium|L'américaine|Le scratch|Le meneur s'écarte avant le sprint final.
+2480|Sport|C|Quel nom porte au golf un score de deux coups sous le par ?|Un eagle|Un birdie|Un bogey|Un ace|Le mot signifie « aigle » en anglais.
 
 # ==================== CINÉMA ====================
 # ---------- CINÉMA (lot 1) ----------
@@ -742,6 +773,37 @@
 2298|Cinéma|C|Quel réalisateur taïwanais a obtenu un Oscar pour « Le Secret de Brokeback Mountain » ?|Ang Lee|Wong Kar-wai|Hou Hsiao-hsien|Edward Yang|Il a aussi réalisé « Tigre et Dragon ».
 2299|Cinéma|C|Quel réalisateur russe de 1925 a signé « Le Cuirassé Potemkine » ?|Sergueï Eisenstein|Vsevolod Poudovkine|Dziga Vertov|Alexandre Dovjenko|La scène de l'escalier d'Odessa est célèbre.
 2300|Cinéma|C|Quel burlesque américain était surnommé « l'homme qui ne rit jamais » ?|Buster Keaton|Harold Lloyd|Harry Langdon|Stan Laurel|Son visage impassible était sa signature.
+# ---------- CINÉMA (lot 12) ----------
+2481|Cinéma|N|Quel film de 1985 suit des enfants à la recherche du trésor d'un pirate ?|Les Goonies|Explorers|Stand by Me|Hook|Le film est signé Richard Donner.
+2482|Cinéma|N|Quel film de 1994 suit un tueur à gages et une fillette nommée Mathilda ?|Léon|Nikita|Dobermann|Assassins|Natalie Portman débutait au cinéma.
+2483|Cinéma|N|Quel film de 1999 voit un narrateur fonder avec Tyler Durden un club de combat ?|Fight Club|Seven|American Beauty|Snatch|Brad Pitt et Edward Norton en sont les vedettes.
+2484|Cinéma|N|Quel film de 1995 de David Fincher met en scène les sept péchés capitaux ?|Seven|The Game|Zodiac|Copycat|Brad Pitt et Morgan Freeman mènent l'enquête.
+2485|Cinéma|N|Quel film de 1992 voit Whoopi Goldberg se cacher dans un couvent ?|Sister Act|Ghost|La Couleur pourpre|Jumping Jack Flash|Son personnage dynamise la chorale des religieuses.
+2486|Cinéma|N|Quel film de 1998 de Spielberg part à la recherche d'un dernier frère survivant en Normandie ?|Il faut sauver le soldat Ryan|La Ligne rouge|La Liste de Schindler|Empire du soleil|La scène du débarquement est restée célèbre.
+2487|Cinéma|N|Quel duo d'acteurs mène « L'Arme fatale » : Mel Gibson et qui ?|Danny Glover|Eddie Murphy|Nick Nolte|Wesley Snipes|Son personnage répète être trop vieux pour ce travail.
+2488|Cinéma|N|Quel acteur incarne le flic de Detroit dans « Le Flic de Beverly Hills » ?|Eddie Murphy|Richard Pryor|Will Smith|Martin Lawrence|Le film est sorti en 1984.
+2489|Cinéma|N|Quel film de 1987 montre un policier transformé en cyborg à Detroit ?|RoboCop|Universal Soldier|Predator|Cyborg|Le réalisateur est Paul Verhoeven.
+2490|Cinéma|N|Quel film de 1984 voit un adolescent apprendre le karaté auprès de maître Miyagi ?|Karaté Kid|Bloodsport|Kickboxer|Le Dernier Dragon|La série « Cobra Kai » en prolonge l'histoire.
+2491|Cinéma|N|Dans quel film de 1987 Michael Douglas incarne-t-il le financier Gordon Gekko ?|Wall Street|Working Girl|Le Bûcher des vanités|L'Associé|Le rôle lui a valu un Oscar.
+2492|Cinéma|N|Quelle comédie de 1983 de Jean-Marie Poiré se déroule sous l'Occupation chez les Bourdelle ?|Papy fait de la résistance|La Septième Compagnie|Mais où est donc passée l'Armée|Uranus|Le film réunit une grande partie de la troupe du Splendid.
+2493|Cinéma|N|Quel personnage de Sylvester Stallone est un vétéran du Vietnam traqué dans la forêt ?|Rambo|Cobra|Rocky|Tango|
+2494|Cinéma|N|Quel acteur belge est surnommé « the Muscles from Brussels » ?|Jean-Claude Van Damme|Benoît Poelvoorde|Jérémie Renier|Matthias Schoenaerts|
+2495|Cinéma|N|Quel film de 1988 suit un petit garçon projectionniste en Sicile ?|Cinema Paradiso|Le Facteur|Mediterraneo|La vie est belle|
+2496|Cinéma|N|Quel film de 1985 avec Meryl Streep et Robert Redford se déroule au Kenya ?|Out of Africa|La Route des Indes|Gorilles dans la brume|Mogambo|
+2497|Cinéma|N|Quel film de 1995 de Ron Howard raconte le retour périlleux d'une mission vers la Lune ?|Apollo 13|L'Étoffe des héros|Space Cowboys|Armageddon|Tom Hanks y commande l'équipage.
+2498|Cinéma|N|Quelle comédie de 1984 de Claude Zidi met en scène deux policiers corrompus ?|Les Ripoux|Les Spécialistes|Pinot simple flic|La Balance|
+2499|Cinéma|N|Quel film de 1991 réunit Susan Sarandon et Geena Davis dans une cavale : quel jeune acteur s'y révèle ?|Brad Pitt|Johnny Depp|Matt Damon|Keanu Reeves|
+2500|Cinéma|N|Quel film de 1996 voit des extraterrestres détruire la Maison-Blanche ?|Independence Day|Mars Attacks!|Armageddon|La Guerre des mondes|
+2501|Cinéma|C|Quel film de Francis Ford Coppola a obtenu la Palme d'or en 1974 ?|Conversation secrète|Le Parrain|Outsiders|Rusty James|Gene Hackman y joue un spécialiste des écoutes.
+2502|Cinéma|C|Quel film de Miloš Forman sorti en 1975 a raflé les cinq principaux Oscars ?|Vol au-dessus d'un nid de coucou|Amadeus|Hair|Ragtime|Jack Nicholson y tient le rôle principal.
+2503|Cinéma|C|Quel film de Miloš Forman raconte la rivalité entre Salieri et Mozart ?|Amadeus|Ludwig|Immortelle Bien-aimée|Farinelli|Le film a remporté huit Oscars.
+2504|Cinéma|C|Quel film de Steven Soderbergh a obtenu la Palme d'or en 1989 ?|Sexe, mensonges et vidéo|Kafka|King of the Hill|Traffic|Le réalisateur avait 26 ans.
+2505|Cinéma|C|Quel film de David Lynch a obtenu la Palme d'or en 1990 ?|Sailor et Lula|Blue Velvet|Twin Peaks|Elephant Man|Nicolas Cage et Laura Dern en sont les héros.
+2506|Cinéma|C|Quel cinéaste a réalisé « Halloween » en 1978 et « The Thing » ?|John Carpenter|Wes Craven|Tobe Hooper|George Romero|Il compose souvent la musique de ses films.
+2507|Cinéma|C|Quel réalisateur a signé « Brazil » en 1985 ?|Terry Gilliam|Terry Jones|Ridley Scott|Michael Radford|Il faisait partie des Monty Python.
+2508|Cinéma|C|Quel film français de 1981 de Jean-Jacques Beineix tourne autour d'une cantatrice et d'un facteur ?|Diva|Subway|Mauvais Sang|La Lune dans le caniveau|C'est un titre emblématique des années 1980 en France.
+2509|Cinéma|C|Quel film de Maurice Pialat de 1983 révèle Sandrine Bonnaire ?|À nos amours|Police|Loulou|Sans toit ni loi|Elle a reçu le César du meilleur espoir.
+2510|Cinéma|C|Quel film de Claude Miller de 1981 oppose Lino Ventura et Michel Serrault dans un interrogatoire ?|Garde à vue|Mortelle randonnée|Espion, lève-toi|Canicule|Les dialogues sont de Michel Audiard.
 
 # ==================== SCIENCES ====================
 # ---------- SCIENCES (lot 1) ----------
@@ -1109,6 +1171,37 @@
 2328|Sciences|C|Quelle est la formule chimique du méthane ?|CH4|CO2|NH3|C2H6|C'est le principal composant du gaz naturel.
 2329|Sciences|C|Quel est le nom de la force qui fait dévier les vents à cause de la rotation terrestre ?|La force de Coriolis|La force de Lorentz|La force centripète|La poussée d'Archimède|Elle explique le sens de rotation des cyclones.
 2330|Sciences|C|Quelle est la somme des angles d'un pentagone ?|540 degrés|360 degrés|720 degrés|450 degrés|On peut découper un pentagone en trois triangles.
+# ---------- SCIENCES (lot 12) ----------
+2511|Sciences|N|Comment appelle-t-on une planète située hors de notre système solaire ?|Une exoplanète|Un astéroïde|Une comète|Une planète naine|On en a confirmé plusieurs milliers.
+2512|Sciences|N|Sur quelle planète observe-t-on la Grande Tache rouge ?|Jupiter|Mars|Saturne|Neptune|C'est une gigantesque tempête.
+2513|Sciences|N|Comment s'appellent les deux petites lunes de Mars ?|Phobos et Deimos|Io et Europe|Titan et Rhéa|Charon et Nix|Leurs noms signifient la peur et la terreur.
+2514|Sciences|N|Quelles sont les deux planètes sans aucune lune ?|Mercure et Vénus|Mars et Mercure|Vénus et Mars|Uranus et Neptune|Ce sont les deux planètes les plus proches du Soleil.
+2515|Sciences|N|Quelle planète a un nom de dieu romain de la guerre ?|Mars|Jupiter|Saturne|Mercure|Elle doit ce nom à sa couleur évoquant le sang.
+2516|Sciences|N|Quelle planète porte le nom de la déesse romaine de l'amour ?|Vénus|Mars|Mercure|Neptune|
+2517|Sciences|N|Quelle planète porte le nom du messager des dieux ?|Mercure|Mars|Vénus|Saturne|
+2518|Sciences|N|Les planètes Jupiter et Saturne sont principalement composées de quoi ?|De gaz|De roche|De fer|De glace d'eau pure|On les appelle des géantes gazeuses.
+2519|Sciences|N|Comment appelle-t-on les quatre planètes les plus proches du Soleil ?|Les planètes telluriques|Les géantes gazeuses|Les planètes naines|Les exoplanètes|Elles sont rocheuses : Mercure, Vénus, la Terre et Mars.
+2520|Sciences|N|Sur quelle planète un jour dure-t-il plus longtemps qu'une année ?|Vénus|Mars|Jupiter|Neptune|
+2521|Sciences|N|Sur quelle planète une année ne dure-t-elle qu'environ 88 jours ?|Mercure|Vénus|Mars|La Terre|
+2522|Sciences|N|Quelle planète met environ 29 ans à faire le tour du Soleil ?|Saturne|Mars|Jupiter|Neptune|Elle est environ dix fois plus loin du Soleil que la Terre.
+2523|Sciences|N|Sur quelle planète un robot nommé Curiosity roule-t-il depuis 2012 ?|Mars|Vénus|Mercure|La Lune|Elle doit ce nom à sa couleur évoquant le sang.
+2524|Sciences|N|Autour de quoi tourne une exoplanète le plus souvent ?|Une autre étoile|Le Soleil|La Lune|Une comète|Certaines planètes errent toutefois sans étoile.
+2525|Sciences|N|Quelle unité de distance correspond au trajet de la lumière en un an ?|L'année-lumière|L'unité astronomique|Le parsec|Le mégamètre|Elle vaut environ 9 460 milliards de kilomètres.
+2526|Sciences|N|Comment appelle-t-on la distance moyenne entre la Terre et le Soleil ?|L'unité astronomique|L'année-lumière|Le parsec|Le rayon solaire|Elle vaut environ 150 millions de kilomètres.
+2527|Sciences|N|Comment appelle-t-on le passage d'une planète devant son étoile, qui fait baisser sa lumière ?|Un transit|Une éclipse lunaire|Une conjonction|Une aurore|Cette méthode a révélé des milliers d'exoplanètes.
+2528|Sciences|N|Comment appelle-t-on la trajectoire suivie par une planète autour de son étoile ?|Une orbite|Un axe|Un méridien|Une parabole sans retour|
+2529|Sciences|N|Comment appelle-t-on un engin envoyé sans équipage pour explorer une planète ?|Une sonde spatiale|Une capsule habitée|Une station orbitale|Une navette|
+2530|Sciences|N|Parmi les huit planètes, laquelle a le plus petit diamètre ?|Mercure|Mars|Vénus|Neptune|Elle est à peine plus grande que notre Lune.
+2531|Sciences|C|Quels astronomes suisses ont découvert en 1995 la première exoplanète autour d'une étoile semblable au Soleil ?|Mayor et Queloz|Piccard et Nicollier|Zwicky et Baade|Tombaugh et Lowell|Ils ont reçu le Nobel de physique en 2019.
+2532|Sciences|C|Quel est le nom de cette première exoplanète, une géante proche de son étoile ?|51 Pegasi b|Proxima b|Kepler-22b|TRAPPIST-1e|Elle tourne autour de son étoile en un peu plus de quatre jours.
+2533|Sciences|C|Quel système, à une quarantaine d'années-lumière, compte sept planètes de taille proche de la Terre ?|TRAPPIST-1|Kepler-90|Gliese 581|HD 209458|L'étoile est une naine rouge.
+2534|Sciences|C|Quel télescope spatial lancé en 2009 a découvert des milliers d'exoplanètes par la méthode des transits ?|Kepler|Hubble|Spitzer|Gaia|Sa mission s'est achevée en 2018.
+2535|Sciences|C|Comment appelle-t-on la région autour d'une étoile où l'eau liquide est possible ?|La zone habitable|La ceinture de Kuiper|La limite de Roche|La magnétosphère|Elle dépend de la luminosité de l'étoile.
+2536|Sciences|C|Quelle lune de Jupiter, couverte de glace, cacherait un océan ?|Europe|Io|Amalthée|Thébé|Sa surface est striée de fractures.
+2537|Sciences|C|Quelle lune de Jupiter est la plus volcanique du système solaire ?|Io|Ganymède|Callisto|Europe|Les marées dues à Jupiter la chauffent.
+2538|Sciences|C|Quelle lune de Saturne projette des geysers de glace ?|Encelade|Mimas|Japet|Dioné|Elle cache un océan sous sa surface.
+2539|Sciences|C|Quel Français a prédit par le calcul la position de Neptune ?|Urbain Le Verrier|Pierre-Simon Laplace|Charles Messier|François Arago|Johann Galle l'observa en 1846 à l'endroit indiqué.
+2540|Sciences|C|Comment appelle-t-on les exoplanètes géantes très proches de leur étoile ?|Des Jupiter chauds|Des super-Terres|Des mini-Neptunes|Des planètes errantes|Leur année peut ne durer que quelques jours.
 
 # ==================== NATURE ====================
 # ---------- NATURE (lot 1) ----------
@@ -1476,6 +1569,37 @@
 2358|Nature|C|Quel groupe d'animaux marins rassemble les phoques, otaries et morses ?|Les pinnipèdes|Les cétacés|Les siréniens|Les sélaciens|Le nom signifie « pieds en forme de nageoires ».
 2359|Nature|C|Comment appelle-t-on les poissons au squelette cartilagineux comme les requins et les raies ?|Les chondrichtyens|Les ostéichtyens|Les agnathes|Les téléostéens|Leur squelette est plus léger que l'os.
 2360|Nature|C|Quelle plante fournit la fève dont on fait le chocolat ?|Le cacaoyer|Le caféier|Le caroubier|Le théier|Les fèves sont contenues dans des cabosses.
+# ---------- NATURE (lot 12) ----------
+2541|Nature|N|Quel poisson des abysses porte un leurre lumineux devant la bouche ?|La baudroie abyssale|Le poisson-globe|La murène|L'espadon|Le leurre abrite des bactéries lumineuses.
+2542|Nature|N|Quel poisson peut survivre hors de l'eau en bondissant sur la vase des mangroves ?|Le périophtalme|Le poisson-clown|La raie manta|Le mérou|
+2543|Nature|N|Quel grand singe des volcans d'Afrique fut défendu par Dian Fossey ?|Le gorille de montagne|Le chimpanzé|Le bonobo|L'orang-outan|Ses effectifs remontent grâce à la protection.
+2544|Nature|N|Quel félin d'Europe, au pelage tacheté et aux oreilles à pinceaux, vit dans les Pyrénées ibériques et reste menacé ?|Le lynx ibérique|Le chat haret|Le serval|Le caracal|Sa population s'est nettement redressée depuis les années 2000.
+2545|Nature|N|Comment appelle-t-on la hausse de la température moyenne de la planète ?|Le réchauffement climatique|La glaciation|La mousson|L'érosion|Il vient surtout des activités humaines depuis l'ère industrielle.
+2546|Nature|N|Quel gaz émis par les énergies fossiles est le principal responsable du réchauffement d'origine humaine ?|Le dioxyde de carbone|L'oxygène|L'azote|L'argon|Sa concentration a fortement augmenté depuis 1850.
+2547|Nature|N|Quel effet naturel, renforcé par l'homme, retient la chaleur près de la Terre ?|L'effet de serre|L'effet Doppler|L'effet Joule|L'effet Coriolis|Sans lui, la Terre serait glaciale.
+2548|Nature|N|Quel organisme marin blanchit quand l'eau devient trop chaude ?|Le corail|L'algue brune|L'éponge de mer|La moule|Il perd alors les algues avec lesquelles il vit.
+2549|Nature|N|Que provoque la fonte des glaciers et du Groenland sur les océans ?|Une montée du niveau|Une baisse du niveau|Une eau plus salée|Des marées plus rares|La dilatation de l'eau plus chaude y contribue aussi.
+2550|Nature|N|Comment appelle-t-on la destruction des forêts par l'homme ?|La déforestation|La désertion|Le reboisement|La sylviculture|Elle menace de nombreuses espèces tropicales.
+2551|Nature|N|Comment appelle-t-on la variété des êtres vivants sur Terre ?|La biodiversité|La biomasse|La biologie|La biotechnologie|Son érosion fait partie des limites planétaires.
+2552|Nature|N|Comment appelle-t-on une période de chaleur intense qui dure plusieurs jours ?|Une canicule|Une mousson|Un redoux|Un frimas|Il faut boire régulièrement et se mettre au frais.
+2553|Nature|N|Quel mammifère marin paisible est surnommé « vache de mer » ?|Le lamantin|Le morse|Le narval|Le phoque|Il se nourrit de plantes aquatiques.
+2554|Nature|N|Quel marsupial australien est réputé pour son air souriant ?|Le quokka|Le wombat|Le diable de Tasmanie|Le numbat|Il vit surtout sur l'île de Rottnest.
+2555|Nature|N|Quel animal est célèbre pour ses très longs doigts et son air étrange à Madagascar ?|L'aye-aye|Le fossa|Le tenrec|Le sifaka|Il tapote le bois pour trouver des larves.
+2556|Nature|N|Quel rongeur presque sans poils vit sous terre en colonies, comme des fourmis ?|Le rat-taupe nu|La taupe étoilée|Le lemming|Le gerbille|Il vit étonnamment longtemps pour un rongeur.
+2557|Nature|N|Quelle énergie renouvelable provient directement du rayonnement solaire ?|Le photovoltaïque|Le charbon|Le gaz naturel|Le pétrole|Le mot associe la lumière et l'électricité.
+2558|Nature|N|Comment appelle-t-on les énergies comme le charbon, le pétrole et le gaz ?|Les énergies fossiles|Les énergies renouvelables|Les énergies fatales|Les énergies vertes|Elles se sont formées sur des millions d'années.
+2559|Nature|N|Que font les arbres avec le CO2 lors de leur croissance ?|Ils l'absorbent|Ils le détruisent par le feu|Ils le transforment en méthane|Ils le rejettent seulement|C'est grâce à la photosynthèse.
+2560|Nature|N|Comment appelle-t-on une zone protégée où la nature est préservée, comme celle de la Vanoise ?|Un parc national|Un parc d'attractions|Un zoo|Un jardin public|Celui de la Vanoise, créé en 1963, fut le premier en France.
+2561|Nature|C|Quel petit cétacé du golfe de Californie est au bord de l'extinction ?|Le vaquita|Le béluga|Le dauphin de Commerson|Le marsouin commun|Il en reste seulement une poignée.
+2562|Nature|C|Quelle organisation publie la Liste rouge des espèces menacées ?|L'UICN|Le WWF|Greenpeace|La FAO|Elle classe les espèces selon leur risque d'extinction.
+2563|Nature|C|Quel accord de 2015 vise à contenir le réchauffement bien en dessous de 2 °C ?|L'accord de Paris|Le protocole de Kyoto|Le protocole de Montréal|L'accord de Copenhague|Il a été adopté lors de la COP21.
+2564|Nature|C|Comment s'appelle le groupe d'experts de l'ONU qui évalue le climat ?|Le GIEC|L'IPBES|L'OMM|Le PNUE|Il a partagé le prix Nobel de la paix en 2007.
+2565|Nature|C|Quel chercheur suédois a coordonné en 2009 le concept de limites planétaires ?|Johan Rockström|Paul Crutzen|Will Steffen|James Lovelock|Il dirigeait alors le Stockholm Resilience Centre.
+2566|Nature|C|Combien de limites planétaires ce cadre définit-il ?|9|5|7|12|En 2023, des chercheurs en jugeaient six déjà dépassées.
+2567|Nature|C|Quel phénomène, dû au CO2 absorbé, menace les coquillages des océans ?|L'acidification|L'eutrophisation|La désalinisation|La stratification|Elle gêne la fabrication des coquilles calcaires.
+2568|Nature|C|Quel gaz à effet de serre est émis notamment par les ruminants et les rizières ?|Le méthane|L'ozone|L'hélium|Le néon|Il réchauffe beaucoup plus que le CO2 à court terme.
+2569|Nature|C|Quel trou dans une couche protectrice a motivé le protocole de Montréal en 1987 ?|La couche d'ozone|La couche d'azote|L'ionosphère|La magnétosphère|Elle se reconstitue lentement depuis l'interdiction des CFC.
+2570|Nature|C|Quelle limite planétaire concerne les excès d'engrais ?|Les cycles de l'azote et du phosphore|L'usage de l'eau douce|La charge en aérosols|L'ozone stratosphérique|Les excès provoquent des proliférations d'algues.
 
 # ==================== HISTOIRE ====================
 # ---------- HISTOIRE (lot 1) ----------
@@ -1843,6 +1967,37 @@
 2388|Histoire|C|Quelle bataille de 1859 inspira la création de la Croix-Rouge ?|Solférino|Magenta|Sadowa|Sedan|Henry Dunant fut bouleversé par le sort des blessés.
 2389|Histoire|C|Quel Suisse est le fondateur de la Croix-Rouge ?|Henry Dunant|Gustave Moynier|Guillaume-Henri Dufour|Louis Appia|Il reçut le premier prix Nobel de la paix en 1901.
 2390|Histoire|C|Quel empereur byzantin a fait compiler un célèbre code de lois au VIe siècle ?|Justinien|Constantin|Héraclius|Théodose|Il a aussi fait construire Sainte-Sophie.
+# ---------- HISTOIRE (lot 12) ----------
+2571|Histoire|N|Quel archiduc fut assassiné à Sarajevo en 1914 ?|François-Ferdinand|Rodolphe|Maximilien|Charles|Cet attentat précipita la Première Guerre mondiale.
+2572|Histoire|N|Quels véhicules parisiens réquisitionnés ont transporté des soldats vers la Marne en 1914 ?|Des taxis|Des tramways|Des fiacres|Des bus à impériale|L'épisode est resté célèbre sous le nom de « taxis de la Marne ».
+2573|Histoire|N|Quel nouvel engin blindé les Britanniques ont-ils engagé sur la Somme en 1916 ?|Le char d'assaut|Le half-track|L'automitrailleuse|Le bulldozer|Les premiers étaient lents et tombaient souvent en panne.
+2574|Histoire|N|Dans quoi fut signé l'armistice du 11 novembre 1918, à Rethondes ?|Un wagon|Un château|Un navire|Une mairie|Hitler l'utilisa de nouveau en juin 1940.
+2575|Histoire|N|Comment appelle-t-on les soldats gravement blessés au visage pendant la Grande Guerre ?|Les gueules cassées|Les poilus perdus|Les grands brûlés|Les éclopés|
+2576|Histoire|N|Quelle fleur les Britanniques portent-ils en souvenir de la Grande Guerre ?|Le coquelicot rouge|La marguerite|La jonquille|L'œillet|
+2577|Histoire|N|Comment appelle-t-on l'extermination des Juifs d'Europe par les nazis ?|La Shoah|La diaspora|Le pogrom de Kichinev|La déportation d'Acadie|Environ six millions de Juifs ont été assassinés.
+2578|Histoire|N|Comment appelle-t-on les bombardements aériens allemands sur Londres en 1940-1941 ?|Le Blitz|Le Putsch|L'Anschluss|Le Reich|Des Londoniens dormaient dans le métro.
+2579|Histoire|N|Comment appelle-t-on l'annexion de l'Autriche par l'Allemagne en 1938 ?|L'Anschluss|Le Blitzkrieg|Le Lebensraum|La Gestapo|Le mot signifie « rattachement ».
+2580|Histoire|N|Quel procès jugea les grands responsables nazis à partir de 1945 ?|Le procès de Nuremberg|Le procès de Tokyo|Le procès de Riom|Le procès de Francfort|La notion de crime contre l'humanité y fut appliquée.
+2581|Histoire|N|Quel nom portait la police politique du régime nazi ?|La Gestapo|La Stasi|Le KGB|La Milice|
+2582|Histoire|N|Comment appelle-t-on les femmes qui travaillaient dans les usines d'obus en 14-18 ?|Les munitionnettes|Les suffragettes|Les marraines de guerre|Les cantinières|
+2583|Histoire|N|Quel empereur régnait sur l'Allemagne en 1914 ?|Guillaume II|Frédéric III|Guillaume Ier|François-Joseph|Il abdiqua en novembre 1918.
+2584|Histoire|N|Quel journal satirique français, né en 1915, moque la censure et porte un nom de palmipède ?|Le Canard enchaîné|La Baïonnette|Le Crapouillot|L'Écho de Paris|Il paraît toujours chaque mercredi.
+2585|Histoire|N|Comment appelle-t-on la carte ou le bon qui limitait les achats sous l'Occupation ?|Le ticket de rationnement|Le bon du Trésor|Le livret ouvrier|Le laissez-passer|
+2586|Histoire|N|Quelle radio de Londres diffusait des messages codés à la Résistance ?|La BBC|Radio Paris|Radio Vichy|La Voix de l'Amérique|Des phrases étranges annonçaient des opérations.
+2587|Histoire|N|Comment appelle-t-on le commerce clandestin pendant l'Occupation ?|Le marché noir|Le troc officiel|La réquisition|La contrebande d'État|
+2588|Histoire|N|Quel camp nazi situé en Pologne est devenu le symbole de l'extermination ?|Auschwitz|Dachau|Buchenwald|Ravensbrück|Le camp fut libéré par l'Armée rouge en janvier 1945.
+2589|Histoire|N|Quel insigne les nazis imposèrent-ils aux Juifs ?|L'étoile jaune|La croix gammée|Le triangle vert|Le brassard noir|
+2590|Histoire|N|Comment appelle-t-on les monuments érigés dans chaque commune pour les soldats tombés au combat ?|Les monuments aux morts|Les cénotaphes royaux|Les calvaires|Les stèles milliaires|
+2591|Histoire|C|Quelle expédition alliée de 1915 visait à forcer les détroits turcs ?|Les Dardanelles|Les Balkans de 1918|La campagne de Mésopotamie|L'expédition de Narvik|Les troupes d'Australie et de Nouvelle-Zélande y furent engagées.
+2592|Histoire|C|Quel paquebot torpillé en 1915 provoqua une vive émotion aux États-Unis ?|Le Lusitania|Le Britannic|L'Arizona|Le Sussex|Plus de mille personnes périrent.
+2593|Histoire|C|En quelle année les gaz de combat furent-ils employés massivement à Ypres ?|1915|1914|1916|1917|Le mot « ypérite » vient de cette ville.
+2594|Histoire|C|Quel as de l'aviation allemand était surnommé le « Baron rouge » ?|Manfred von Richthofen|Hermann Göring|Ernst Udet|Oswald Boelcke|Son avion était peint en rouge.
+2595|Histoire|C|Quel aviateur français aux nombreuses victoires disparut en 1917 ?|Georges Guynemer|René Fonck|Charles Nungesser|Roland Garros|Il appartenait à l'escadrille des Cigognes.
+2596|Histoire|C|Quel général français est associé à la défense de Verdun avec la « Voie sacrée » ?|Pétain|Joffre|Foch|Gallieni|Ce prestige pesa lourd en 1940.
+2597|Histoire|C|Quelle route ravitaillait Verdun depuis Bar-le-Duc ?|La Voie sacrée|Le Chemin des Dames|La route des Crêtes|La voie de la Liberté|Des milliers de camions s'y relayaient.
+2598|Histoire|C|Quelle offensive meurtrière de 1917 sur l'Aisne fut lancée par le général Nivelle ?|Le Chemin des Dames|La Somme|L'Artois|La Champagne de 1915|Elle fut suivie de mutineries.
+2599|Histoire|C|Quelle conférence de 1938 céda les Sudètes à l'Allemagne ?|Munich|Locarno|Stresa|Évian|Daladier et Chamberlain y signèrent l'accord.
+2600|Histoire|C|Quelle bataille aéronavale de juin 1942 fut un tournant dans le Pacifique ?|Midway|La mer de Corail|Leyte|Guadalcanal|Le Japon y perdit quatre porte-avions.
 
 # ==================== GÉOGRAPHIE ====================
 # ---------- GÉOGRAPHIE (lot 1) ----------
@@ -2210,6 +2365,37 @@
 2418|Géographie|C|Quelle est la capitale du Rwanda ?|Kigali|Bujumbura|Kampala|Goma|Le Rwanda est surnommé le pays des mille collines.
 2419|Géographie|C|Quelle est la capitale du Cameroun ?|Yaoundé|Douala|Libreville|Bangui|Douala est le principal port du pays.
 2420|Géographie|C|Quelle est la capitale du Gabon ?|Libreville|Brazzaville|Port-Gentil|Malabo|Elle fut fondée pour accueillir des esclaves libérés.
+# ---------- GÉOGRAPHIE (lot 12) ----------
+2601|Géographie|N|Quel numéro porte le département du Finistère ?|29|22|56|35|Sa préfecture est Quimper.
+2602|Géographie|N|Quel numéro porte le département du Nord ?|59|62|57|80|Sa préfecture est Lille.
+2603|Géographie|N|Quel numéro porte le département de la Gironde ?|33|32|40|47|Sa préfecture est Bordeaux.
+2604|Géographie|N|Quel numéro porte le département du Rhône ?|69|38|42|01|Sa préfecture est Lyon.
+2605|Géographie|N|Quel département porte le numéro 06 ?|Les Alpes-Maritimes|Les Hautes-Alpes|L'Ardèche|L'Allier|Sa préfecture est Nice.
+2606|Géographie|N|Quel département porte le numéro 31 ?|La Haute-Garonne|Le Gers|L'Hérault|Le Tarn|Toulouse en est la préfecture.
+2607|Géographie|N|Quel département porte le numéro 44 ?|La Loire-Atlantique|Le Loiret|La Haute-Loire|Le Maine-et-Loire|Nantes en est la préfecture.
+2608|Géographie|N|Quel département porte le numéro 83 ?|Le Var|Le Vaucluse|La Vendée|La Vienne|Toulon en est la préfecture.
+2609|Géographie|N|Quel département porte le numéro 2A ?|La Corse-du-Sud|La Haute-Corse|La Guadeloupe|La Réunion|La Haute-Corse porte le 2B.
+2610|Géographie|N|Quelle ville est la préfecture de l'Ain ?|Bourg-en-Bresse|Belley|Oyonnax|Gex|L'Ain porte le numéro 01.
+2611|Géographie|N|Quelle ville est la préfecture de l'Aisne ?|Laon|Saint-Quentin|Soissons|Vervins|Sa cathédrale domine une butte.
+2612|Géographie|N|Quelle ville est la préfecture de l'Allier ?|Moulins|Vichy|Montluçon|Lapalisse|La ville est traversée par l'Allier.
+2613|Géographie|N|Quelle ville est la préfecture des Hautes-Alpes ?|Gap|Briançon|Embrun|Sisteron|
+2614|Géographie|N|Quelle ville est la préfecture des Ardennes ?|Charleville-Mézières|Sedan|Rethel|Vouziers|
+2615|Géographie|N|Quelle ville est la préfecture de l'Aube ?|Troyes|Bar-sur-Aube|Romilly|Sens|La ville est réputée pour ses maisons à pans de bois.
+2616|Géographie|N|Quelle ville est la préfecture de l'Aveyron ?|Rodez|Millau|Decazeville|Espalion|
+2617|Géographie|N|Quelle ville est la préfecture du Cher ?|Bourges|Vierzon|Saint-Amand-Montrond|Sancerre|Sa cathédrale est inscrite au patrimoine mondial.
+2618|Géographie|N|Quelle ville est la préfecture de l'Eure ?|Évreux|Vernon|Les Andelys|Bernay|
+2619|Géographie|N|Quelle ville est la préfecture d'Eure-et-Loir ?|Chartres|Dreux|Châteaudun|Nogent-le-Rotrou|
+2620|Géographie|N|Quelle ville est la préfecture des Landes ?|Mont-de-Marsan|Dax|Biscarrosse|Hagetmau|
+2621|Géographie|C|Quel numéro porte le département de la Creuse ?|23|19|87|36|Sa préfecture est Guéret.
+2622|Géographie|C|Quel numéro porte le département du Cantal ?|15|12|43|48|Sa préfecture est Aurillac.
+2623|Géographie|C|Quel numéro porte le Territoire de Belfort ?|90|88|70|89|C'est l'un des plus petits départements.
+2624|Géographie|C|Quel numéro porte le département de la Seine-Saint-Denis ?|93|92|94|95|Sa préfecture est Bobigny.
+2625|Géographie|C|Quel département porte le numéro 58 ?|La Nièvre|La Moselle|Le Morbihan|La Meuse|Sa préfecture est Nevers.
+2626|Géographie|C|Quel département porte le numéro 82 ?|Le Tarn-et-Garonne|Le Tarn|Le Lot-et-Garonne|Le Lot|Sa préfecture est Montauban.
+2627|Géographie|C|Quel département porte le numéro 36 ?|L'Indre|L'Indre-et-Loire|L'Isère|Le Jura|Châteauroux en est la préfecture.
+2628|Géographie|C|Quel département porte le numéro 52 ?|La Haute-Marne|La Marne|La Mayenne|La Manche|Sa préfecture est Chaumont.
+2629|Géographie|C|Quel département porte le numéro 971 ?|La Guadeloupe|La Martinique|La Guyane|La Réunion|Sa préfecture est Basse-Terre.
+2630|Géographie|C|Quelle ville est la préfecture des Alpes-de-Haute-Provence ?|Digne-les-Bains|Manosque|Sisteron|Forcalquier|La ville est connue pour ses eaux thermales.
 
 # ==================== CULTURE GEEK ====================
 # ---------- CULTURE GEEK (lot 1) ----------
@@ -2577,3 +2763,34 @@
 2448|Culture geek|C|Quel auteur a écrit « La Horde du Contrevent » ?|Alain Damasio|Bernard Werber|Pierre Bordage|Maxime Chattam|Le roman suit une expédition à pied contre le vent.
 2449|Culture geek|C|Quel dessinateur français a signé « L'Incal » sous le nom de Moebius ?|Jean Giraud|Enki Bilal|Philippe Druillet|Jacques Tardi|Il a aussi dessiné « Blueberry ».
 2450|Culture geek|C|Qui a dessiné « La Foire aux immortels » ?|Enki Bilal|Moebius|Caza|Philippe Druillet|Il a ensuite adapté son univers au cinéma.
+# ---------- CULTURE GEEK (lot 12) ----------
+2631|Culture geek|N|Quel programme de conversation d'OpenAI, lancé fin 2022, a popularisé l'IA auprès du public ?|ChatGPT|Siri|Alexa|Cortana|Il a été lancé en novembre 2022.
+2632|Culture geek|N|Quelle entreprise française d'IA propose l'assistant « Le Chat » ?|Mistral AI|Hugging Face|Dataiku|Criteo|L'entreprise a été fondée à Paris en 2023.
+2633|Culture geek|N|Quelle entreprise développe l'assistant Claude ?|Anthropic|OpenAI|Meta|Google|L'entreprise a été fondée en 2021.
+2634|Culture geek|N|Comment appelle-t-on la consigne écrite que l'on donne à une IA générative ?|Un prompt|Un pixel|Un cookie|Un patch|En français, on parle aussi de requête.
+2635|Culture geek|N|Comment appelle-t-on une fausse vidéo très réaliste fabriquée par IA ?|Un deepfake|Un spam|Un mème|Un bug|En français, on dit parfois « hypertrucage ».
+2636|Culture geek|N|Comment dit-on qu'une IA invente une réponse fausse avec assurance ?|Elle hallucine|Elle bugue|Elle plante|Elle rame|Il faut donc vérifier les informations importantes.
+2637|Culture geek|N|Quel composant est spécialisé dans l'affichage des images et très utilisé par l'IA ?|La carte graphique|La carte réseau|La carte mère|La carte son|Elle effectue de nombreux calculs en parallèle.
+2638|Culture geek|N|Sur quelle grande carte se branchent les composants d'un PC ?|La carte mère|La carte graphique|La carte SD|La carte son|
+2639|Culture geek|N|Quel type de disque sans pièce mobile remplace souvent le disque dur ?|Le SSD|Le CD-ROM|La disquette|Le Blu-ray|Il est plus rapide et silencieux qu'un disque dur.
+2640|Culture geek|N|Quelle entreprise est célèbre pour ses cartes graphiques GeForce ?|Nvidia|Intel|Logitech|Asus|Ses puces sont très demandées pour l'IA.
+2641|Culture geek|N|Comment appelle-t-on le type de port ovale et réversible devenu courant sur les téléphones ?|L'USB-C|Le HDMI|Le VGA|Le Jack|L'Union européenne en a fait un chargeur commun.
+2642|Culture geek|N|Quel câble transporte l'image et le son vers un téléviseur ?|Le HDMI|Le VGA|L'Ethernet|Le Lightning|
+2643|Culture geek|N|Comment appelle-t-on un programme qui dialogue avec les utilisateurs par messages ?|Un chatbot|Un pare-feu|Un pilote|Un tableur|
+2644|Culture geek|N|Comment appelle-t-on les voitures capables de rouler sans conducteur grâce à l'IA ?|Des voitures autonomes|Des voitures hybrides|Des voitures connectées|Des voitures amphibies|
+2645|Culture geek|N|Que peut générer une IA comme Midjourney à partir d'un texte ?|Des images|Des repas|Des meubles réels|Des billets de banque|
+2646|Culture geek|N|Comment appelle-t-on les grands bâtiments remplis de serveurs qui font tourner l'IA ?|Des centres de données|Des centrales de tri|Des studios|Des hangars à drones|
+2647|Culture geek|N|Quel est le système de numération à deux chiffres utilisé par les ordinateurs ?|Le binaire|Le décimal|L'hexadécimal|L'octal|Il n'utilise que des 0 et des 1.
+2648|Culture geek|N|Quelle pièce d'un PC fournit le courant aux composants ?|L'alimentation|Le ventirad|La carte mère|Le modem|
+2649|Culture geek|N|Qu'est-ce qui sert à évacuer la chaleur d'un processeur ?|Un ventilateur avec radiateur|Une carte son|Un graveur|Une pile|
+2650|Culture geek|N|Comment appelle-t-on les machines programmées pour accomplir des tâches à la place de l'homme ?|Des robots|Des serveurs|Des modems|Des capteurs|
+2651|Culture geek|C|Quel test imaginé par un mathématicien britannique évalue si une machine peut passer pour un humain ?|Le test de Turing|Le test de Voight-Kampff|Le test de Rorschach|Le test de Shannon|Alan Turing l'a proposé en 1950.
+2652|Culture geek|C|Lors de quelle conférence d'été de 1956 l'expression « intelligence artificielle » s'est-elle imposée ?|Dartmouth|Solvay|Macy|Asilomar|John McCarthy en fut l'un des organisateurs.
+2653|Culture geek|C|Quel informaticien a forgé l'expression « intelligence artificielle » ?|John McCarthy|Marvin Minsky|Herbert Simon|Norbert Wiener|Il a aussi créé le langage Lisp.
+2654|Culture geek|C|Que signifie le « T » de GPT ?|Transformer|Translator|Trainer|Terminal|Cette architecture a été présentée en 2017.
+2655|Culture geek|C|Quel programme des années 1960 imitait une psychothérapeute ?|ELIZA|PARRY|SHRDLU|ALICE|Joseph Weizenbaum en est l'auteur.
+2656|Culture geek|C|Quel Français, lauréat du prix Turing 2018, est un pionnier de l'apprentissage profond ?|Yann Le Cun|Cédric Villani|Luc Julia|Arthur Mensch|Il a travaillé sur la reconnaissance d'images.
+2657|Culture geek|C|Quel chercheur a reçu le Nobel de physique 2024 avec John Hopfield pour les réseaux de neurones ?|Geoffrey Hinton|Yoshua Bengio|Demis Hassabis|Andrew Ng|Il est souvent surnommé un « parrain » de l'IA.
+2658|Culture geek|C|Quel programme de DeepMind prédit la forme en 3D des protéines ?|AlphaFold|AlphaZero|AlphaStar|AlphaCode|Il a valu un Nobel de chimie en 2024.
+2659|Culture geek|C|Qui est le directeur général d'OpenAI associé au lancement de ChatGPT ?|Sam Altman|Dario Amodei|Sundar Pichai|Satya Nadella|Il a brièvement été écarté de son poste en 2023.
+2660|Culture geek|C|Quel fondeur de Taïwan fabrique une grande part des puces les plus avancées ?|TSMC|Foxconn|MediaTek|ASUS|Ses usines principales sont à Taïwan.
