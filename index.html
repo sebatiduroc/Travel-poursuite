@@ -97,8 +97,8 @@
 
   .spinlogo{display:block;margin:12px auto 0}
   /* Pendant le tirage, les couleurs passent d'un triangle du « ? » à l'autre, et d'une part du camembert à l'autre */
-  .spinlogo .tri{animation:rotcoul 1.05s step-end infinite}
-  @keyframes rotcoul{0.000%{fill:#f97316}14.286%{fill:#ec4899}28.571%{fill:#3b82f6}42.857%{fill:#22c55e}57.143%{fill:#eab308}71.429%{fill:#14b8a6}85.714%{fill:#a855f7}100%{fill:#f97316}}
+  .spinlogo .tri{animation:rotcoul 1.2s step-end infinite}
+  @keyframes rotcoul{0%{fill:#f97316}12.5%{fill:#ec4899}25%{fill:#3b82f6}37.5%{fill:#22c55e}50%{fill:#eab308}62.5%{fill:#14b8a6}75%{fill:#a855f7}87.5%{fill:#ef4444}100%{fill:#f97316}}
   /* Logo en transit entre l'écran de tirage et l'écran de question */
   .vollogo{position:fixed;transform-origin:0 0;pointer-events:none;z-index:5}
   .vollogo>*{position:absolute;left:0;top:0;width:100%;height:100%;margin:0}
@@ -202,7 +202,8 @@ var CATS = [
   {id:'nature',   label:'Nature',       icon:'🌿', color:'#22c55e'},
   {id:'histoire', label:'Histoire',     icon:'🏛️', color:'#eab308'},
   {id:'geo',      label:'Géographie',   icon:'🌍', color:'#14b8a6'},
-  {id:'geek',     label:'Culture geek', icon:'🎮', color:'#a855f7'}
+  {id:'geek',     label:'Culture geek', icon:'🎮', color:'#a855f7'},
+  {id:'mytho',    label:'Mythologie et religion', icon:'🔱', color:'#ef4444'}
 ];
 
 /* ===== Outils ===== */
@@ -415,14 +416,14 @@ function fitScreen(){
 var logoVoulu=false;   // false, true (logo fixe) ou 'tirage' (couleurs qui tournent)
 // Même dessin que l'icône, intégré à la page pour pouvoir animer ses triangles
 function logoAnime(taille){
-  var tris=['236,44 108,184 176,176','236,44 176,176 240,124','236,44 410,146 240,124','240,124 410,146 328,192',
-            '410,146 306,270 328,192','328,192 306,270 222,262','222,262 306,270 256,356'];
+  var tris=['236,44 108,184 176,176','236,44 176,176 240,124','236,44 323,95 240,124','240,124 410,146 328,192',
+            '410,146 306,270 328,192','328,192 306,270 222,262','222,262 306,270 256,356','323,95 410,146 240,124'];
   var out=tris.map(function(pts,i){
     return '<polygon class="tri" points="'+pts+'" fill="'+CATS[i].color+'" style="animation-delay:'+(-i*0.15).toFixed(2)+'s"/>';
   }).join('');
   function bord(a){return (256+52*Math.sin(a)).toFixed(1)+' '+(438-52*Math.cos(a)).toFixed(1);}
   CATS.forEach(function(c,i){
-    out+='<path d="M256 438 L'+bord(i*2*Math.PI/7)+' A52 52 0 0 1 '+bord((i+1)*2*Math.PI/7)+' Z" class="tri" fill="'+c.color+'" style="animation-delay:'+(-i*0.15).toFixed(2)+'s"/>';
+    out+='<path d="M256 438 L'+bord(i*2*Math.PI/8)+' A52 52 0 0 1 '+bord((i+1)*2*Math.PI/8)+' Z" class="tri" fill="'+c.color+'" style="animation-delay:'+(-i*0.15).toFixed(2)+'s"/>';
   });
   var div=document.createElement('div');
   div.innerHTML='<svg class="spinlogo" viewBox="0 0 512 512" width="'+taille+'" height="'+taille+'" aria-hidden="true" stroke="#0f1420" stroke-width="5" stroke-linejoin="round">'+out+'</svg>';
@@ -521,11 +522,11 @@ function intro(){
   document.body.classList.remove('boot');
   if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var TRI=[['#f97316','108,184 236,44 176,176'],['#ec4899','176,176 236,44 240,124'],
-    ['#3b82f6','236,44 410,146 240,124'],['#22c55e','240,124 410,146 328,192'],
+    ['#3b82f6','236,44 323,95 240,124'],['#22c55e','240,124 410,146 328,192'],
     ['#eab308','328,192 410,146 306,270'],['#14b8a6','222,262 328,192 306,270'],
-    ['#a855f7','222,262 306,270 256,356']];
+    ['#a855f7','222,262 306,270 256,356'],['#ef4444','323,95 410,146 240,124']];
   var PX=256, PY=438, R=52, MX=259, MY=267;   // centre du camembert, centre du logo
-  function pt(i){var a=i*2*Math.PI/7; return (PX+R*Math.sin(a)).toFixed(1)+','+(PY-R*Math.cos(a)).toFixed(1);}
+  function pt(i){var a=i*2*Math.PI/8; return (PX+R*Math.sin(a)).toFixed(1)+','+(PY-R*Math.cos(a)).toFixed(1);}
   var pie=TRI.map(function(t,i){return '<path fill="'+t[0]+'" d="M'+PX+','+PY+' L'+pt(i)+' A'+R+','+R+' 0 0 1 '+pt(i+1)+' Z"/>';}).join('');
   var el=document.createElement('div'); el.id='intro';
   el.innerHTML='<svg aria-hidden="true"><g class="logo" stroke="#0f1420" stroke-width="5" stroke-linejoin="round" visibility="hidden">'+
