@@ -6,8 +6,8 @@
 # NIVEAU : N = question normale (les 2 premières du tour), C = question camembert (la 3e)
 # Ne pas utiliser le caractère | dans le texte. Les lignes qui commencent par # sont ignorées.
 # Le jeu mélange l'ordre des réponses : la bonne réponse se met toujours en premier ici.
-# Contenu : 320 questions par thème (213 N + 107 C), soit 2240 questions.
-# Organisation : un bloc par thème, puis les lots 1 à 3 d'origine et les lots 4 à 10 (nouvelles questions).
+# Contenu : 350 questions par thème (233 N + 117 C), soit 2450 questions.
+# Organisation : un bloc par thème, puis les lots 1 à 3 d'origine et les lots 4 à 11 (nouvelles questions).
 
 # ==================== SPORT ====================
 # ---------- SPORT (lot 1) ----------
@@ -344,6 +344,37 @@
 2058|Sport|C|Quel est le diamètre du cercle du panier de basket, en centimètres environ ?|45 cm|38 cm|55 cm|60 cm|Le ballon, lui, mesure environ 24 cm de diamètre.
 2059|Sport|C|Quel est le poids maximal, en grammes environ, d'une balle de golf réglementaire ?|46 g|30 g|60 g|75 g|Son diamètre est d'environ 43 mm.
 2060|Sport|C|Quel Français a été champion olympique de combiné nordique à Vancouver en 2010 ?|Jason Lamy-Chappuis|Sébastien Lacroix|Vincent Descombes Sevoie|Maxime Laheurte|Il était né aux États-Unis.
+# ---------- SPORT (lot 11) ----------
+2241|Sport|N|Quel sport venu du Pakistan et d'Asie du Sud se joue en retenant son souffle pour toucher ses adversaires ?|Le kabaddi|Le polo|Le sepak takraw|Le hurling|Le raideur répète un mot pour prouver qu'il ne respire pas.
+2242|Sport|N|Quel sport équestre ressemble à un basket à cheval avec un ballon à anses ?|Le horse-ball|Le polo|Le pato suisse|Le dressage|La France est une grande nation de la discipline.
+2243|Sport|N|Quel sport d'Asie du Sud-Est ressemble au volley joué avec les pieds et une balle tressée ?|Le sepak takraw|Le futsal|La pelote|Le netball|Les mains et les bras y sont interdits.
+2244|Sport|N|Quel sport de salle à cinq contre cinq est la version du football reconnue par la FIFA ?|Le futsal|Le beach soccer|Le futnet|Le handisport|Le ballon y rebondit moins qu'au football.
+2245|Sport|N|Comment appelle-t-on le sport mêlant course d'orientation, carte et boussole ?|La course d'orientation|Le trail|Le cross|La marche nordique|Il faut pointer des balises le plus vite possible.
+2246|Sport|N|Quelle marche sportive se pratique avec deux bâtons ?|La marche nordique|La marche athlétique|La raquette|Le nordic ski|Les bâtons font travailler aussi le haut du corps.
+2247|Sport|N|Quel sport aquatique mêle danse et gymnastique en musique ?|La natation artistique|Le water-polo|Le plongeon|L'aquagym|On l'appelait natation synchronisée.
+2248|Sport|N|Quelle discipline de gymnastique se pratique avec ruban, cerceau et massues ?|La gymnastique rythmique|La gymnastique artistique|Le trampoline|L'acrosport|Elle est olympique depuis 1984.
+2249|Sport|N|Comment appelle-t-on le groupe principal de coureurs dans une course cycliste ?|Le peloton|L'échappée|La bordure|Le gruppetto des leaders|Rouler dedans permet d'économiser beaucoup d'énergie.
+2250|Sport|N|Quel cycliste français, éternel second, est resté très populaire sans jamais porter le maillot jaune ?|Raymond Poulidor|Louison Bobet|Jacques Anquetil|Richard Virenque|Il est le grand-père de Mathieu van der Poel.
+2251|Sport|N|Comment appelle-t-on la personne qui dirige un match de football avec un sifflet ?|L'arbitre|Le sélectionneur|Le capitaine|Le délégué|Il est aidé par des assistants sur les côtés.
+2252|Sport|N|Comment appelle-t-on la remise en jeu au pied depuis l'angle du terrain de football ?|Le corner|Le penalty|La touche|Le coup franc|Il est accordé quand un défenseur sort le ballon derrière sa ligne.
+2253|Sport|N|Au basket, comment appelle-t-on le tir où le joueur enfonce le ballon dans le panier à la main ?|Un dunk|Un rebond|Un contre|Un écran|On parle aussi de « smash ».
+2254|Sport|N|Quel style de nage est le seul où l'on est sur le dos ?|Le dos crawlé|La brasse|Le papillon|Le crawl|
+2255|Sport|N|Quelle nage imite les mouvements de la grenouille ?|La brasse|Le papillon|Le crawl|Le dos|C'est souvent la première nage apprise en France.
+2256|Sport|N|Comment appelle-t-on l'équipement qui protège les tibias au football ?|Les protège-tibias|Les genouillères|Les crampons|Les chevillères|
+2257|Sport|N|Comment appelle-t-on les reliefs sous les chaussures de football qui évitent de glisser ?|Les crampons|Les pointes de course|Les lacets|Les cales automatiques|
+2258|Sport|N|Quel sport se pratique avec des patins à roulettes en ligne ?|Le roller|Le skateboard|La trottinette|Le BMX|
+2259|Sport|N|Quel vélo tout-terrain de petite taille sert aux courses sur bosses et aux figures ?|Le BMX|Le tandem|Le vélo couché|Le VTC|Il est olympique depuis les Jeux de Pékin.
+2260|Sport|N|Quel nom porte un vélo conçu pour deux cyclistes ?|Un tandem|Un tricycle|Un monocycle|Un VTC|
+2261|Sport|C|Quel joueur d'échecs russe fut battu par l'ordinateur Deep Blue en 1997 ?|Garry Kasparov|Anatoli Karpov|Vladimir Kramnik|Boris Spassky|C'était la première défaite d'un champion du monde en match contre une machine.
+2262|Sport|C|Quel sprinteur canadien fut disqualifié pour dopage aux Jeux de Séoul en 1988 ?|Ben Johnson|Donovan Bailey|Linford Christie|Andre De Grasse|Carl Lewis récupéra le titre du 100 m.
+2263|Sport|C|Quel mont du Vaucluse, surnommé le « géant de Provence », est redouté des cyclistes ?|Le mont Ventoux|La montagne de Lure|Le Luberon|Le mont Aigoual|Son sommet de pierres blanches est balayé par le vent.
+2264|Sport|C|Quelle est la durée d'une mi-temps au handball senior, en minutes ?|30|20|25|45|Un match compte deux mi-temps.
+2265|Sport|C|Au badminton, en combien de points se gagne un set ?|21|15|11|25|Il faut deux points d'écart, avec un plafond à 30.
+2266|Sport|C|Quelle est la hauteur d'une haie au 110 m haies masculin, en mètres ?|1,067 m|0,84 m|0,91 m|1,20 m|Cela correspond à 42 pouces.
+2267|Sport|C|Quel est le nom du stade londonien surnommé le « temple du rugby » anglais ?|Twickenham|Wembley|Lord's|Murrayfield|Il se trouve dans le sud-ouest de Londres.
+2268|Sport|C|Quel stade d'Édimbourg accueille l'équipe d'Écosse de rugby ?|Murrayfield|Hampden Park|Twickenham|Celtic Park|Il a été inauguré dans les années 1920.
+2269|Sport|C|Quel stade de Cardiff est l'antre du rugby gallois ?|Le Millennium Stadium|Murrayfield|Aviva Stadium|Twickenham|Il possède un toit rétractable.
+2270|Sport|C|Quel stade de Rio accueillit les finales des Coupes du monde 1950 et 2014 ?|Le Maracanã|Le Morumbi|Le Mineirão|La Bombonera|La défaite du Brésil en 1950 y est restée célèbre.
 
 # ==================== CINÉMA ====================
 # ---------- CINÉMA (lot 1) ----------
@@ -680,6 +711,37 @@
 2088|Cinéma|C|Quel cinéaste a obtenu la Palme d'or en 1987 pour « Sous le soleil de Satan » ?|Maurice Pialat|Bertrand Blier|Alain Cavalier|André Téchiné|Gérard Depardieu y joue un prêtre.
 2089|Cinéma|C|Quel réalisateur a signé « La Guerre des boutons » en 1962 ?|Yves Robert|Jacques Tati|Christian-Jaque|Louis Daquin|Le film est adapté du roman de Louis Pergaud.
 2090|Cinéma|C|Quel cinéaste iranien a obtenu la Palme d'or pour « Le Goût de la cerise » ?|Abbas Kiarostami|Asghar Farhadi|Jafar Panahi|Mohsen Makhmalbaf|Il l'a partagée en 1997.
+# ---------- CINÉMA (lot 11) ----------
+2271|Cinéma|N|Comment appelle-t-on le texte qui défile à la fin d'un film avec les noms de l'équipe ?|Le générique|Le synopsis|Le prologue|Le sous-titre|Certains films y cachent une dernière scène.
+2272|Cinéma|N|Comment appelle-t-on les textes écrits en bas de l'écran pour traduire les dialogues ?|Les sous-titres|Les intertitres|Les génériques|Les légendes|Ils permettent de regarder un film en version originale.
+2273|Cinéma|N|Comment appelle-t-on un film de très courte durée ?|Un court métrage|Un long métrage|Un feuilleton|Un teaser|
+2274|Cinéma|N|Comment appelle-t-on la personne qui finance et supervise la fabrication d'un film ?|Le producteur|Le distributeur|Le monteur|Le cadreur|
+2275|Cinéma|N|Comment appelle-t-on la version d'un film où les voix sont traduites dans la langue du public ?|La version française|La version originale|La version longue|La version muette|On l'abrège souvent en VF.
+2276|Cinéma|N|Quel fond de couleur utilise-t-on le plus souvent pour incruster un décor ?|Le fond vert|Le fond rouge|Le fond jaune|Le fond blanc|Cette couleur est éloignée des teintes de la peau.
+2277|Cinéma|N|Dans quel film un chien nommé Hachi attend-il son maître à la gare ?|Hatchi|Belle et Sébastien|Lassie|Bolt|L'histoire vient d'un chien japonais.
+2278|Cinéma|N|Quel film français montre un jeune garçon et une chienne des Pyrénées pendant la guerre ?|Belle et Sébastien|Crin-Blanc|L'Ours|Le Renard et l'Enfant|Cécile Aubry en a imaginé l'histoire.
+2279|Cinéma|N|Quel réalisateur français a tourné « L'Ours » et « Le Nom de la rose » ?|Jean-Jacques Annaud|Luc Jacquet|Claude Berri|Yves Boisset|
+2280|Cinéma|N|Quel documentaire suit les manchots empereurs en Antarctique ?|La Marche de l'empereur|Le Peuple migrateur|Océans|Microcosmos|Il a remporté un Oscar.
+2281|Cinéma|N|Quel documentaire montre la vie des insectes dans un pré ?|Microcosmos|Océans|Le Peuple migrateur|Home|Le film a été tourné en grande partie dans l'Aveyron.
+2282|Cinéma|N|Quel film de Jacques Perrin suit les oiseaux en vol sur de longues distances ?|Le Peuple migrateur|Microcosmos|Océans|La Planète blanche|
+2283|Cinéma|N|Quel chien de fiction, un colley, sauve sans cesse ses jeunes maîtres ?|Lassie|Rintintin|Beethoven|Milou|
+2284|Cinéma|N|Comment s'appelle le cheval blanc de Camargue d'un célèbre film français ?|Crin-Blanc|Jolly Jumper|Tornado|Flicka|
+2285|Cinéma|N|Comment s'appelle le cheval noir de Zorro ?|Tornado|Jolly Jumper|Silver|Flicka|Son maître le fait venir d'un sifflement.
+2286|Cinéma|N|Quel héros de la forêt de Sherwood vole aux riches pour donner aux pauvres ?|Robin des Bois|Zorro|Ivanhoé|Guillaume Tell|Petit Jean est son fidèle compagnon.
+2287|Cinéma|N|Quel vampire célèbre vient de Transylvanie ?|Dracula|Nosferatu junior|Lestat|Blade|Le roman de Bram Stoker date de 1897.
+2288|Cinéma|N|Quel quartier de Los Angeles symbolise le cinéma américain ?|Hollywood|Beverly Hills|Malibu|Venice|Ses grandes lettres dominent la colline.
+2289|Cinéma|N|Quel duo de dessin animé oppose un chat et une souris qui se poursuivent sans fin ?|Tom et Jerry|Titi et Grosminet|Tic et Tac|Itchy et Scratchy|
+2290|Cinéma|N|Quel oiseau très rapide échappe sans cesse à un coyote ?|Bip Bip|Titi|Daffy Duck|Woody Woodpecker|
+2291|Cinéma|C|Quel réalisateur a signé « Manon des sources » en 1986 ?|Claude Berri|Yves Robert|Claude Sautet|Bertrand Blier|Il a adapté le roman de Marcel Pagnol.
+2292|Cinéma|C|Qui a réalisé « Les Valseuses » ?|Bertrand Blier|Claude Miller|Alain Corneau|Patrice Leconte|Il était le fils de l'acteur Bernard Blier.
+2293|Cinéma|C|Quel réalisateur a signé « Ridicule » et « Les Bronzés » ?|Patrice Leconte|Claude Zidi|Francis Veber|Jean-Marie Poiré|Il a aussi réalisé « Le Mari de la coiffeuse ».
+2294|Cinéma|C|Qui a réalisé « Tous les matins du monde » ?|Alain Corneau|Gérard Corbiau|Claude Sautet|Jacques Rivette|La musique ancienne y tient la première place.
+2295|Cinéma|C|Quel réalisateur québécois a signé « Mommy » ?|Xavier Dolan|Denys Arcand|Denis Villeneuve|Jean-Marc Vallée|Le film a reçu un prix du jury à Cannes.
+2296|Cinéma|C|Quel réalisateur canadien a signé les deux volets récents de « Dune » ?|Denis Villeneuve|Xavier Dolan|David Lynch|Jean-Marc Vallée|Il a aussi signé « Premier Contact ».
+2297|Cinéma|C|Quel cinéaste hongkongais a réalisé « The Killer » avec de spectaculaires fusillades ?|John Woo|Tsui Hark|Johnnie To|Ringo Lam|Il a ensuite tourné « Volte-face » à Hollywood.
+2298|Cinéma|C|Quel réalisateur taïwanais a obtenu un Oscar pour « Le Secret de Brokeback Mountain » ?|Ang Lee|Wong Kar-wai|Hou Hsiao-hsien|Edward Yang|Il a aussi réalisé « Tigre et Dragon ».
+2299|Cinéma|C|Quel réalisateur russe de 1925 a signé « Le Cuirassé Potemkine » ?|Sergueï Eisenstein|Vsevolod Poudovkine|Dziga Vertov|Alexandre Dovjenko|La scène de l'escalier d'Odessa est célèbre.
+2300|Cinéma|C|Quel burlesque américain était surnommé « l'homme qui ne rit jamais » ?|Buster Keaton|Harold Lloyd|Harry Langdon|Stan Laurel|Son visage impassible était sa signature.
 
 # ==================== SCIENCES ====================
 # ---------- SCIENCES (lot 1) ----------
@@ -1016,6 +1078,37 @@
 2118|Sciences|C|Comment s'appelle la division cellulaire qui produit les cellules reproductrices ?|La méiose|La mitose|La scissiparité|La nécrose|Elle divise par deux le nombre de chromosomes.
 2119|Sciences|C|Quel est le symbole chimique du nickel ?|Ni|Nk|Nc|No|Ce métal est très présent dans les aciers inoxydables.
 2120|Sciences|C|Comment appelle-t-on la particule élémentaire de la lumière ?|Le photon|Le gluon|Le muon|Le neutrino|Il n'a pas de masse.
+# ---------- SCIENCES (lot 11) ----------
+2301|Sciences|N|Comment appelle-t-on l'étude des nombres et des calculs élémentaires ?|L'arithmétique|La géométrie|La statistique|La topologie|Elle porte sur les quatre opérations et les nombres entiers.
+2302|Sciences|N|Comment s'appelle le résultat d'une division ?|Le quotient|Le produit|La somme|La différence|Ce qui ne tombe pas juste s'appelle le reste.
+2303|Sciences|N|Quel est le triple de 45 ?|135|125|145|90|Il suffit d'additionner 45 trois fois.
+2304|Sciences|N|Quelle est la moitié d'un quart ?|Un huitième|Un sixième|Un demi|Un douzième|Il suffit de multiplier les dénominateurs, 4 et 2.
+2305|Sciences|N|Quelle figure à quatre côtés égaux n'a pas forcément d'angles droits ?|Le losange|Le rectangle|Le trapèze|Le cerf-volant|Le carré en est un cas particulier.
+2306|Sciences|N|Comment appelle-t-on la bosse dure formée par une entorse ou un choc contenant du sang sous la peau ?|Un hématome|Une ampoule|Une verrue|Un kyste|On l'appelle familièrement un bleu quand il est léger.
+2307|Sciences|N|Comment appelle-t-on la cassure d'un os ?|Une fracture|Une entorse|Une luxation|Un claquage|Un plâtre aide souvent l'os à se ressouder.
+2308|Sciences|N|Comment appelle-t-on l'étirement des ligaments d'une articulation ?|Une entorse|Une fracture|Une crampe|Une tendinite|La cheville est très souvent touchée.
+2309|Sciences|N|Comment appelle-t-on les minuscules sacs des poumons où se font les échanges de gaz ?|Les alvéoles|Les bronches|Les plèvres|Les capillaires|Les poumons en contiennent des centaines de millions.
+2310|Sciences|N|Quel tube relie la gorge à l'estomac ?|L'œsophage|La trachée|Le larynx|Le côlon|Les aliments y avancent grâce à des contractions musculaires.
+2311|Sciences|N|Quel organe contient les cordes vocales ?|Le larynx|Le pharynx|La trachée|La luette|
+2312|Sciences|N|Comment appelle-t-on le défaut de vision qui empêche de bien voir de loin ?|La myopie|La presbytie|L'hypermétropie|Le daltonisme|L'image se forme en avant de la rétine.
+2313|Sciences|N|Quel trouble de la vision fait confondre certaines couleurs ?|Le daltonisme|La myopie|L'astigmatisme|La cataracte|Son nom vient du chimiste John Dalton.
+2314|Sciences|N|Comment appelle-t-on le passage d'un liquide en gaz ?|La vaporisation|La fusion|La condensation|La solidification|
+2315|Sciences|N|Comment appelle-t-on un angle plus petit que l'angle droit ?|Un angle aigu|Un angle obtus|Un angle plat|Un angle rentrant|
+2316|Sciences|N|Quel solide a la forme d'une boîte de conserve ?|Le cylindre|Le cône|La pyramide|La sphère|
+2317|Sciences|N|Combien de mètres représente un hectomètre ?|100|10|1 000|10 000|Le préfixe hecto signifie cent.
+2318|Sciences|N|Combien de centimètres carrés y a-t-il dans un mètre carré ?|10 000|100|1 000|100 000|
+2319|Sciences|N|Quelle est la somme des nombres de 1 à 10 ?|55|45|50|100|
+2320|Sciences|N|Comment appelle-t-on le nombre obtenu en multipliant un nombre par lui-même ?|Son carré|Son double|Sa racine|Son inverse|
+2321|Sciences|C|Comment appelle-t-on l'opacification du cristallin avec l'âge ?|La cataracte|Le glaucome|La DMLA|La conjonctivite|On la traite par une opération très courante.
+2322|Sciences|C|Quel médecin autrichien a découvert les groupes sanguins vers 1900 ?|Karl Landsteiner|Ignace Semmelweis|Robert Koch|Christian Barnard|Il a reçu le prix Nobel en 1930.
+2323|Sciences|C|Quel chirurgien britannique a popularisé l'usage des antiseptiques au XIXe siècle ?|Joseph Lister|James Simpson|John Hunter|Astley Cooper|Il utilisait le phénol pour désinfecter.
+2324|Sciences|C|Quel médecin anglais a décrit la circulation du sang au XVIIe siècle ?|William Harvey|Thomas Sydenham|Edward Jenner|Robert Boyle|Il a montré que le cœur agit comme une pompe.
+2325|Sciences|C|Qui a inventé la machine à calculer appelée Pascaline ?|Blaise Pascal|Gottfried Leibniz|Charles Babbage|John Napier|Il voulait aider son père dans ses calculs.
+2326|Sciences|C|Quel est le nom du nombre 1 suivi de cent zéros ?|Un gogol|Un googolplex|Un décillion|Un centillion|Il a inspiré le nom de Google.
+2327|Sciences|C|Comment s'appelle la mémoire génétique portée par une molécule à une seule chaîne ?|L'ARN|L'ADN|L'ATP|Le glucose|L'ARN messager sert à fabriquer les protéines.
+2328|Sciences|C|Quelle est la formule chimique du méthane ?|CH4|CO2|NH3|C2H6|C'est le principal composant du gaz naturel.
+2329|Sciences|C|Quel est le nom de la force qui fait dévier les vents à cause de la rotation terrestre ?|La force de Coriolis|La force de Lorentz|La force centripète|La poussée d'Archimède|Elle explique le sens de rotation des cyclones.
+2330|Sciences|C|Quelle est la somme des angles d'un pentagone ?|540 degrés|360 degrés|720 degrés|450 degrés|On peut découper un pentagone en trois triangles.
 
 # ==================== NATURE ====================
 # ---------- NATURE (lot 1) ----------
@@ -1352,6 +1445,37 @@
 2148|Nature|C|Quelle famille de plantes comprend la tomate et la pomme de terre ?|Les solanacées|Les cucurbitacées|Les apiacées|Les brassicacées|L'aubergine et le poivron en font aussi partie.
 2149|Nature|C|Quel est le plus grand crustacé terrestre, capable d'ouvrir des noix de coco ?|Le crabe de cocotier|La langouste|Le tourteau|Le homard|Il peut peser plus de 3 kg.
 2150|Nature|C|Comment appelle-t-on un animal qui met au monde des petits déjà formés ?|Un vivipare|Un ovipare|Un amphibien|Un parthénogénétique|C'est le cas de la plupart des mammifères.
+# ---------- NATURE (lot 11) ----------
+2331|Nature|N|Comment appelle-t-on le petit de l'ours ?|L'ourson|Le louveteau|Le lionceau|Le renardeau|Il naît en plein hiver chez l'ours brun.
+2332|Nature|N|Comment appelle-t-on le petit de l'aigle ?|L'aiglon|Le poussin|Le caneton|Le pigeonneau|
+2333|Nature|N|Comment s'appelle le cri du corbeau ?|Le croassement|Le coassement|Le roucoulement|Le gazouillis|La grenouille, elle, coasse.
+2334|Nature|N|Quel oiseau vole en formation en V lors des migrations, en cacardant ?|L'oie sauvage|Le moineau|L'hirondelle|La chouette|La formation économise de l'énergie.
+2335|Nature|N|Quel animal marin à coquille produit des perles ?|L'huître|La moule bleue|Le bulot|La palourde|La perle se forme autour d'un corps étranger.
+2336|Nature|N|Quel animal marin a une coquille remplie de piquants et se pêche sur les rochers ?|L'oursin|L'anémone|L'étoile de mer|Le bernard-l'ermite|
+2337|Nature|N|Quel crustacé occupe des coquilles vides pour se protéger ?|Le bernard-l'ermite|Le homard|La crevette|Le tourteau|Il change de coquille en grandissant.
+2338|Nature|N|Quel grand poisson à corps aplati possède parfois un dard venimeux à la queue ?|La raie|La sole|Le turbot|La limande|
+2339|Nature|N|Quelle partie de la fleur, souvent colorée, attire les insectes ?|Les pétales|Les sépales|Le pédoncule|Les racines|
+2340|Nature|N|Quel oiseau de basse-cour glougloute ?|Le dindon|Le coq|Le canard|Le jars|
+2341|Nature|N|Quel oiseau marin blanc crie au-dessus des ports ?|La mouette|Le merle|La pie|La chouette|Elle est généralement plus petite que le goéland.
+2342|Nature|N|Quel petit oiseau brun et gris picore partout dans les villes ?|Le moineau|Le faucon|Le pic|Le coucou|
+2343|Nature|N|Quel oiseau noir au bec jaune chante à l'aube dans les jardins ?|Le merle|Le corbeau|La corneille|L'étourneau|
+2344|Nature|N|Quel gros insecte velu et bruyant butine les fleurs ?|Le bourdon|Le frelon|Le taon|Le hanneton|Il pollinise même par temps frais.
+2345|Nature|N|Quel parasite saute sur les chiens et les chats ?|La puce|Le pou|La fourmi|Le moustique|
+2346|Nature|N|Quel animal rayé, noir et blanc, projette un liquide malodorant pour se défendre ?|La mouffette|Le blaireau|Le raton laveur|Le putois d'Europe|On l'appelle aussi sconse.
+2347|Nature|N|Quel animal d'Amérique au masque noir lave parfois sa nourriture ?|Le raton laveur|La mouffette|L'opossum|Le coati|
+2348|Nature|N|Quel arbre dont les feuilles parfumées servent à faire des infusions calmantes ?|Le tilleul|Le platane|Le frêne|L'orme|On en récolte les fleurs en début d'été.
+2349|Nature|N|Quelle plante grimpante au feuillage persistant couvre les vieux murs ?|Le lierre|Le houblon|La vigne vierge|Le liseron|
+2350|Nature|N|Quelle plante à boules blanches pousse en hauteur sur les branches des arbres ?|Le gui|Le houx|Le lierre|La mousse|C'est une plante qui parasite les arbres.
+2351|Nature|C|Comment appelle-t-on la partie mâle de la fleur qui porte le pollen ?|L'étamine|Le pistil|Le stigmate|L'ovaire|Elle se termine par l'anthère.
+2352|Nature|C|Comment appelle-t-on l'organe femelle de la fleur ?|Le pistil|L'étamine|L'anthère|Le sépale|Il devient souvent le fruit après fécondation.
+2353|Nature|C|Quelle famille d'oiseaux regroupe les pies, les geais et les corbeaux ?|Les corvidés|Les passéridés|Les columbidés|Les turdidés|Ils comptent parmi les oiseaux les plus ingénieux.
+2354|Nature|C|Quelle famille regroupe les chats, les lions et les tigres ?|Les félidés|Les canidés|Les mustélidés|Les ursidés|La plupart ont des griffes rétractiles.
+2355|Nature|C|À quelle famille appartiennent la belette, la loutre et le blaireau ?|Les mustélidés|Les viverridés|Les canidés|Les procyonidés|La fouine et l'hermine en font aussi partie.
+2356|Nature|C|Comment appelle-t-on les animaux qui ont des sabots ?|Les ongulés|Les plantigrades|Les édentés|Les pinnipèdes|Le cheval et la vache en sont des exemples.
+2357|Nature|C|Comment appelle-t-on les animaux qui marchent sur la plante des pieds, comme l'ours ?|Des plantigrades|Des digitigrades|Des onguligrades|Des palmipèdes|L'être humain en est aussi un.
+2358|Nature|C|Quel groupe d'animaux marins rassemble les phoques, otaries et morses ?|Les pinnipèdes|Les cétacés|Les siréniens|Les sélaciens|Le nom signifie « pieds en forme de nageoires ».
+2359|Nature|C|Comment appelle-t-on les poissons au squelette cartilagineux comme les requins et les raies ?|Les chondrichtyens|Les ostéichtyens|Les agnathes|Les téléostéens|Leur squelette est plus léger que l'os.
+2360|Nature|C|Quelle plante fournit la fève dont on fait le chocolat ?|Le cacaoyer|Le caféier|Le caroubier|Le théier|Les fèves sont contenues dans des cabosses.
 
 # ==================== HISTOIRE ====================
 # ---------- HISTOIRE (lot 1) ----------
@@ -1688,6 +1812,37 @@
 2178|Histoire|C|Quel homme politique fut à la tête du gouvernement du Front populaire ?|Léon Blum|Édouard Daladier|Jean Jaurès|Édouard Herriot|Il dirigea le gouvernement à partir de juin 1936.
 2179|Histoire|C|Quelle reine de Palmyre défia Rome au IIIe siècle ?|Zénobie|Boadicée|Cléopâtre|Didon|Elle fut vaincue par l'empereur Aurélien.
 2180|Histoire|C|Quel chef gaulois pilla Rome vers 390 avant J.-C. ?|Brennus|Vercingétorix|Ambiorix|Dumnorix|On lui attribue la formule « Malheur aux vaincus ».
+# ---------- HISTOIRE (lot 11) ----------
+2361|Histoire|N|Comment appelle-t-on l'art de la préhistoire peint sur les parois ?|L'art pariétal|L'art roman|L'art gothique|L'art baroque|La grotte Chauvet en offre de très anciens exemples.
+2362|Histoire|N|Quelle découverte de la préhistoire permit de cuire et de se réchauffer ?|La maîtrise du feu|La roue|L'écriture|La poterie|Elle remonte à plusieurs centaines de milliers d'années.
+2363|Histoire|N|Comment appelle-t-on les routes marchandes reliant la Chine à la Méditerranée ?|La route de la soie|La route des épices|La route de l'ambre|La voie Appienne|On y échangeait aussi des idées et des techniques.
+2364|Histoire|N|Comment appelle-t-on les associations d'artisans au Moyen Âge ?|Les corporations|Les confréries de chevalerie|Les syndicats|Les parlements|
+2365|Histoire|N|Comment appelle-t-on les navires rapides des explorateurs portugais ?|Les caravelles|Les galions|Les frégates|Les trirèmes|
+2366|Histoire|N|Comment appelle-t-on les marins autorisés par leur roi à attaquer les navires ennemis ?|Les corsaires|Les pirates|Les flibustiers libres|Les mousses|Ils agissaient avec une « lettre de marque ».
+2367|Histoire|N|Quel corsaire de Saint-Malo s'illustra sous Napoléon ?|Robert Surcouf|Jean Bart|Duguay-Trouin|Barbe Noire|Sa statue domine les remparts de Saint-Malo.
+2368|Histoire|N|Quels soldats armés d'un mousquet ont inspiré Alexandre Dumas ?|Les mousquetaires|Les grenadiers|Les dragons|Les lansquenets|
+2369|Histoire|N|Comment appelait-on les paysans royalistes insurgés de l'Ouest sous la Révolution ?|Les chouans|Les jacobins|Les montagnards|Les fédérés|Leur cri de ralliement imitait la chouette.
+2370|Histoire|N|Comment surnommait-on les vieux soldats de la garde de Napoléon ?|Les grognards|Les poilus|Les braves|Les cuirassiers|
+2371|Histoire|N|Comment appelle-t-on les bandes de métal et de cuir portées par les chevaliers pour se protéger ?|Une armure|Un bouclier|Un blason|Une bannière|Une armure complète pouvait peser plus de 20 kg.
+2372|Histoire|N|Comment appelle-t-on le dessin coloré qui identifie une famille noble sur un écu ?|Le blason|Le sceau|L'étendard|La devise|
+2373|Histoire|N|Quel fossé rempli d'eau entoure souvent un château fort ?|Les douves|Les remparts|Les créneaux|Les mâchicoulis|On les franchissait par un pont-levis.
+2374|Histoire|N|Quel empire ancien avait pour souverain Darius ?|L'empire perse|L'empire romain|L'empire hittite|L'empire assyrien|Il s'étendait de l'Égypte jusqu'à l'Indus.
+2375|Histoire|N|Comment appelle-t-on les canaux de pierre par lesquels les Romains amenaient l'eau ?|Les aqueducs|Les thermes|Les forums|Les amphithéâtres|Ils fonctionnaient grâce à une pente très faible.
+2376|Histoire|N|Comment appelle-t-on les bains publics romains ?|Les thermes|Les arènes|Les forums|Les temples|
+2377|Histoire|N|Quelle place publique était le centre de la vie d'une ville romaine ?|Le forum|L'agora|Le cirque|Le capitole|
+2378|Histoire|N|Comment appelle-t-on la place publique d'une cité grecque ?|L'agora|Le forum|L'acropole|Le gymnase|
+2379|Histoire|N|Quel préfet de Napoléon III a transformé Paris avec de grands boulevards ?|Haussmann|Poubelle|Rambuteau|Lépine|Il était préfet de la Seine.
+2380|Histoire|N|Quel préfet a donné son nom aux récipients à ordures ?|Eugène Poubelle|Haussmann|Lépine|Rambuteau|Son arrêté date de 1884.
+2381|Histoire|C|En quelle année les croisés ont-ils pris Jérusalem lors de la première croisade ?|1099|1095|1147|1187|La ville fut prise en juillet.
+2382|Histoire|C|Quel sultan reprit Jérusalem en 1187 ?|Saladin|Soliman|Baybars|Nur ad-Din|Sa victoire de Hattin précéda la prise de la ville.
+2383|Histoire|C|En quelle année s'est achevée la guerre de Cent Ans ?|1453|1429|1475|1415|La bataille de Castillon en marqua la fin.
+2384|Histoire|C|Quel réformateur afficha ses 95 thèses en 1517 ?|Martin Luther|Jean Calvin|Ulrich Zwingli|Jan Hus|Ce geste marque le début de la Réforme.
+2385|Histoire|C|Quel surintendant des finances fut arrêté sur ordre de Louis XIV en 1661 ?|Nicolas Fouquet|Colbert|Louvois|Le Tellier|Il possédait le château de Vaux-le-Vicomte.
+2386|Histoire|C|Quelle tsarine d'origine allemande correspondait avec Voltaire ?|Catherine II|Élisabeth Ire|Anna Ivanovna|Alexandra|Elle a aussi soutenu Diderot.
+2387|Histoire|C|Quelle bataille de 1854 opposa les Alliés aux Russes au début de la guerre de Crimée ?|L'Alma|Solférino|Sadowa|Magenta|Un pont de Paris en porte le nom.
+2388|Histoire|C|Quelle bataille de 1859 inspira la création de la Croix-Rouge ?|Solférino|Magenta|Sadowa|Sedan|Henry Dunant fut bouleversé par le sort des blessés.
+2389|Histoire|C|Quel Suisse est le fondateur de la Croix-Rouge ?|Henry Dunant|Gustave Moynier|Guillaume-Henri Dufour|Louis Appia|Il reçut le premier prix Nobel de la paix en 1901.
+2390|Histoire|C|Quel empereur byzantin a fait compiler un célèbre code de lois au VIe siècle ?|Justinien|Constantin|Héraclius|Théodose|Il a aussi fait construire Sainte-Sophie.
 
 # ==================== GÉOGRAPHIE ====================
 # ---------- GÉOGRAPHIE (lot 1) ----------
@@ -2024,6 +2179,37 @@
 2208|Géographie|C|Quelle est la capitale de la Moldavie ?|Chisinau|Tiraspol|Iasi|Minsk|La Moldavie est voisine de la Roumanie.
 2209|Géographie|C|Quel est le chef-lieu de la Haute-Loire ?|Le Puy-en-Velay|Brioude|Yssingeaux|Saint-Flour|La ville est connue pour ses lentilles et sa dentelle.
 2210|Géographie|C|Quel est le chef-lieu de l'Ariège ?|Foix|Pamiers|Saint-Girons|Tarbes|Son château domine la vieille ville.
+# ---------- GÉOGRAPHIE (lot 11) ----------
+2391|Géographie|N|Comment appelle-t-on une vallée étroite envahie par la mer en Bretagne ?|Une ria|Un fjord|Un delta|Un lagon|L'estuaire de la Rance en est un exemple.
+2392|Géographie|N|Comment appelle-t-on une île de corail en forme d'anneau ?|Un atoll|Un récif-barrière|Un archipel|Un îlot volcanique|Les Tuamotu en comptent de nombreux.
+2393|Géographie|N|Comment appelle-t-on l'étendue d'eau calme à l'intérieur d'un atoll ?|Un lagon|Un estuaire|Une crique|Une rade|Ses eaux peu profondes sont protégées des vagues.
+2394|Géographie|N|Comment appelle-t-on une étroite bande de terre reliant deux terres ?|Un isthme|Un détroit|Un cap|Une presqu'île|L'isthme de Corinthe relie le Péloponnèse au continent.
+2395|Géographie|N|Comment appelle-t-on une pointe de terre qui s'avance dans la mer ?|Un cap|Une baie|Un golfe|Un isthme|
+2396|Géographie|N|Quel cap, à la pointe sud de l'Amérique, est redouté des marins ?|Le cap Horn|Le cap de Bonne-Espérance|Le cap Nord|Le cap Leeuwin|Les navires y affrontent de violentes tempêtes.
+2397|Géographie|N|Quel cap marque l'extrémité de la Norvège, célèbre pour le soleil de minuit ?|Le cap Nord|Le cap Horn|Le cap Blanc|Le cap Fréhel|
+2398|Géographie|N|Quelle pointe du Finistère est le célèbre bout du monde breton ?|La pointe du Raz|La pointe de Grave|La pointe du Hoc|Le cap Ferret|Le phare de la Vieille se dresse au large.
+2399|Géographie|N|Dans quel département se trouvent les gorges du Verdon côté Castellane ?|Les Alpes-de-Haute-Provence|Le Vaucluse|La Drôme|L'Ardèche|
+2400|Géographie|N|Dans quel département se trouve le pont du Gard ?|Le Gard|L'Hérault|Le Vaucluse|La Lozère|L'ouvrage romain enjambe le Gardon.
+2401|Géographie|N|Dans quelle ville française se trouvent les arènes et la Maison carrée ?|À Nîmes|À Arles|À Orange|À Béziers|
+2402|Géographie|N|Quelle ville est réputée pour son festival de bande dessinée ?|Angoulême|Avignon|Cannes|Deauville|Le festival a lieu en hiver.
+2403|Géographie|N|Comment appelle-t-on la représentation de la Terre sur une sphère ?|Un globe|Un atlas|Un planisphère|Une boussole|Les premiers connus datent de la fin du XVe siècle.
+2404|Géographie|N|Du côté de quel point cardinal le Soleil se lève-t-il ?|L'est|L'ouest|Le nord|Le sud|
+2405|Géographie|N|Comment appelle-t-on une grande masse de glace qui glisse lentement en montagne ?|Un glacier|Un iceberg|Une avalanche|Un névé|
+2406|Géographie|N|Comment appelle-t-on un bloc de glace détaché qui flotte en mer ?|Un iceberg|Un glacier|Une banquise|Un névé|La plus grande partie est sous l'eau.
+2407|Géographie|N|Comment appelle-t-on le lieu d'où jaillit un cours d'eau ?|La source|L'embouchure|Le confluent|Le delta|
+2408|Géographie|N|Comment appelle-t-on un cours d'eau qui se jette dans un autre ?|Un affluent|Un canal|Un confluent|Un torrent|
+2409|Géographie|N|Quelle ville est la préfecture du Morbihan ?|Vannes|Lorient|Quimper|Saint-Brieuc|La ville borde le golfe du Morbihan.
+2410|Géographie|N|Quelle ville est la préfecture des Côtes-d'Armor ?|Saint-Brieuc|Lannion|Dinan|Vannes|La ville domine une baie de la Manche.
+2411|Géographie|C|Quelle est la capitale de la Bosnie-Herzégovine ?|Sarajevo|Mostar|Banja Luka|Pristina|L'archiduc François-Ferdinand y fut assassiné en 1914.
+2412|Géographie|C|Quelle est la capitale de l'Estonie ?|Tallinn|Riga|Tartu|Vilnius|Sa vieille ville médiévale est très bien conservée.
+2413|Géographie|C|Quelle est la capitale de l'Arménie ?|Erevan|Tbilissi|Bakou|Gyumri|On y aperçoit le mont Ararat.
+2414|Géographie|C|Quelle est la capitale de la Géorgie ?|Tbilissi|Erevan|Batoumi|Koutaïssi|La ville est connue pour ses bains sulfureux.
+2415|Géographie|C|Quelle est la capitale du Tadjikistan ?|Douchanbé|Bichkek|Tachkent|Samarcande|Son nom signifie « lundi ».
+2416|Géographie|C|Quelle est la capitale du Botswana ?|Gaborone|Windhoek|Maseru|Lusaka|Le Botswana est voisin de l'Afrique du Sud.
+2417|Géographie|C|Quelle est la capitale de l'Ouganda ?|Kampala|Kigali|Nairobi|Juba|La ville est proche du lac Victoria.
+2418|Géographie|C|Quelle est la capitale du Rwanda ?|Kigali|Bujumbura|Kampala|Goma|Le Rwanda est surnommé le pays des mille collines.
+2419|Géographie|C|Quelle est la capitale du Cameroun ?|Yaoundé|Douala|Libreville|Bangui|Douala est le principal port du pays.
+2420|Géographie|C|Quelle est la capitale du Gabon ?|Libreville|Brazzaville|Port-Gentil|Malabo|Elle fut fondée pour accueillir des esclaves libérés.
 
 # ==================== CULTURE GEEK ====================
 # ---------- CULTURE GEEK (lot 1) ----------
@@ -2360,3 +2546,34 @@
 2238|Culture geek|C|Quel auteur polonais a créé le Sorceleur ?|Andrzej Sapkowski|Stanisław Lem|Jacek Dukaj|Rafał Kosik|Son héros s'appelle Geralt de Riv.
 2239|Culture geek|C|Quelle entreprise a développé « The Witcher 3 » ?|CD Projekt|Techland|Bethesda|BioWare|Le studio est polonais.
 2240|Culture geek|C|Quel studio a créé la série « The Elder Scrolls » ?|Bethesda|BioWare|Obsidian|Larian|Le plus célèbre épisode est « Skyrim ».
+# ---------- CULTURE GEEK (lot 11) ----------
+2421|Culture geek|N|Comment appelle-t-on la page d'accueil de l'ordinateur avec ses icônes ?|Le bureau|La corbeille|La barre d'adresse|Le menu contextuel|On y place des raccourcis vers ses fichiers.
+2422|Culture geek|N|Comment appelle-t-on une image de l'écran que l'on enregistre ?|Une capture d'écran|Un économiseur d'écran|Un fond d'écran|Une vignette|Une touche ou une combinaison permet de la faire.
+2423|Culture geek|N|Comment appelle-t-on une photo de soi prise avec son téléphone ?|Un selfie|Un zoom|Un filtre|Un portrait-robot|Le mot vient de « self », qui signifie « soi » en anglais.
+2424|Culture geek|N|Comment appelle-t-on le mot-clé précédé d'un dièse sur les réseaux ?|Un hashtag|Un emoji|Un pseudo|Un lien|En français, on parle aussi de mot-dièse.
+2425|Culture geek|N|Quel code carré en noir et blanc se scanne avec un téléphone ?|Le QR code|Le code-barres|Le code PIN|Le code Morse|Il a été inventé au Japon dans les années 1990.
+2426|Culture geek|N|Quel système mondial de satellites américain permet de se localiser ?|Le GPS|Le Wi-Fi|La 4G|Le NFC|Il a d'abord été conçu pour l'armée.
+2427|Culture geek|N|Comment appelle-t-on l'impression d'objets en volume couche par couche ?|L'impression 3D|La sérigraphie|La découpe laser|La numérisation|Elle sert aussi à fabriquer des prothèses.
+2428|Culture geek|N|Quel petit engin volant télécommandé sert à filmer du ciel ?|Un drone|Un ULM|Un aéroglisseur|Un satellite|Son usage est réglementé en ville.
+2429|Culture geek|N|Dans quel jeu Nintendo des personnages se battent-ils à coups d'encre colorée ?|Splatoon|Kirby|Arms|Pikmin|
+2430|Culture geek|N|Dans quel jeu dirige-t-on de minuscules créatures-plantes ?|Pikmin|Lemmings|Splatoon|Yoshi|
+2431|Culture geek|N|Dans quel jeu mobile aligne-t-on des bonbons colorés ?|Candy Crush|Angry Birds|Fruit Ninja|Bejeweled|
+2432|Culture geek|N|Quel périphérique permet d'imprimer des documents ?|L'imprimante|Le scanner|La webcam|Le modem|
+2433|Culture geek|N|Quel périphérique transforme un document papier en image numérique ?|Le scanner|L'imprimante|Le projecteur|Le routeur|
+2434|Culture geek|N|Quel objet connecté se porte au poignet et affiche des notifications ?|La montre connectée|La liseuse|La tablette|L'enceinte|
+2435|Culture geek|N|Quel appareil permet de lire des livres numériques avec un écran à encre électronique ?|La liseuse|La tablette graphique|La console|Le baladeur|Son écran fatigue peu les yeux.
+2436|Culture geek|N|Comment appelle-t-on la suite secrète de caractères qui protège un compte ?|Le mot de passe|L'identifiant|Le pseudo|Le nom de domaine|
+2437|Culture geek|N|Quel signe sépare le nom d'utilisateur et le domaine dans une adresse électronique ?|L'arobase|Le dièse|L'esperluette|L'astérisque|Le signe @ est bien plus ancien qu'internet.
+2438|Culture geek|N|Comment appelle-t-on le petit appareil qui distribue le réseau et relie la maison à internet ?|Un routeur|Un onduleur|Un disque dur|Un scanner|La box d'un fournisseur en contient un.
+2439|Culture geek|N|Comment appelle-t-on le stockage de fichiers sur des serveurs distants ?|Le cloud|Le spam|Le cache|Le disque dur|
+2440|Culture geek|N|Comment appelle-t-on une émission audio que l'on écoute à la demande ?|Un podcast|Un streaming vidéo|Un blog|Un jingle|En français officiel, on parle de balado.
+2441|Culture geek|C|Quel studio a créé la série « Grand Theft Auto » ?|Rockstar Games|Ubisoft|Electronic Arts|Activision|La série a débuté en 1997.
+2442|Culture geek|C|Quel studio français a créé « Dishonored » ?|Arkane|Dontnod|Ankama|Spiders|Le studio est né à Lyon.
+2443|Culture geek|C|Quelle entreprise de Roubaix a créé « Dofus » ?|Ankama|Gameloft|Asobo|Cyanide|La société a aussi produit la série « Wakfu ».
+2444|Culture geek|C|Quel studio bordelais a développé « A Plague Tale » ?|Asobo|Arkane|Dontnod|Sloclap|Il a aussi développé « Flight Simulator » de 2020.
+2445|Culture geek|C|Quel Français a écrit « Les Fourmis » ?|Bernard Werber|Alain Damasio|Pierre Bordage|René Barjavel|Le roman est paru en 1991.
+2446|Culture geek|C|Qui a écrit « La Nuit des temps » ?|René Barjavel|Pierre Boulle|Bernard Werber|Gérard Klein|L'intrigue commence en Antarctique.
+2447|Culture geek|C|Quel auteur français a écrit « La Planète des singes » ?|Pierre Boulle|René Barjavel|Stefan Wul|Jules Verne|Il a aussi écrit « Le Pont de la rivière Kwaï ».
+2448|Culture geek|C|Quel auteur a écrit « La Horde du Contrevent » ?|Alain Damasio|Bernard Werber|Pierre Bordage|Maxime Chattam|Le roman suit une expédition à pied contre le vent.
+2449|Culture geek|C|Quel dessinateur français a signé « L'Incal » sous le nom de Moebius ?|Jean Giraud|Enki Bilal|Philippe Druillet|Jacques Tardi|Il a aussi dessiné « Blueberry ».
+2450|Culture geek|C|Qui a dessiné « La Foire aux immortels » ?|Enki Bilal|Moebius|Caza|Philippe Druillet|Il a ensuite adapté son univers au cinéma.
