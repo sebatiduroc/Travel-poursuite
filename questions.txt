@@ -253,7 +253,7 @@
 1430|Sport|C|Quel Français a gagné le Tour de France en 1975 et 1977, privant Merckx d'un sixième succès la première fois ?|Bernard Thévenet|Lucien Aimar|Raymond Poulidor|Joop Zoetemelk|En 1975, il a détrôné Merckx.
 # ---------- SPORT (lot 8) ----------
 1611|Sport|N|Comment appelle-t-on le fait de marquer trois buts dans un même match de football ?|Un triplé|Un doublé|Un grand chelem|Un carton plein|Les Anglais parlent de « hat-trick ».
-1612|Sport|N|Au rugby, combien de minutes dure l'exclusion temporaire provoquée par un carton jaune ?|10 minutes|2 minutes|5 minutes|15 minutes|
+1612|Sport|N|Au rugby à XV, combien de minutes dure l'exclusion temporaire provoquée par un carton jaune ?|10 minutes|2 minutes|5 minutes|15 minutes|
 1613|Sport|N|Au bowling, comment appelle-t-on le fait d'abattre toutes les quilles en un seul lancer ?|Un strike|Un spare|Un split|Un tie-break|Si deux lancers sont nécessaires, on parle de spare.
 1614|Sport|N|Dans quel sport le Norvégien Magnus Carlsen est-il devenu champion du monde ?|Les échecs|Le ski de fond|Le golf|Le handball|Il a conquis le titre mondial en 2013.
 1615|Sport|N|Quel sport oppose deux équipes qui tirent chacune sur une extrémité d'une corde ?|Le tir à la corde|La lutte bretonne|Le touch rugby|La crosse|Il a figuré aux Jeux olympiques jusqu'en 1920.
